@@ -1,0 +1,3732 @@
+{
+  "schema_version": "1.0",
+  "dataset": "Probability Learning Copilot — 30-question pilot",
+  "question_count": 30,
+  "questions": [
+    {
+      "question_id": "PROB-T-Ex1:3",
+      "question_family_id": "FAM-T-Ex1",
+      "source": {
+        "source_id": "T",
+        "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+        "filename": "kemh114(2).pdf",
+        "pdf_pages": [
+          4
+        ],
+        "printed_pages": [
+          292
+        ],
+        "original_reference": "Ex1:3",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-SET",
+      "secondary_competency_ids": [
+        "CP-EVENT"
+      ],
+      "primary_microtopic_id": "MT-SET",
+      "difficulty": "easy",
+      "cognitive_level": "understand",
+      "response_type": "single_correct_mcq",
+      "question": "A die is rolled; A is prime, B is odd. Find A−B.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "{1}"
+        },
+        {
+          "option_id": "B",
+          "text": "{2}"
+        },
+        {
+          "option_id": "C",
+          "text": "{3, 5}"
+        },
+        {
+          "option_id": "D",
+          "text": "{1, 2, 3, 5}"
+        }
+      ],
+      "correct_answer": {
+        "value": "{2}",
+        "option_id": "B"
+      },
+      "solution": "S={1,2,3,4,5,6}, A={2,3,5}, B={1,3,5}. Remove all elements of B from A: 3 and 5 are common, leaving {2}.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Translate the connective into a set operation."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "A∪B means at least one; A∩B means both; A−B means A but not B; Aᶜ=S−A."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "S={1, 2, 3, 4, 5, 6}, A={2, 3, 5}, B={1, 3, 5}. To take outcomes in A but not in B, the resulting event is {2}.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "S={1,2,3,4,5,6}, A={2,3,5}, B={1,3,5}. Remove all elements of B from A: 3 and 5 are common, leaving {2}. Common mistake: use union, intersection or reverse difference instead."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "{1, 2, 3, 5}",
+          "option_id": "D",
+          "misconception_id": "PROB-T-Ex1:3-M1",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-SET",
+          "possible_reasoning": "Use the rule to take outcomes in either A or B instead.",
+          "likely_misconception": "Use the rule to take outcomes in either A or B instead.",
+          "correct_principle": "A∪B means at least one; A∩B means both; A−B means A but not B; Aᶜ=S−A.",
+          "corrective_explanation": "The requested operation is to take outcomes in A but not in B.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "{3, 5}",
+          "option_id": "C",
+          "misconception_id": "PROB-T-Ex1:3-M2",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-SET",
+          "possible_reasoning": "Use the rule to take only outcomes common to A and B instead.",
+          "likely_misconception": "Use the rule to take only outcomes common to A and B instead.",
+          "correct_principle": "A∪B means at least one; A∩B means both; A−B means A but not B; Aᶜ=S−A.",
+          "corrective_explanation": "The requested operation is to take outcomes in A but not in B.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "{1}",
+          "option_id": "A",
+          "misconception_id": "PROB-T-Ex1:3-M3",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-SET",
+          "possible_reasoning": "Use the rule to take outcomes in B but not in A instead.",
+          "likely_misconception": "Use the rule to take outcomes in B but not in A instead.",
+          "correct_principle": "A∪B means at least one; A∩B means both; A−B means A but not B; Aᶜ=S−A.",
+          "corrective_explanation": "The requested operation is to take outcomes in A but not in B.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Event union, intersection, difference and complement; stem contains 12 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-T-Ex3",
+      "question_family_id": "FAM-coins3-partition",
+      "source": {
+        "source_id": "T",
+        "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+        "filename": "kemh114(2).pdf",
+        "pdf_pages": [
+          6
+        ],
+        "printed_pages": [
+          294
+        ],
+        "original_reference": "Ex3",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-PART",
+      "secondary_competency_ids": [
+        "CP-SET"
+      ],
+      "primary_microtopic_id": "MT-PART",
+      "difficulty": "easy",
+      "cognitive_level": "understand",
+      "response_type": "single_correct_mcq",
+      "question": "A fair coin is tossed three times. A: zero heads; B: exactly one head; C: at least two heads. Classify the three events.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Mutually exclusive only"
+        },
+        {
+          "option_id": "B",
+          "text": "Exhaustive only"
+        },
+        {
+          "option_id": "C",
+          "text": "Both mutually exclusive and exhaustive"
+        },
+        {
+          "option_id": "D",
+          "text": "Neither mutually exclusive nor exhaustive"
+        }
+      ],
+      "correct_answer": {
+        "value": "Both mutually exclusive and exhaustive",
+        "option_id": "C"
+      },
+      "solution": "The possible head counts are 0,1,2,3. The three categories partition these counts. Apply the two tests to classify the events. Therefore the answer is Both mutually exclusive and exhaustive.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Check intersections and union separately."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Disjoint events have empty pairwise intersections; exhaustive events cover all of S."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "The possible head counts are 0,1,2,3. The three categories partition these counts. Apply the two tests to classify the events.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "The possible head counts are 0,1,2,3. The three categories partition these counts. Apply the two tests to classify the events. Therefore the answer is Both mutually exclusive and exhaustive. Common pitfalls: Assume no overlap but fail to establish complete coverage.; Assume full coverage but allow overlap.; Assume overlap and an uncovered outcome.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "Mutually exclusive only",
+          "option_id": "A",
+          "misconception_id": "PROB-T-Ex3-M1",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-PART",
+          "possible_reasoning": "Assume no overlap but fail to establish complete coverage.",
+          "likely_misconception": "Assume no overlap but fail to establish complete coverage.",
+          "correct_principle": "Disjoint events have empty pairwise intersections; exhaustive events cover all of S.",
+          "corrective_explanation": "Use the actual pairwise intersections and union given in the solution.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "Exhaustive only",
+          "option_id": "B",
+          "misconception_id": "PROB-T-Ex3-M2",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-PART",
+          "possible_reasoning": "Assume full coverage but allow overlap.",
+          "likely_misconception": "Assume full coverage but allow overlap.",
+          "correct_principle": "Disjoint events have empty pairwise intersections; exhaustive events cover all of S.",
+          "corrective_explanation": "Use the actual pairwise intersections and union given in the solution.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "Neither mutually exclusive nor exhaustive",
+          "option_id": "D",
+          "misconception_id": "PROB-T-Ex3-M3",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-PART",
+          "possible_reasoning": "Assume overlap and an uncovered outcome.",
+          "likely_misconception": "Assume overlap and an uncovered outcome.",
+          "correct_principle": "Disjoint events have empty pairwise intersections; exhaustive events cover all of S.",
+          "corrective_explanation": "Use the actual pairwise intersections and union given in the solution.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Mutual exclusivity and exhaustiveness; stem contains 23 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-T-Ex4:5",
+      "question_family_id": "FAM-T-Ex4",
+      "source": {
+        "source_id": "T",
+        "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+        "filename": "kemh114(2).pdf",
+        "pdf_pages": [
+          9
+        ],
+        "printed_pages": [
+          297
+        ],
+        "original_reference": "Ex4:5",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-AXIOM",
+      "secondary_competency_ids": [
+        "CP-EVENT"
+      ],
+      "primary_microtopic_id": "MT-AXIOM",
+      "difficulty": "easy",
+      "cognitive_level": "understand",
+      "response_type": "single_correct_mcq",
+      "question": "Six elementary outcomes have assigned probabilities 0.1,0.2,0.3,0.4,0.5,0.6. Is the assignment valid?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Invalid: negative or greater-than-one probability"
+        },
+        {
+          "option_id": "B",
+          "text": "Invalid solely because probabilities are unequal"
+        },
+        {
+          "option_id": "C",
+          "text": "Invalid: all entries in [0,1] but sum is not 1"
+        },
+        {
+          "option_id": "D",
+          "text": "Valid: all probabilities in [0,1] and sum 1"
+        }
+      ],
+      "correct_answer": {
+        "value": "Invalid: all entries in [0,1] but sum is not 1",
+        "option_id": "C"
+      },
+      "solution": "The total is 2.1, not 1. Apply both probability axioms; unequal probabilities are allowed. Therefore the answer is Invalid: all entries in [0,1] but sum is not 1.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Check the bounds and normalization separately."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Each elementary probability is nonnegative and the total is 1; event probability is the sum of its elementary probabilities."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "The total is 2.1, not 1. Apply both probability axioms; unequal probabilities are allowed.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "The total is 2.1, not 1. Apply both probability axioms; unequal probabilities are allowed. Therefore the answer is Invalid: all entries in [0,1] but sum is not 1. Common pitfalls: Assume the bounds and normalization hold.; Diagnose an out-of-range value.; Assume elementary outcomes must be equally likely.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "Valid: all probabilities in [0,1] and sum 1",
+          "option_id": "D",
+          "misconception_id": "PROB-T-Ex4:5-M1",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-AXIOM",
+          "possible_reasoning": "Assume the bounds and normalization hold.",
+          "likely_misconception": "Assume the bounds and normalization hold.",
+          "correct_principle": "Each elementary probability is nonnegative and the total is 1; event probability is the sum of its elementary probabilities.",
+          "corrective_explanation": "The total is 2.1, not 1.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "Invalid: negative or greater-than-one probability",
+          "option_id": "A",
+          "misconception_id": "PROB-T-Ex4:5-M2",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-AXIOM",
+          "possible_reasoning": "Diagnose an out-of-range value.",
+          "likely_misconception": "Diagnose an out-of-range value.",
+          "correct_principle": "Each elementary probability is nonnegative and the total is 1; event probability is the sum of its elementary probabilities.",
+          "corrective_explanation": "The total is 2.1, not 1.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "Invalid solely because probabilities are unequal",
+          "option_id": "B",
+          "misconception_id": "PROB-T-Ex4:5-M3",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-AXIOM",
+          "possible_reasoning": "Assume elementary outcomes must be equally likely.",
+          "likely_misconception": "Assume elementary outcomes must be equally likely.",
+          "correct_principle": "Each elementary probability is nonnegative and the total is 1; event probability is the sum of its elementary probabilities.",
+          "corrective_explanation": "The total is 2.1, not 1.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Probability bounds, normalization and weighted outcomes; stem contains 11 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-T-14-2-4:b",
+      "question_family_id": "FAM-T-14.2-4",
+      "source": {
+        "source_id": "T",
+        "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+        "filename": "kemh114(2).pdf",
+        "pdf_pages": [
+          18
+        ],
+        "printed_pages": [
+          306
+        ],
+        "original_reference": "14.2-4:b",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-COUNT",
+      "secondary_competency_ids": [
+        "CP-SAMPLE",
+        "CP-AXIOM"
+      ],
+      "primary_microtopic_id": "MT-COUNT",
+      "difficulty": "easy",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "One card is drawn uniformly from a standard deck of 52 cards. Find P(ace of spades).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "51/52"
+        },
+        {
+          "option_id": "B",
+          "text": "1/52"
+        },
+        {
+          "option_id": "C",
+          "text": "1/26"
+        },
+        {
+          "option_id": "D",
+          "text": "0"
+        }
+      ],
+      "correct_answer": {
+        "value": "1/52",
+        "option_id": "B"
+      },
+      "solution": "Each card is one equally likely outcome. Aces occur once in each suit; black suits are spades and clubs. There are 1 favourable outcomes out of 52, giving 1/52 = 1/52. Therefore the answer is 1/52.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Identify the elementary outcomes and count those satisfying the requested condition."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "When elementary outcomes are equally likely, P(E)=|E|/|S|."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "Each card is one equally likely outcome. Aces occur once in each suit; black suits are spades and clubs. There are 1 favourable outcomes out of 52, giving 1/52 = 1/52.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Each card is one equally likely outcome. Aces occur once in each suit; black suits are spades and clubs. There are 1 favourable outcomes out of 52, giving 1/52 = 1/52. Therefore the answer is 1/52. Common pitfalls: Count the complementary event (51 of 52) instead of the event asked.; Include one additional elementary outcome, giving (1+1)/52.; Omit one favourable elementary outcome, giving (1-1)/52.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "51/52",
+          "option_id": "A",
+          "misconception_id": "PROB-T-14-2-4:b-M1",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-COUNT",
+          "possible_reasoning": "Count the complementary event (51 of 52) instead of the event asked.",
+          "likely_misconception": "Count the complementary event (51 of 52) instead of the event asked.",
+          "correct_principle": "When elementary outcomes are equally likely, P(E)=|E|/|S|.",
+          "corrective_explanation": "Use the requested favourable count 1, not its complement 51.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/26",
+          "option_id": "C",
+          "misconception_id": "PROB-T-14-2-4:b-M2",
+          "category": "counting_error",
+          "microtopic_id": "MT-COUNT",
+          "possible_reasoning": "Include one additional elementary outcome, giving (1+1)/52.",
+          "likely_misconception": "Include one additional elementary outcome, giving (1+1)/52.",
+          "correct_principle": "When elementary outcomes are equally likely, P(E)=|E|/|S|.",
+          "corrective_explanation": "The correct favourable count is 1; check membership against the event definition.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "0",
+          "option_id": "D",
+          "misconception_id": "PROB-T-14-2-4:b-M3",
+          "category": "counting_error",
+          "microtopic_id": "MT-COUNT",
+          "possible_reasoning": "Omit one favourable elementary outcome, giving (1-1)/52.",
+          "likely_misconception": "Omit one favourable elementary outcome, giving (1-1)/52.",
+          "correct_principle": "When elementary outcomes are equally likely, P(E)=|E|/|S|.",
+          "corrective_explanation": "Enumerate all 1 favourable outcomes before dividing.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Classical probability from equally likely outcomes; stem contains 16 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-T-Ex7:1",
+      "question_family_id": "FAM-T-Ex7",
+      "source": {
+        "source_id": "T",
+        "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+        "filename": "kemh114(2).pdf",
+        "pdf_pages": [
+          16,
+          17
+        ],
+        "printed_pages": [
+          304,
+          305
+        ],
+        "original_reference": "Ex7:1",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-ADD",
+      "secondary_competency_ids": [
+        "CP-SET",
+        "CP-AXIOM"
+      ],
+      "primary_microtopic_id": "MT-ADD",
+      "difficulty": "easy",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Anil qualifies with probability .05, Ashima .10, both .02. Find the probability that neither qualifies.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1/50"
+        },
+        {
+          "option_id": "B",
+          "text": "13/100"
+        },
+        {
+          "option_id": "C",
+          "text": "3/20"
+        },
+        {
+          "option_id": "D",
+          "text": "87/100"
+        }
+      ],
+      "correct_answer": {
+        "value": "87/100",
+        "option_id": "D"
+      },
+      "solution": "The event regions have probabilities A only=3/100, B only=2/25, both=1/50, neither=87/100. Use 1−(P(A)+P(B)−P(A∩B)), which evaluates to 87/100. Therefore the answer is 87/100.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Negate the union."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "P(A∪B)=P(A)+P(B)−P(A∩B)."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "The event regions have probabilities A only=3/100, B only=2/25, both=1/50, neither=87/100. Use 1−(P(A)+P(B)−P(A∩B)), which evaluates to 87/100.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "The event regions have probabilities A only=3/100, B only=2/25, both=1/50, neither=87/100. Use 1−(P(A)+P(B)−P(A∩B)), which evaluates to 87/100. Therefore the answer is 87/100. Common pitfalls: Add marginals without correcting their overlap.; Use only the common part A∩B.; Compute the union instead of the requested event.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "3/20",
+          "option_id": "C",
+          "misconception_id": "PROB-T-Ex7:1-M1",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-ADD",
+          "possible_reasoning": "Add marginals without correcting their overlap.",
+          "likely_misconception": "Add marginals without correcting their overlap.",
+          "correct_principle": "P(A∪B)=P(A)+P(B)−P(A∩B).",
+          "corrective_explanation": "The target is neither; use 1−(P(A)+P(B)−P(A∩B)).",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/50",
+          "option_id": "A",
+          "misconception_id": "PROB-T-Ex7:1-M2",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-ADD",
+          "possible_reasoning": "Use only the common part A∩B.",
+          "likely_misconception": "Use only the common part A∩B.",
+          "correct_principle": "P(A∪B)=P(A)+P(B)−P(A∩B).",
+          "corrective_explanation": "The target is neither; use 1−(P(A)+P(B)−P(A∩B)).",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "13/100",
+          "option_id": "B",
+          "misconception_id": "PROB-T-Ex7:1-M3",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-ADD",
+          "possible_reasoning": "Compute the union instead of the requested event.",
+          "likely_misconception": "Compute the union instead of the requested event.",
+          "correct_principle": "P(A∪B)=P(A)+P(B)−P(A∩B).",
+          "corrective_explanation": "The target is neither; use 1−(P(A)+P(B)−P(A∩B)).",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Two-event addition and overlap; stem contains 15 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-T-14-2-12",
+      "question_family_id": "FAM-T-14.2-12",
+      "source": {
+        "source_id": "T",
+        "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+        "filename": "kemh114(2).pdf",
+        "pdf_pages": [
+          19
+        ],
+        "printed_pages": [
+          307
+        ],
+        "original_reference": "14.2-12",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-BOUND",
+      "secondary_competency_ids": [
+        "CP-ADD",
+        "CP-COMP"
+      ],
+      "primary_microtopic_id": "MT-BOUND",
+      "difficulty": "easy",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Check consistency: (i) P(A)=.5,P(B)=.7,P(A∩B)=.6; (ii) P(A)=.5,P(B)=.4,P(A∪B)=.8. Which is possible?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Neither"
+        },
+        {
+          "option_id": "B",
+          "text": "Both"
+        },
+        {
+          "option_id": "C",
+          "text": "Only (ii)"
+        },
+        {
+          "option_id": "D",
+          "text": "Only (i)"
+        }
+      ],
+      "correct_answer": {
+        "value": "Only (ii)",
+        "option_id": "C"
+      },
+      "solution": "(i) .6>.5; (ii) intersection=.5+.4−.8=.1. For (ii), regions .4,.3,.1,.2 total 1. Therefore the answer is Only (ii).",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Check the bounds on intersection and compute unknown overlap."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "max(0,p+q−1)≤P(A∩B)≤min(p,q)."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "(i) .6>.5; (ii) intersection=.5+.4−.8=.1. For (ii), regions .4,.3,.1,.2 total 1.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "(i) .6>.5; (ii) intersection=.5+.4−.8=.1. For (ii), regions .4,.3,.1,.2 total 1. Therefore the answer is Only (ii). Common pitfalls: Allow an intersection larger than a marginal.; Misread overlap as a union.; Assume union must equal the sum.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "Both",
+          "option_id": "B",
+          "misconception_id": "PROB-T-14-2-12-M1",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-BOUND",
+          "possible_reasoning": "Allow an intersection larger than a marginal.",
+          "likely_misconception": "Allow an intersection larger than a marginal.",
+          "correct_principle": "max(0,p+q−1)≤P(A∩B)≤min(p,q).",
+          "corrective_explanation": "(i) violates P(A∩B)≤.5.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "Only (i)",
+          "option_id": "D",
+          "misconception_id": "PROB-T-14-2-12-M2",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-BOUND",
+          "possible_reasoning": "Misread overlap as a union.",
+          "likely_misconception": "Misread overlap as a union.",
+          "correct_principle": "max(0,p+q−1)≤P(A∩B)≤min(p,q).",
+          "corrective_explanation": "Intersection cannot exceed either event.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "Neither",
+          "option_id": "A",
+          "misconception_id": "PROB-T-14-2-12-M3",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-BOUND",
+          "possible_reasoning": "Assume union must equal the sum.",
+          "likely_misconception": "Assume union must equal the sum.",
+          "correct_principle": "max(0,p+q−1)≤P(A∩B)≤min(p,q).",
+          "corrective_explanation": "(ii) has intersection .1 and nonnegative regions.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Consistency and probability bounds; stem contains 9 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-T-Ex9:5",
+      "question_family_id": "FAM-T-Ex9",
+      "source": {
+        "source_id": "T",
+        "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+        "filename": "kemh114(2).pdf",
+        "pdf_pages": [
+          20
+        ],
+        "printed_pages": [
+          308
+        ],
+        "original_reference": "Ex9:5",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-PERM",
+      "secondary_competency_ids": [
+        "CP-COUNT"
+      ],
+      "primary_microtopic_id": "MT-PERM",
+      "difficulty": "easy",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Veena visits four distinct cities A,B,C,D in a random order. Find P(A immediately before B).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "7/24"
+        },
+        {
+          "option_id": "B",
+          "text": "3/4"
+        },
+        {
+          "option_id": "C",
+          "text": "1/4"
+        },
+        {
+          "option_id": "D",
+          "text": "5/24"
+        }
+      ],
+      "correct_answer": {
+        "value": "1/4",
+        "option_id": "C"
+      },
+      "solution": "Treat AB as one ordered block, with three objects to arrange. There are 4!=24 equally likely orders. There are 6 favourable outcomes out of 24, giving 6/24 = 1/4. Therefore the answer is 1/4.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Determine whether order matters and whether any objects must form a block."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Use permutations for ordered positions; account for internal order and repeated objects."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "Treat AB as one ordered block, with three objects to arrange. There are 4!=24 equally likely orders. There are 6 favourable outcomes out of 24, giving 6/24 = 1/4.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Treat AB as one ordered block, with three objects to arrange. There are 4!=24 equally likely orders. There are 6 favourable outcomes out of 24, giving 6/24 = 1/4. Therefore the answer is 1/4. Common pitfalls: Count the complementary event (18 of 24) instead of the event asked.; Include one additional elementary outcome, giving (6+1)/24.; Omit one favourable elementary outcome, giving (6-1)/24.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "3/4",
+          "option_id": "B",
+          "misconception_id": "PROB-T-Ex9:5-M1",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-PERM",
+          "possible_reasoning": "Count the complementary event (18 of 24) instead of the event asked.",
+          "likely_misconception": "Count the complementary event (18 of 24) instead of the event asked.",
+          "correct_principle": "Use permutations for ordered positions; account for internal order and repeated objects.",
+          "corrective_explanation": "Use the requested favourable count 6, not its complement 18.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "7/24",
+          "option_id": "A",
+          "misconception_id": "PROB-T-Ex9:5-M2",
+          "category": "counting_error",
+          "microtopic_id": "MT-PERM",
+          "possible_reasoning": "Include one additional elementary outcome, giving (6+1)/24.",
+          "likely_misconception": "Include one additional elementary outcome, giving (6+1)/24.",
+          "correct_principle": "Use permutations for ordered positions; account for internal order and repeated objects.",
+          "corrective_explanation": "The correct favourable count is 6; check membership against the event definition.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "5/24",
+          "option_id": "D",
+          "misconception_id": "PROB-T-Ex9:5-M3",
+          "category": "counting_error",
+          "microtopic_id": "MT-PERM",
+          "possible_reasoning": "Omit one favourable elementary outcome, giving (6-1)/24.",
+          "likely_misconception": "Omit one favourable elementary outcome, giving (6-1)/24.",
+          "correct_principle": "Use permutations for ordered positions; account for internal order and repeated objects.",
+          "corrective_explanation": "Enumerate all 6 favourable outcomes before dividing.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Ordered counting, arrangements and block methods; stem contains 15 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-T-Ex10:2",
+      "question_family_id": "FAM-T-Ex10",
+      "source": {
+        "source_id": "T",
+        "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+        "filename": "kemh114(2).pdf",
+        "pdf_pages": [
+          21
+        ],
+        "printed_pages": [
+          309
+        ],
+        "original_reference": "Ex10:2",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-COMB",
+      "secondary_competency_ids": [
+        "CP-COUNT"
+      ],
+      "primary_microtopic_id": "MT-COMB",
+      "difficulty": "medium",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Select seven cards uniformly without replacement from 52 cards. Find P(exactly three kings).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "9/1547"
+        },
+        {
+          "option_id": "B",
+          "text": "1538/1547"
+        },
+        {
+          "option_id": "C",
+          "text": "778319/133784560"
+        },
+        {
+          "option_id": "D",
+          "text": "778321/133784560"
+        }
+      ],
+      "correct_answer": {
+        "value": "9/1547",
+        "option_id": "A"
+      },
+      "solution": "Choose 3 of 4 kings and 4 of 48 nonkings. There are 778320 favourable outcomes out of 133784560, giving 778320/133784560 = 9/1547. Therefore the answer is 9/1547.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Count unordered samples, then split the favourable sample according to its required membership."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "Choose 3 of 4 kings and 4 of 48 nonkings."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "There are 778320 favourable outcomes out of 133784560, giving 778320/133784560 = 9/1547."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Choose 3 of 4 kings and 4 of 48 nonkings. There are 778320 favourable outcomes out of 133784560, giving 778320/133784560 = 9/1547. Therefore the answer is 9/1547. Common pitfalls: Count the complementary event (133006240 of 133784560) instead of the event asked.; Include one additional elementary outcome, giving (778320+1)/133784560.; Omit one favourable elementary outcome, giving (778320-1)/133784560.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "1538/1547",
+          "option_id": "B",
+          "misconception_id": "PROB-T-Ex10:2-M1",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Count the complementary event (133006240 of 133784560) instead of the event asked.",
+          "likely_misconception": "Count the complementary event (133006240 of 133784560) instead of the event asked.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "Use the requested favourable count 778320, not its complement 133006240.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "778321/133784560",
+          "option_id": "D",
+          "misconception_id": "PROB-T-Ex10:2-M2",
+          "category": "counting_error",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Include one additional elementary outcome, giving (778320+1)/133784560.",
+          "likely_misconception": "Include one additional elementary outcome, giving (778320+1)/133784560.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "The correct favourable count is 778320; check membership against the event definition.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "778319/133784560",
+          "option_id": "C",
+          "misconception_id": "PROB-T-Ex10:2-M3",
+          "category": "counting_error",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Omit one favourable elementary outcome, giving (778320-1)/133784560.",
+          "likely_misconception": "Omit one favourable elementary outcome, giving (778320-1)/133784560.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "Enumerate all 778320 favourable outcomes before dividing.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 60,
+        "max_seconds": 150,
+        "rationale": "Multiple dependent steps, enumeration, or combination of formulas. Topic: Unordered selection and combinations; stem contains 13 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-E-Ex4",
+      "question_family_id": "FAM-E-Ex4",
+      "source": {
+        "source_id": "E",
+        "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+        "filename": "keep216(2).pdf",
+        "pdf_pages": [
+          7,
+          8
+        ],
+        "printed_pages": [
+          290,
+          291
+        ],
+        "original_reference": "Ex4",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-COMP",
+      "secondary_competency_ids": [
+        "CP-SET",
+        "CP-AXIOM"
+      ],
+      "primary_microtopic_id": "MT-COMP",
+      "difficulty": "medium",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "A four-symbol PIN uses 26 letters and 10 digits, with repetition allowed. Find P(at least one repeated symbol).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1231/7776"
+        },
+        {
+          "option_id": "B",
+          "text": "265895/1679616"
+        },
+        {
+          "option_id": "C",
+          "text": "265897/1679616"
+        },
+        {
+          "option_id": "D",
+          "text": "6545/7776"
+        }
+      ],
+      "correct_answer": {
+        "value": "1231/7776",
+        "option_id": "A"
+      },
+      "solution": "Total 36^4; no-repeat PINs 36×35×34×33. Subtract the latter. There are 265896 favourable outcomes out of 1679616, giving 265896/1679616 = 1231/7776. Therefore the answer is 1231/7776.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Identify the opposite event, which may be simpler to compute."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "P(Eᶜ)=1−P(E); translate the negation before counting."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "Total 36^4; no-repeat PINs 36×35×34×33. Subtract the latter."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "There are 265896 favourable outcomes out of 1679616, giving 265896/1679616 = 1231/7776."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Total 36^4; no-repeat PINs 36×35×34×33. Subtract the latter. There are 265896 favourable outcomes out of 1679616, giving 265896/1679616 = 1231/7776. Therefore the answer is 1231/7776. Common pitfalls: Count the complementary event (1413720 of 1679616) instead of the event asked.; Include one additional elementary outcome, giving (265896+1)/1679616.; Omit one favourable elementary outcome, giving (265896-1)/1679616.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "6545/7776",
+          "option_id": "D",
+          "misconception_id": "PROB-E-Ex4-M1",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-COMP",
+          "possible_reasoning": "Count the complementary event (1413720 of 1679616) instead of the event asked.",
+          "likely_misconception": "Count the complementary event (1413720 of 1679616) instead of the event asked.",
+          "correct_principle": "P(Eᶜ)=1−P(E); translate the negation before counting.",
+          "corrective_explanation": "Use the requested favourable count 265896, not its complement 1413720.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "265897/1679616",
+          "option_id": "C",
+          "misconception_id": "PROB-E-Ex4-M2",
+          "category": "counting_error",
+          "microtopic_id": "MT-COMP",
+          "possible_reasoning": "Include one additional elementary outcome, giving (265896+1)/1679616.",
+          "likely_misconception": "Include one additional elementary outcome, giving (265896+1)/1679616.",
+          "correct_principle": "P(Eᶜ)=1−P(E); translate the negation before counting.",
+          "corrective_explanation": "The correct favourable count is 265896; check membership against the event definition.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "265895/1679616",
+          "option_id": "B",
+          "misconception_id": "PROB-E-Ex4-M3",
+          "category": "counting_error",
+          "microtopic_id": "MT-COMP",
+          "possible_reasoning": "Omit one favourable elementary outcome, giving (265896-1)/1679616.",
+          "likely_misconception": "Omit one favourable elementary outcome, giving (265896-1)/1679616.",
+          "correct_principle": "P(Eᶜ)=1−P(E); translate the negation before counting.",
+          "corrective_explanation": "Enumerate all 265896 favourable outcomes before dividing.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 60,
+        "max_seconds": 150,
+        "rationale": "Multiple dependent steps, enumeration, or combination of formulas. Topic: Complement and at least one; stem contains 18 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-E-Ex13",
+      "question_family_id": "FAM-E-Ex13",
+      "source": {
+        "source_id": "E",
+        "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+        "filename": "keep216(2).pdf",
+        "pdf_pages": [
+          12
+        ],
+        "printed_pages": [
+          295
+        ],
+        "original_reference": "Ex13",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-COMB",
+      "secondary_competency_ids": [
+        "CP-COUNT"
+      ],
+      "primary_microtopic_id": "MT-COMB",
+      "difficulty": "easy",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Choose three vertices uniformly from a regular hexagon. Find P(the resulting triangle is equilateral).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "3/20"
+        },
+        {
+          "option_id": "B",
+          "text": "9/10"
+        },
+        {
+          "option_id": "C",
+          "text": "1/10"
+        },
+        {
+          "option_id": "D",
+          "text": "1/20"
+        }
+      ],
+      "correct_answer": {
+        "value": "1/10",
+        "option_id": "C"
+      },
+      "solution": "There are C(6,3)=20 triangles; alternating vertices (1,3,5) and (2,4,6) form the only equilateral triangles. There are 2 favourable outcomes out of 20, giving 2/20 = 1/10. Therefore the answer is 1/10.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Count unordered samples, then split the favourable sample according to its required membership."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "There are C(6,3)=20 triangles; alternating vertices (1,3,5) and (2,4,6) form the only equilateral triangles. There are 2 favourable outcomes out of 20, giving 2/20 = 1/10.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "There are C(6,3)=20 triangles; alternating vertices (1,3,5) and (2,4,6) form the only equilateral triangles. There are 2 favourable outcomes out of 20, giving 2/20 = 1/10. Therefore the answer is 1/10. Common pitfalls: Count the complementary event (18 of 20) instead of the event asked.; Include one additional elementary outcome, giving (2+1)/20.; Omit one favourable elementary outcome, giving (2-1)/20.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "9/10",
+          "option_id": "B",
+          "misconception_id": "PROB-E-Ex13-M1",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Count the complementary event (18 of 20) instead of the event asked.",
+          "likely_misconception": "Count the complementary event (18 of 20) instead of the event asked.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "Use the requested favourable count 2, not its complement 18.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "3/20",
+          "option_id": "A",
+          "misconception_id": "PROB-E-Ex13-M2",
+          "category": "counting_error",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Include one additional elementary outcome, giving (2+1)/20.",
+          "likely_misconception": "Include one additional elementary outcome, giving (2+1)/20.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "The correct favourable count is 2; check membership against the event definition.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/20",
+          "option_id": "D",
+          "misconception_id": "PROB-E-Ex13-M3",
+          "category": "counting_error",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Omit one favourable elementary outcome, giving (2-1)/20.",
+          "likely_misconception": "Omit one favourable elementary outcome, giving (2-1)/20.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "Enumerate all 2 favourable outcomes before dividing.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Unordered selection and combinations; stem contains 14 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-E-16-3-5",
+      "question_family_id": "FAM-E-16.3-5",
+      "source": {
+        "source_id": "E",
+        "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+        "filename": "keep216(2).pdf",
+        "pdf_pages": [
+          14
+        ],
+        "printed_pages": [
+          297
+        ],
+        "original_reference": "16.3-5",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-AXIOM",
+      "secondary_competency_ids": [
+        "CP-EVENT"
+      ],
+      "primary_microtopic_id": "MT-AXIOM",
+      "difficulty": "easy",
+      "cognitive_level": "understand",
+      "response_type": "single_correct_mcq",
+      "question": "A loaded die has each odd face twice as likely as each even face. Find P(face >3).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1/2"
+        },
+        {
+          "option_id": "B",
+          "text": "4/9"
+        },
+        {
+          "option_id": "C",
+          "text": "5/9"
+        },
+        {
+          "option_id": "D",
+          "text": "2/9"
+        }
+      ],
+      "correct_answer": {
+        "value": "4/9",
+        "option_id": "B"
+      },
+      "solution": "Let the weight of each even face be 1 and each odd face 2. Total weight is 9; faces 4,5,6 carry weights 1,2,1. Normalize the favourable weight 4 by total weight 9: 4/9.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Represent each elementary outcome by its probability weight; ensure the weights total one."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Each elementary probability is nonnegative and the total is 1; event probability is the sum of its elementary probabilities."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "Let the weight of each even face be 1 and each odd face 2. Total weight is 9; faces 4,5,6 carry weights 1,2,1. Normalize the favourable weight 4 by total weight 9: 4/9.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Let the weight of each even face be 1 and each odd face 2. Total weight is 9; faces 4,5,6 carry weights 1,2,1. Normalize the favourable weight 4 by total weight 9: 4/9. Common mistakes: Treat all six labelled values as equally likely, so 3/6.; Use weights of faces 1,2,3 (complement).; Count only face 5, ignoring even faces 4 and 6.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "1/2",
+          "option_id": "A",
+          "misconception_id": "PROB-E-16-3-5-M1",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-AXIOM",
+          "possible_reasoning": "Treat all six labelled values as equally likely, so 3/6.",
+          "likely_misconception": "Treat all six labelled values as equally likely, so 3/6.",
+          "correct_principle": "Each elementary probability is nonnegative and the total is 1; event probability is the sum of its elementary probabilities.",
+          "corrective_explanation": "The die is loaded: use weights, not raw face counts.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "5/9",
+          "option_id": "C",
+          "misconception_id": "PROB-E-16-3-5-M2",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-AXIOM",
+          "possible_reasoning": "Use weights of faces 1,2,3 (complement).",
+          "likely_misconception": "Use weights of faces 1,2,3 (complement).",
+          "correct_principle": "Each elementary probability is nonnegative and the total is 1; event probability is the sum of its elementary probabilities.",
+          "corrective_explanation": "Use weights of 4,5,6.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "2/9",
+          "option_id": "D",
+          "misconception_id": "PROB-E-16-3-5-M3",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-AXIOM",
+          "possible_reasoning": "Count only face 5, ignoring even faces 4 and 6.",
+          "likely_misconception": "Count only face 5, ignoring even faces 4 and 6.",
+          "correct_principle": "Each elementary probability is nonnegative and the total is 1; event probability is the sum of its elementary probabilities.",
+          "corrective_explanation": "Add 1+2+1 favourable weights.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Probability bounds, normalization and weighted outcomes; stem contains 17 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-E-16-3-11:6",
+      "question_family_id": "FAM-E-16.3-11",
+      "source": {
+        "source_id": "E",
+        "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+        "filename": "keep216(2).pdf",
+        "pdf_pages": [
+          15
+        ],
+        "printed_pages": [
+          298
+        ],
+        "original_reference": "16.3-11:6",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-ADD",
+      "secondary_competency_ids": [
+        "CP-SET",
+        "CP-AXIOM"
+      ],
+      "primary_microtopic_id": "MT-ADD",
+      "difficulty": "easy",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Venn regions: A only .13; B only .10; C only .28; A∩B only .07; B∩C only .15; A∩C and triple empty. Find P(exactly one of A,B,C).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "73/100"
+        },
+        {
+          "option_id": "B",
+          "text": "51/100"
+        },
+        {
+          "option_id": "C",
+          "text": "22/100"
+        },
+        {
+          "option_id": "D",
+          "text": "13/100"
+        }
+      ],
+      "correct_answer": {
+        "value": "51/100",
+        "option_id": "B"
+      },
+      "solution": "Exactly one occurs in the A-only, B-only and C-only regions; their probabilities are .13,.10,.28. Add the disjoint single-event regions: .13+.10+.28=.51=51/100.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Identify the disjoint regions that belong to the requested event."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "P(A∪B)=P(A)+P(B)−P(A∩B)."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "Exactly one occurs in the A-only, B-only and C-only regions; their probabilities are .13,.10,.28. Add the disjoint single-event regions: .13+.10+.28=.51=51/100.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Exactly one occurs in the A-only, B-only and C-only regions; their probabilities are .13,.10,.28. Add the disjoint single-event regions: .13+.10+.28=.51=51/100. Common mistakes: Add all five occupied disjoint regions including both overlaps.; Add the two pair-only overlap regions .07+.15.; Count only A-only, excluding B-only and C-only.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "73/100",
+          "option_id": "A",
+          "misconception_id": "PROB-E-16-3-11:6-M1",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-ADD",
+          "possible_reasoning": "Add all five occupied disjoint regions including both overlaps.",
+          "likely_misconception": "Add all five occupied disjoint regions including both overlaps.",
+          "correct_principle": "P(A∪B)=P(A)+P(B)−P(A∩B).",
+          "corrective_explanation": "Only the single-event regions are eligible.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "22/100",
+          "option_id": "C",
+          "misconception_id": "PROB-E-16-3-11:6-M2",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-ADD",
+          "possible_reasoning": "Add the two pair-only overlap regions .07+.15.",
+          "likely_misconception": "Add the two pair-only overlap regions .07+.15.",
+          "correct_principle": "P(A∪B)=P(A)+P(B)−P(A∩B).",
+          "corrective_explanation": "Those outcomes belong to two events, not exactly one.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "13/100",
+          "option_id": "D",
+          "misconception_id": "PROB-E-16-3-11:6-M3",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-ADD",
+          "possible_reasoning": "Count only A-only, excluding B-only and C-only.",
+          "likely_misconception": "Count only A-only, excluding B-only and C-only.",
+          "correct_principle": "P(A∪B)=P(A)+P(B)−P(A∩B).",
+          "corrective_explanation": "Add all three single-event regions.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Two-event addition and overlap; stem contains 26 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-E-16-3-22",
+      "question_family_id": "FAM-E-16.3-22",
+      "source": {
+        "source_id": "E",
+        "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+        "filename": "keep216(2).pdf",
+        "pdf_pages": [
+          17
+        ],
+        "printed_pages": [
+          300
+        ],
+        "original_reference": "16.3-22",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-DIGIT",
+      "secondary_competency_ids": [
+        "CP-PERM",
+        "CP-COUNT"
+      ],
+      "primary_microtopic_id": "MT-DIGIT",
+      "difficulty": "medium",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Four-digit numbers are formed from 0,2,3,5 without repetition. Find P(divisible by 5).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1/2"
+        },
+        {
+          "option_id": "B",
+          "text": "5/9"
+        },
+        {
+          "option_id": "C",
+          "text": "11/18"
+        },
+        {
+          "option_id": "D",
+          "text": "4/9"
+        }
+      ],
+      "correct_answer": {
+        "value": "5/9",
+        "option_id": "B"
+      },
+      "solution": "Total 3×3!=18. Ending 0: 3!=6; ending 5: first digit 2 or 3, remaining two positions 2!=2, giving 4. There are 10 favourable outcomes out of 18, giving 10/18 = 5/9. Therefore the answer is 5/9.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Separate valid leading digits from the final-digit restriction."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Respect leading-zero, divisibility and repetition constraints; count valid cases separately."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "Total 3×3!=18. Ending 0: 3!=6; ending 5: first digit 2 or 3, remaining two positions 2!=2, giving 4."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "There are 10 favourable outcomes out of 18, giving 10/18 = 5/9."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Total 3×3!=18. Ending 0: 3!=6; ending 5: first digit 2 or 3, remaining two positions 2!=2, giving 4. There are 10 favourable outcomes out of 18, giving 10/18 = 5/9. Therefore the answer is 5/9. Common pitfalls: Count the complementary event (8 of 18) instead of the event asked.; Include one additional elementary outcome, giving (10+1)/18.; Omit one favourable elementary outcome, giving (10-1)/18.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "4/9",
+          "option_id": "D",
+          "misconception_id": "PROB-E-16-3-22-M1",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-DIGIT",
+          "possible_reasoning": "Count the complementary event (8 of 18) instead of the event asked.",
+          "likely_misconception": "Count the complementary event (8 of 18) instead of the event asked.",
+          "correct_principle": "Respect leading-zero, divisibility and repetition constraints; count valid cases separately.",
+          "corrective_explanation": "Use the requested favourable count 10, not its complement 8.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "11/18",
+          "option_id": "C",
+          "misconception_id": "PROB-E-16-3-22-M2",
+          "category": "counting_error",
+          "microtopic_id": "MT-DIGIT",
+          "possible_reasoning": "Include one additional elementary outcome, giving (10+1)/18.",
+          "likely_misconception": "Include one additional elementary outcome, giving (10+1)/18.",
+          "correct_principle": "Respect leading-zero, divisibility and repetition constraints; count valid cases separately.",
+          "corrective_explanation": "The correct favourable count is 10; check membership against the event definition.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/2",
+          "option_id": "A",
+          "misconception_id": "PROB-E-16-3-22-M3",
+          "category": "counting_error",
+          "microtopic_id": "MT-DIGIT",
+          "possible_reasoning": "Omit one favourable elementary outcome, giving (10-1)/18.",
+          "likely_misconception": "Omit one favourable elementary outcome, giving (10-1)/18.",
+          "correct_principle": "Respect leading-zero, divisibility and repetition constraints; count valid cases separately.",
+          "corrective_explanation": "Enumerate all 10 favourable outcomes before dividing.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 60,
+        "max_seconds": 150,
+        "rationale": "Multiple dependent steps, enumeration, or combination of formulas. Topic: Digit and divisibility restrictions; stem contains 12 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-P-Ill4",
+      "question_family_id": "FAM-P-Ill4",
+      "source": {
+        "source_id": "P",
+        "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+        "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+        "pdf_pages": [
+          5
+        ],
+        "printed_pages": [
+          5
+        ],
+        "original_reference": "Ill4",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-ODDS",
+      "secondary_competency_ids": [
+        "CP-AXIOM"
+      ],
+      "primary_microtopic_id": "MT-ODDS",
+      "difficulty": "medium",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Arrange the letters of INTERMEDIATE uniformly. Find the odds in favour of no two Es adjacent.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "6:11"
+        },
+        {
+          "option_id": "B",
+          "text": "1:1"
+        },
+        {
+          "option_id": "C",
+          "text": "6:5"
+        },
+        {
+          "option_id": "D",
+          "text": "5:6"
+        }
+      ],
+      "correct_answer": {
+        "value": "6:5",
+        "option_id": "C"
+      },
+      "solution": "Total 12!/(2!2!3!); arrange others in 9!/(2!2!) ways, choose 3 of 10 gaps. Probability = [9!C(10,3)/(2!2!)]/[12!/(2!2!3!)]=6/11. Odds=(6/11):(5/11)=6:5. Therefore the answer is 6:5.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Arrange the nine non-E letters and choose distinct gaps."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Odds for E of a:b mean P(E)=a/(a+b); odds against reverse the event."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "Total 12!/(2!2!3!); arrange others in 9!/(2!2!) ways, choose 3 of 10 gaps."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "Probability = [9!C(10,3)/(2!2!)]/[12!/(2!2!3!)]=6/11. Odds=(6/11):(5/11)=6:5."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Total 12!/(2!2!3!); arrange others in 9!/(2!2!) ways, choose 3 of 10 gaps. Probability = [9!C(10,3)/(2!2!)]/[12!/(2!2!3!)]=6/11. Odds=(6/11):(5/11)=6:5. Therefore the answer is 6:5. Common pitfalls: Reverse favourable and unfavourable odds.; Report probability 6/11 as odds.; Assume adjacency and nonadjacency equally likely.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "5:6",
+          "option_id": "D",
+          "misconception_id": "PROB-P-Ill4-M1",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-ODDS",
+          "possible_reasoning": "Reverse favourable and unfavourable odds.",
+          "likely_misconception": "Reverse favourable and unfavourable odds.",
+          "correct_principle": "Odds for E of a:b mean P(E)=a/(a+b); odds against reverse the event.",
+          "corrective_explanation": "Odds in favour are favourable:unfavourable.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "6:11",
+          "option_id": "A",
+          "misconception_id": "PROB-P-Ill4-M2",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-ODDS",
+          "possible_reasoning": "Report probability 6/11 as odds.",
+          "likely_misconception": "Report probability 6/11 as odds.",
+          "correct_principle": "Odds for E of a:b mean P(E)=a/(a+b); odds against reverse the event.",
+          "corrective_explanation": "Odds use unfavourable count in denominator, not total.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1:1",
+          "option_id": "B",
+          "misconception_id": "PROB-P-Ill4-M3",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-ODDS",
+          "possible_reasoning": "Assume adjacency and nonadjacency equally likely.",
+          "likely_misconception": "Assume adjacency and nonadjacency equally likely.",
+          "correct_principle": "Odds for E of a:b mean P(E)=a/(a+b); odds against reverse the event.",
+          "corrective_explanation": "Count admissible arrangements.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 60,
+        "max_seconds": 150,
+        "rationale": "Multiple dependent steps, enumeration, or combination of formulas. Topic: Odds and probabilities; stem contains 16 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-P-Ill10",
+      "question_family_id": "FAM-P-Ill10",
+      "source": {
+        "source_id": "P",
+        "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+        "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+        "pdf_pages": [
+          9
+        ],
+        "printed_pages": [
+          9
+        ],
+        "original_reference": "Ill10",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-COND",
+      "secondary_competency_ids": [
+        "CP-COUNT",
+        "CP-SET"
+      ],
+      "primary_microtopic_id": "MT-COND",
+      "difficulty": "easy",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Two fair dice are rolled. Given that the second die shows 4, find P(sum 8).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1/6"
+        },
+        {
+          "option_id": "B",
+          "text": "1/36"
+        },
+        {
+          "option_id": "C",
+          "text": "1/5"
+        },
+        {
+          "option_id": "D",
+          "text": "5/36"
+        }
+      ],
+      "correct_answer": {
+        "value": "1/6",
+        "option_id": "A"
+      },
+      "solution": "Conditional sample space {(1,4),…,(6,4)}; only (4,4) qualifies. There are 1 favourable outcomes out of 6, giving 1/6 = 1/6. Therefore the answer is 1/6.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Identify the elementary outcomes and count those satisfying the requested condition."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "P(A|B)=P(A∩B)/P(B), provided P(B)>0."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "Conditional sample space {(1,4),…,(6,4)}; only (4,4) qualifies. There are 1 favourable outcomes out of 6, giving 1/6 = 1/6.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Conditional sample space {(1,4),…,(6,4)}; only (4,4) qualifies. There are 1 favourable outcomes out of 6, giving 1/6 = 1/6. Therefore the answer is 1/6. Common pitfalls: Compute unconditional probability of sum 8.; Compute joint probability of (4,4).; Condition on sum 8 and ask second die 4.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "5/36",
+          "option_id": "D",
+          "misconception_id": "PROB-P-Ill10-M1",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-COND",
+          "possible_reasoning": "Compute unconditional probability of sum 8.",
+          "likely_misconception": "Compute unconditional probability of sum 8.",
+          "correct_principle": "P(A|B)=P(A∩B)/P(B), provided P(B)>0.",
+          "corrective_explanation": "Restrict to second die 4.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/36",
+          "option_id": "B",
+          "misconception_id": "PROB-P-Ill10-M2",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-COND",
+          "possible_reasoning": "Compute joint probability of (4,4).",
+          "likely_misconception": "Compute joint probability of (4,4).",
+          "correct_principle": "P(A|B)=P(A∩B)/P(B), provided P(B)>0.",
+          "corrective_explanation": "Divide by P(second die 4)=1/6.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/5",
+          "option_id": "C",
+          "misconception_id": "PROB-P-Ill10-M3",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-COND",
+          "possible_reasoning": "Condition on sum 8 and ask second die 4.",
+          "likely_misconception": "Condition on sum 8 and ask second die 4.",
+          "correct_principle": "P(A|B)=P(A∩B)/P(B), provided P(B)>0.",
+          "corrective_explanation": "Condition on second die 4, not sum 8.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Conditional probability; stem contains 15 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-P-Ill18",
+      "question_family_id": "FAM-P-Ill18",
+      "source": {
+        "source_id": "P",
+        "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+        "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+        "pdf_pages": [
+          11
+        ],
+        "printed_pages": [
+          11
+        ],
+        "original_reference": "Ill18",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": {
+        "name": "IIT",
+        "year": 1992,
+        "shift": null,
+        "metadata_status": "as supplied"
+      },
+      "primary_competency_id": "CP-INDEP",
+      "secondary_competency_ids": [
+        "CP-MULT"
+      ],
+      "primary_microtopic_id": "MT-INDEP",
+      "difficulty": "hard",
+      "cognitive_level": "analyze",
+      "response_type": "single_correct_mcq",
+      "question": "Draw twice with replacement from 50 defective and 50 good bulbs. A: first defective; B: second good; C: both same quality. Which independence statement holds?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Mutually independent"
+        },
+        {
+          "option_id": "B",
+          "text": "No pair is independent"
+        },
+        {
+          "option_id": "C",
+          "text": "Only A and B independent"
+        },
+        {
+          "option_id": "D",
+          "text": "Pairwise independent but not mutually independent"
+        }
+      ],
+      "correct_answer": {
+        "value": "Pairwise independent but not mutually independent",
+        "option_id": "D"
+      },
+      "solution": "Each string probability 1/4; each event probability 1/2; each pair intersection 1/4. Triple intersection is empty, so 0≠1/8. Pairwise but not mutual independence. Therefore the answer is Pairwise independent but not mutually independent.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Compute probabilities for the four quality strings DD,DG,GD,GG."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "For independent events P(A∩B)=P(A)P(B); replacement typically restores probabilities."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "Each string probability 1/4; each event probability 1/2; each pair intersection 1/4."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "Triple intersection is empty, so 0≠1/8. Pairwise but not mutual independence."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Each string probability 1/4; each event probability 1/2; each pair intersection 1/4. Triple intersection is empty, so 0≠1/8. Pairwise but not mutual independence. Therefore the answer is Pairwise independent but not mutually independent. Common pitfalls: Check only pairwise products.; Treat dependence of the triple as dependence of each pair.; Assume C depends on each individual outcome.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "Mutually independent",
+          "option_id": "A",
+          "misconception_id": "PROB-P-Ill18-M1",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-INDEP",
+          "possible_reasoning": "Check only pairwise products.",
+          "likely_misconception": "Check only pairwise products.",
+          "correct_principle": "For independent events P(A∩B)=P(A)P(B); replacement typically restores probabilities.",
+          "corrective_explanation": "Triple intersection is empty, but product is 1/8.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "No pair is independent",
+          "option_id": "B",
+          "misconception_id": "PROB-P-Ill18-M2",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-INDEP",
+          "possible_reasoning": "Treat dependence of the triple as dependence of each pair.",
+          "likely_misconception": "Treat dependence of the triple as dependence of each pair.",
+          "correct_principle": "For independent events P(A∩B)=P(A)P(B); replacement typically restores probabilities.",
+          "corrective_explanation": "Pair intersections are each 1/4.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "Only A and B independent",
+          "option_id": "C",
+          "misconception_id": "PROB-P-Ill18-M3",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-INDEP",
+          "possible_reasoning": "Assume C depends on each individual outcome.",
+          "likely_misconception": "Assume C depends on each individual outcome.",
+          "correct_principle": "For independent events P(A∩B)=P(A)P(B); replacement typically restores probabilities.",
+          "corrective_explanation": "Each individual quality event intersects C with probability 1/4.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 120,
+        "max_seconds": 300,
+        "rationale": "Multi-case reasoning, recurrence, conditional inference or advanced computation. Topic: Independence and repeated trials; stem contains 25 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-P-Ill26",
+      "question_family_id": "FAM-P-Ill26",
+      "source": {
+        "source_id": "P",
+        "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+        "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+        "pdf_pages": [
+          16
+        ],
+        "printed_pages": [
+          16
+        ],
+        "original_reference": "Ill26",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-BAYES",
+      "secondary_competency_ids": [
+        "CP-TOTAL",
+        "CP-COND"
+      ],
+      "primary_microtopic_id": "MT-BAYES",
+      "difficulty": "medium",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Three boxes contain GG,SS,GS coins respectively. Pick one uniformly and draw a coin uniformly. Given gold drawn, find P(other coin is gold).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1/2"
+        },
+        {
+          "option_id": "B",
+          "text": "2/3"
+        },
+        {
+          "option_id": "C",
+          "text": "1"
+        },
+        {
+          "option_id": "D",
+          "text": "1/3"
+        }
+      ],
+      "correct_answer": {
+        "value": "2/3",
+        "option_id": "B"
+      },
+      "solution": "Gold likelihoods are 1,0,1/2 with priors 1/3 each. P(GG|gold)=(1/3)/(1/3+1/6)=2/3. Therefore the answer is 2/3.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Choose the relevant probability rule and identify the event or conditioning cases before substituting."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "P(H_i|E)=P(H_i)P(E|H_i)/Σ P(H_j)P(E|H_j)."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "Gold likelihoods are 1,0,1/2 with priors 1/3 each."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "P(GG|gold)=(1/3)/(1/3+1/6)=2/3."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Gold likelihoods are 1,0,1/2 with priors 1/3 each. P(GG|gold)=(1/3)/(1/3+1/6)=2/3. Therefore the answer is 2/3. Common pitfalls: Retain two gold-capable boxes and give them equal posterior weights.; Use prior probability of GG.; Use likelihood P(gold|GG) as posterior.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "1/2",
+          "option_id": "A",
+          "misconception_id": "PROB-P-Ill26-M1",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-BAYES",
+          "possible_reasoning": "Retain two gold-capable boxes and give them equal posterior weights.",
+          "likely_misconception": "Retain two gold-capable boxes and give them equal posterior weights.",
+          "correct_principle": "P(H_i|E)=P(H_i)P(E|H_i)/Σ P(H_j)P(E|H_j).",
+          "corrective_explanation": "GG has two qualifying coin outcomes; GS one.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/3",
+          "option_id": "D",
+          "misconception_id": "PROB-P-Ill26-M2",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-BAYES",
+          "possible_reasoning": "Use prior probability of GG.",
+          "likely_misconception": "Use prior probability of GG.",
+          "correct_principle": "P(H_i|E)=P(H_i)P(E|H_i)/Σ P(H_j)P(E|H_j).",
+          "corrective_explanation": "Update on observed gold.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1",
+          "option_id": "C",
+          "misconception_id": "PROB-P-Ill26-M3",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-BAYES",
+          "possible_reasoning": "Use likelihood P(gold|GG) as posterior.",
+          "likely_misconception": "Use likelihood P(gold|GG) as posterior.",
+          "correct_principle": "P(H_i|E)=P(H_i)P(E|H_i)/Σ P(H_j)P(E|H_j).",
+          "corrective_explanation": "Normalize against all gold paths.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 60,
+        "max_seconds": 150,
+        "rationale": "Multiple dependent steps, enumeration, or combination of formulas. Topic: Bayes and posterior source inference; stem contains 22 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-P-Ill28:3",
+      "question_family_id": "FAM-P-Ill28",
+      "source": {
+        "source_id": "P",
+        "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+        "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+        "pdf_pages": [
+          17,
+          18
+        ],
+        "printed_pages": [
+          17,
+          18
+        ],
+        "original_reference": "Ill28:3",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-TREE",
+      "secondary_competency_ids": [
+        "CP-MULT",
+        "CP-TOTAL"
+      ],
+      "primary_microtopic_id": "MT-TREE",
+      "difficulty": "hard",
+      "cognitive_level": "analyze",
+      "response_type": "single_correct_mcq",
+      "question": "Initially 1 red and 2 blue balls. Draw one, replace it and add another of the same colour; perform three trials. Find P(all red given all three same colour).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1/10"
+        },
+        {
+          "option_id": "B",
+          "text": "1/5"
+        },
+        {
+          "option_id": "C",
+          "text": "1/2"
+        },
+        {
+          "option_id": "D",
+          "text": "4/5"
+        }
+      ],
+      "correct_answer": {
+        "value": "1/5",
+        "option_id": "B"
+      },
+      "solution": "P(RRR)=(1/3)(2/4)(3/5)=1/10. P(BBB)=(2/3)(3/4)(4/5)=2/5. Condition on their disjoint union. The conditional ratio is (1/10)/(1/10+2/5)=1/5.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Follow each conditional path and update the bag composition after every draw."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Multiply conditional probabilities along each path and sum mutually exclusive paths."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "P(RRR)=(1/3)(2/4)(3/5)=1/10. P(BBB)=(2/3)(3/4)(4/5)=2/5. Condition on their disjoint union."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "The conditional ratio is (1/10)/(1/10+2/5)=1/5."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "P(RRR)=(1/3)(2/4)(3/5)=1/10. P(BBB)=(2/3)(3/4)(4/5)=2/5. Condition on their disjoint union. The conditional ratio is (1/10)/(1/10+2/5)=1/5. Common mistakes: Return unconditional P(RRR).; Assume the two monochromatic outcomes are equally likely.; Compute P(BBB|monochromatic) instead.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "1/10",
+          "option_id": "A",
+          "misconception_id": "PROB-P-Ill28:3-M1",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-TREE",
+          "possible_reasoning": "Return unconditional P(RRR).",
+          "likely_misconception": "Return unconditional P(RRR).",
+          "correct_principle": "Multiply conditional probabilities along each path and sum mutually exclusive paths.",
+          "corrective_explanation": "Divide by probability of either all-red or all-blue.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/2",
+          "option_id": "C",
+          "misconception_id": "PROB-P-Ill28:3-M2",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-TREE",
+          "possible_reasoning": "Assume the two monochromatic outcomes are equally likely.",
+          "likely_misconception": "Assume the two monochromatic outcomes are equally likely.",
+          "correct_principle": "Multiply conditional probabilities along each path and sum mutually exclusive paths.",
+          "corrective_explanation": "Their path probabilities differ.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "4/5",
+          "option_id": "D",
+          "misconception_id": "PROB-P-Ill28:3-M3",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-TREE",
+          "possible_reasoning": "Compute P(BBB|monochromatic) instead.",
+          "likely_misconception": "Compute P(BBB|monochromatic) instead.",
+          "correct_principle": "Multiply conditional probabilities along each path and sum mutually exclusive paths.",
+          "corrective_explanation": "Use the RRR path in the numerator.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 120,
+        "max_seconds": 300,
+        "rationale": "Multi-case reasoning, recurrence, conditional inference or advanced computation. Topic: Changing urn composition and path enumeration; stem contains 29 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-P-Ill30",
+      "question_family_id": "FAM-P-Ill30",
+      "source": {
+        "source_id": "P",
+        "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+        "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+        "pdf_pages": [
+          18
+        ],
+        "printed_pages": [
+          18
+        ],
+        "original_reference": "Ill30",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-DIST",
+      "secondary_competency_ids": [
+        "CP-AXIOM",
+        "CP-COUNT"
+      ],
+      "primary_microtopic_id": "MT-DIST",
+      "difficulty": "medium",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "A binomial distribution has mean 4 and variance 2. Find P(exactly 2 successes).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1/4"
+        },
+        {
+          "option_id": "B",
+          "text": "1/256"
+        },
+        {
+          "option_id": "C",
+          "text": "35/128"
+        },
+        {
+          "option_id": "D",
+          "text": "7/64"
+        }
+      ],
+      "correct_answer": {
+        "value": "7/64",
+        "option_id": "D"
+      },
+      "solution": "np=4, np(1−p)=2 ⇒ 1−p=1/2 ⇒ p=1/2,n=8. C(8,2)(1/2)^8=28/256=7/64. Therefore the answer is 7/64.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Choose the relevant probability rule and identify the event or conditioning cases before substituting."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Sum p_i over desired outcomes; E[X]=Σx_i p_i and Var(X)=Σx_i²p_i−E[X]²."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "np=4, np(1−p)=2 ⇒ 1−p=1/2 ⇒ p=1/2,n=8."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "C(8,2)(1/2)^8=28/256=7/64."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "np=4, np(1−p)=2 ⇒ 1−p=1/2 ⇒ p=1/2,n=8. C(8,2)(1/2)^8=28/256=7/64. Therefore the answer is 7/64. Common pitfalls: Use probability of one particular two-success string.; Compute probability at the mean X=4.; Use just p².."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "1/256",
+          "option_id": "B",
+          "misconception_id": "PROB-P-Ill30-M1",
+          "category": "counting_error",
+          "microtopic_id": "MT-DIST",
+          "possible_reasoning": "Use probability of one particular two-success string.",
+          "likely_misconception": "Use probability of one particular two-success string.",
+          "correct_principle": "Sum p_i over desired outcomes; E[X]=Σx_i p_i and Var(X)=Σx_i²p_i−E[X]².",
+          "corrective_explanation": "Multiply by C(8,2).",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "35/128",
+          "option_id": "C",
+          "misconception_id": "PROB-P-Ill30-M2",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-DIST",
+          "possible_reasoning": "Compute probability at the mean X=4.",
+          "likely_misconception": "Compute probability at the mean X=4.",
+          "correct_principle": "Sum p_i over desired outcomes; E[X]=Σx_i p_i and Var(X)=Σx_i²p_i−E[X]².",
+          "corrective_explanation": "Target X=2.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/4",
+          "option_id": "A",
+          "misconception_id": "PROB-P-Ill30-M3",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-DIST",
+          "possible_reasoning": "Use just p².",
+          "likely_misconception": "Use just p².",
+          "correct_principle": "Sum p_i over desired outcomes; E[X]=Σx_i p_i and Var(X)=Σx_i²p_i−E[X]².",
+          "corrective_explanation": "Include six failures and count all placements.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 60,
+        "max_seconds": 150,
+        "rationale": "Multiple dependent steps, enumeration, or combination of formulas. Topic: Discrete probability distributions and moments; stem contains 13 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-P-Ill31",
+      "question_family_id": "FAM-P-Ill31",
+      "source": {
+        "source_id": "P",
+        "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+        "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+        "pdf_pages": [
+          19
+        ],
+        "printed_pages": [
+          19
+        ],
+        "original_reference": "Ill31",
+        "editorial_note": "Options may be adapted to elicit specific error patterns."
+      },
+      "exam": null,
+      "primary_competency_id": "CP-GEOM",
+      "secondary_competency_ids": [
+        "CP-COUNT"
+      ],
+      "primary_microtopic_id": "MT-GEOM",
+      "difficulty": "hard",
+      "cognitive_level": "analyze",
+      "response_type": "single_correct_mcq",
+      "question": "Two independent uniform cut points are placed on a wire of length L. Find P(the three pieces can form a nondegenerate triangle).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1/8"
+        },
+        {
+          "option_id": "B",
+          "text": "1/2"
+        },
+        {
+          "option_id": "C",
+          "text": "1/4"
+        },
+        {
+          "option_id": "D",
+          "text": "3/4"
+        }
+      ],
+      "correct_answer": {
+        "value": "1/4",
+        "option_id": "C"
+      },
+      "solution": "Let first two piece lengths x,y>0 with x+y<L. Uniform ordered cut points induce uniform density on this triangle; third length L−x−y. Triangle condition x<L/2,y<L/2,x+y>L/2. Favourable area L²/8; total L²/2; ratio 1/4. Therefore the answer is 1/4.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Choose the relevant probability rule and identify the event or conditioning cases before substituting."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "For a uniform point, probability is the favourable length or area divided by total length or area."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "Let first two piece lengths x,y>0 with x+y<L. Uniform ordered cut points induce uniform density on this triangle; third length L−x−y. Triangle condition x<L/2,y<L/2,x+y>L/2."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "Favourable area L²/8; total L²/2; ratio 1/4."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Let first two piece lengths x,y>0 with x+y<L. Uniform ordered cut points induce uniform density on this triangle; third length L−x−y. Triangle condition x<L/2,y<L/2,x+y>L/2. Favourable area L²/8; total L²/2; ratio 1/4. Therefore the answer is 1/4. Common pitfalls: Compute the complement: one piece at least L/2.; Require only one particular piece to be shorter than half.; Divide favourable area L²/8 by square L² rather than triangular ordered-cut region.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "3/4",
+          "option_id": "D",
+          "misconception_id": "PROB-P-Ill31-M1",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-GEOM",
+          "possible_reasoning": "Compute the complement: one piece at least L/2.",
+          "likely_misconception": "Compute the complement: one piece at least L/2.",
+          "correct_principle": "For a uniform point, probability is the favourable length or area divided by total length or area.",
+          "corrective_explanation": "All three pieces must be shorter than L/2.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/2",
+          "option_id": "B",
+          "misconception_id": "PROB-P-Ill31-M2",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-GEOM",
+          "possible_reasoning": "Require only one particular piece to be shorter than half.",
+          "likely_misconception": "Require only one particular piece to be shorter than half.",
+          "correct_principle": "For a uniform point, probability is the favourable length or area divided by total length or area.",
+          "corrective_explanation": "Apply all three triangle inequalities jointly.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/8",
+          "option_id": "A",
+          "misconception_id": "PROB-P-Ill31-M3",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-GEOM",
+          "possible_reasoning": "Divide favourable area L²/8 by square L² rather than triangular ordered-cut region.",
+          "likely_misconception": "Divide favourable area L²/8 by square L² rather than triangular ordered-cut region.",
+          "correct_principle": "For a uniform point, probability is the favourable length or area divided by total length or area.",
+          "corrective_explanation": "Total area in piece coordinates is L²/2.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 120,
+        "max_seconds": 300,
+        "rationale": "Multi-case reasoning, recurrence, conditional inference or advanced computation. Topic: Uniform geometric probability; stem contains 22 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-J-1",
+      "question_family_id": "FAM-J-1",
+      "source": {
+        "source_id": "J",
+        "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+        "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ],
+        "original_reference": "1",
+        "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options."
+      },
+      "exam": {
+        "name": "JEE Main",
+        "date": "29 Jan 2024",
+        "year": 2024,
+        "shift": 2,
+        "metadata_status": "as supplied, not independently verified",
+        "source_answer_key": "B"
+      },
+      "primary_competency_id": "CP-THREE",
+      "secondary_competency_ids": [
+        "CP-ADD"
+      ],
+      "primary_microtopic_id": "MT-THREE",
+      "difficulty": "easy",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Choose one integer uniformly from 1 through 50. Find P(divisible by at least one of 4, 6, 7).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "27/50"
+        },
+        {
+          "option_id": "B",
+          "text": "21/50"
+        },
+        {
+          "option_id": "C",
+          "text": "11/25"
+        },
+        {
+          "option_id": "D",
+          "text": "8/25"
+        }
+      ],
+      "correct_answer": {
+        "value": "21/50",
+        "option_id": "B"
+      },
+      "solution": "Counts: 12,8,7. Pair overlaps: floor(50/12)=4, floor(50/28)=1, floor(50/42)=1. Triple LCM 84 exceeds 50. 12+8+7−4−1−1=21; probability 21/50. Therefore the answer is 21/50.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Count multiples and use their least common multiples."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Add singles, subtract all pair intersections, add the triple intersection."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "Counts: 12,8,7. Pair overlaps: floor(50/12)=4, floor(50/28)=1, floor(50/42)=1. Triple LCM 84 exceeds 50. 12+8+7−4−1−1=21; probability 21/50.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Counts: 12,8,7. Pair overlaps: floor(50/12)=4, floor(50/28)=1, floor(50/42)=1. Triple LCM 84 exceeds 50. 12+8+7−4−1−1=21; probability 21/50. Therefore the answer is 21/50. Common pitfalls: Count multiples of 4 or 6 only: (12+8−4)/50.; Add 12+8+7 without overlap correction.; Subtract the overlaps for 12 and 28 but omit 42: (27−4−1)/50.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "8/25",
+          "option_id": "D",
+          "misconception_id": "PROB-J-1-M1",
+          "category": "counting_error",
+          "microtopic_id": "MT-THREE",
+          "possible_reasoning": "Count multiples of 4 or 6 only: (12+8−4)/50.",
+          "likely_misconception": "Count multiples of 4 or 6 only: (12+8−4)/50.",
+          "correct_principle": "Add singles, subtract all pair intersections, add the triple intersection.",
+          "corrective_explanation": "Include the multiples of 7 and their intersections.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "27/50",
+          "option_id": "A",
+          "misconception_id": "PROB-J-1-M2",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-THREE",
+          "possible_reasoning": "Add 12+8+7 without overlap correction.",
+          "likely_misconception": "Add 12+8+7 without overlap correction.",
+          "correct_principle": "Add singles, subtract all pair intersections, add the triple intersection.",
+          "corrective_explanation": "Subtract multiples of 12,28,42.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "11/25",
+          "option_id": "C",
+          "misconception_id": "PROB-J-1-M3",
+          "category": "counting_error",
+          "microtopic_id": "MT-THREE",
+          "possible_reasoning": "Subtract the overlaps for 12 and 28 but omit 42: (27−4−1)/50.",
+          "likely_misconception": "Subtract the overlaps for 12 and 28 but omit 42: (27−4−1)/50.",
+          "correct_principle": "Add singles, subtract all pair intersections, add the triple intersection.",
+          "corrective_explanation": "Subtract the one common multiple of 6 and 7.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Three-event inclusion-exclusion; stem contains 18 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-J-2",
+      "question_family_id": "FAM-J-2",
+      "source": {
+        "source_id": "J",
+        "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+        "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ],
+        "original_reference": "2",
+        "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options."
+      },
+      "exam": {
+        "name": "JEE Main",
+        "date": "31 Jan 2024",
+        "year": 2024,
+        "shift": 1,
+        "metadata_status": "as supplied, not independently verified",
+        "source_answer_key": "D"
+      },
+      "primary_competency_id": "CP-INDEP",
+      "secondary_competency_ids": [
+        "CP-MULT"
+      ],
+      "primary_microtopic_id": "MT-INDEP",
+      "difficulty": "easy",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "A box has 10 red,30 white,20 blue,15 orange marbles. Draw twice with replacement. Find P(red then white).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "2/25"
+        },
+        {
+          "option_id": "B",
+          "text": "4/75"
+        },
+        {
+          "option_id": "C",
+          "text": "2/37"
+        },
+        {
+          "option_id": "D",
+          "text": "4/25"
+        }
+      ],
+      "correct_answer": {
+        "value": "4/75",
+        "option_id": "B"
+      },
+      "solution": "Total=75. Independent probabilities red=10/75, white=30/75. Multiply (10/75)(30/75)=4/75. Therefore the answer is 4/75.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "With replacement, the second draw uses the same total."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "For independent events P(A∩B)=P(A)P(B); replacement typically restores probabilities."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "Total=75. Independent probabilities red=10/75, white=30/75. Multiply (10/75)(30/75)=4/75.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Total=75. Independent probabilities red=10/75, white=30/75. Multiply (10/75)(30/75)=4/75. Therefore the answer is 4/75. Common pitfalls: Multiply P(red) by P(not white)=(10/75)(45/75).; Compute two white draws: (30/75)^2.; Use (10/75)(30/74), treating draws as without replacement.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "2/25",
+          "option_id": "A",
+          "misconception_id": "PROB-J-2-M1",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-INDEP",
+          "possible_reasoning": "Multiply P(red) by P(not white)=(10/75)(45/75).",
+          "likely_misconception": "Multiply P(red) by P(not white)=(10/75)(45/75).",
+          "correct_principle": "For independent events P(A∩B)=P(A)P(B); replacement typically restores probabilities.",
+          "corrective_explanation": "The second draw must be white, not nonwhite.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "4/25",
+          "option_id": "D",
+          "misconception_id": "PROB-J-2-M2",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-INDEP",
+          "possible_reasoning": "Compute two white draws: (30/75)^2.",
+          "likely_misconception": "Compute two white draws: (30/75)^2.",
+          "correct_principle": "For independent events P(A∩B)=P(A)P(B); replacement typically restores probabilities.",
+          "corrective_explanation": "Use red for the first draw.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "2/37",
+          "option_id": "C",
+          "misconception_id": "PROB-J-2-M3",
+          "category": "procedural_mistake",
+          "microtopic_id": "MT-INDEP",
+          "possible_reasoning": "Use (10/75)(30/74), treating draws as without replacement.",
+          "likely_misconception": "Use (10/75)(30/74), treating draws as without replacement.",
+          "correct_principle": "For independent events P(A∩B)=P(A)P(B); replacement typically restores probabilities.",
+          "corrective_explanation": "Replacement restores 75 marbles.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Independence and repeated trials; stem contains 17 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-J-3",
+      "question_family_id": "FAM-J-3",
+      "source": {
+        "source_id": "J",
+        "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+        "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ],
+        "original_reference": "3",
+        "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options."
+      },
+      "exam": {
+        "name": "JEE Main",
+        "date": "23 Jan 2025",
+        "year": 2025,
+        "shift": 2,
+        "metadata_status": "as supplied, not independently verified",
+        "source_answer_key": "B"
+      },
+      "primary_competency_id": "CP-COMB",
+      "secondary_competency_ids": [
+        "CP-COUNT"
+      ],
+      "primary_microtopic_id": "MT-COMB",
+      "difficulty": "easy",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Select two distinct unit cells uniformly from a 4×4 square grid. Find P(they do not share an edge).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "13/20"
+        },
+        {
+          "option_id": "B",
+          "text": "1/5"
+        },
+        {
+          "option_id": "C",
+          "text": "3/5"
+        },
+        {
+          "option_id": "D",
+          "text": "4/5"
+        }
+      ],
+      "correct_answer": {
+        "value": "4/5",
+        "option_id": "D"
+      },
+      "solution": "Total pairs C(16,2)=120; horizontal 4×3=12 and vertical 4×3=12. P(no edge)=1−24/120=4/5. Therefore the answer is 4/5.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Count shared horizontal and vertical edges, then complement."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "Total pairs C(16,2)=120; horizontal 4×3=12 and vertical 4×3=12. P(no edge)=1−24/120=4/5.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Total pairs C(16,2)=120; horizontal 4×3=12 and vertical 4×3=12. P(no edge)=1−24/120=4/5. Therefore the answer is 4/5. Common pitfalls: Count each adjacent pair twice (48) but keep unordered denominator 120.; Calculate adjacent rather than nonadjacent pairs.; Treat all 18 diagonal-corner neighbours as edge-sharing too: 1−(24+18)/120.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "3/5",
+          "option_id": "C",
+          "misconception_id": "PROB-J-3-M1",
+          "category": "counting_error",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Count each adjacent pair twice (48) but keep unordered denominator 120.",
+          "likely_misconception": "Count each adjacent pair twice (48) but keep unordered denominator 120.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "Use 24 unordered edges.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/5",
+          "option_id": "B",
+          "misconception_id": "PROB-J-3-M2",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Calculate adjacent rather than nonadjacent pairs.",
+          "likely_misconception": "Calculate adjacent rather than nonadjacent pairs.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "Subtract the adjacent probability from 1.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "13/20",
+          "option_id": "A",
+          "misconception_id": "PROB-J-3-M3",
+          "category": "counting_error",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Treat all 18 diagonal-corner neighbours as edge-sharing too: 1−(24+18)/120.",
+          "likely_misconception": "Treat all 18 diagonal-corner neighbours as edge-sharing too: 1−(24+18)/120.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "Only horizontal and vertical shared edges qualify.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Unordered selection and combinations; stem contains 18 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-J-4",
+      "question_family_id": "FAM-J-4",
+      "source": {
+        "source_id": "J",
+        "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+        "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          1
+        ],
+        "original_reference": "4",
+        "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options."
+      },
+      "exam": {
+        "name": "JEE Main",
+        "date": "5 Apr 2026",
+        "year": 2026,
+        "shift": 2,
+        "metadata_status": "as supplied, not independently verified",
+        "source_answer_key": "B"
+      },
+      "primary_competency_id": "CP-TOTAL",
+      "secondary_competency_ids": [
+        "CP-PART",
+        "CP-MULT"
+      ],
+      "primary_microtopic_id": "MT-TOTAL",
+      "difficulty": "easy",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "A and B become captain with probabilities .6 and .4; their respective team win probabilities are .8 and .7. Find overall P(win).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "37/50"
+        },
+        {
+          "option_id": "B",
+          "text": "3/4"
+        },
+        {
+          "option_id": "C",
+          "text": "12/25"
+        },
+        {
+          "option_id": "D",
+          "text": "19/25"
+        }
+      ],
+      "correct_answer": {
+        "value": "19/25",
+        "option_id": "D"
+      },
+      "solution": "Captain events partition the space; joint path probabilities .6×.8 and .4×.7. Add .48+.28=.76. Therefore the answer is 19/25.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Separate win outcomes by captain."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "P(E)=Σ P(H_i)P(E|H_i), where the H_i form a partition."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the calculation (stages 3–4)",
+          "content": "Captain events partition the space; joint path probabilities .6×.8 and .4×.7. Add .48+.28=.76.",
+          "combined_stages": [
+            3,
+            4
+          ]
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "Captain events partition the space; joint path probabilities .6×.8 and .4×.7. Add .48+.28=.76. Therefore the answer is 19/25. Common pitfalls: Reverse captain weights: .4×.8+.6×.7=.74.; Take the unweighted mean (.8+.7)/2.; Count only the A-captain winning path .6×.8.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "37/50",
+          "option_id": "A",
+          "misconception_id": "PROB-J-4-M1",
+          "category": "procedural_mistake",
+          "microtopic_id": "MT-TOTAL",
+          "possible_reasoning": "Reverse captain weights: .4×.8+.6×.7=.74.",
+          "likely_misconception": "Reverse captain weights: .4×.8+.6×.7=.74.",
+          "correct_principle": "P(E)=Σ P(H_i)P(E|H_i), where the H_i form a partition.",
+          "corrective_explanation": "Match each conditional win chance to its captain.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "3/4",
+          "option_id": "B",
+          "misconception_id": "PROB-J-4-M2",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-TOTAL",
+          "possible_reasoning": "Take the unweighted mean (.8+.7)/2.",
+          "likely_misconception": "Take the unweighted mean (.8+.7)/2.",
+          "correct_principle": "P(E)=Σ P(H_i)P(E|H_i), where the H_i form a partition.",
+          "corrective_explanation": "Captain choices have unequal weights.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "12/25",
+          "option_id": "C",
+          "misconception_id": "PROB-J-4-M3",
+          "category": "counting_error",
+          "microtopic_id": "MT-TOTAL",
+          "possible_reasoning": "Count only the A-captain winning path .6×.8.",
+          "likely_misconception": "Count only the A-captain winning path .6×.8.",
+          "correct_principle": "P(E)=Σ P(H_i)P(E|H_i), where the H_i form a partition.",
+          "corrective_explanation": "Add the B-captain winning path.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 25,
+        "max_seconds": 75,
+        "rationale": "One or two focused reasoning steps; basic counting or arithmetic. Topic: Partition / total probability; stem contains 22 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-J-5",
+      "question_family_id": "FAM-J-5",
+      "source": {
+        "source_id": "J",
+        "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+        "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ],
+        "original_reference": "5",
+        "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options."
+      },
+      "exam": {
+        "name": "JEE Main",
+        "date": "27 Jan 2024",
+        "year": 2024,
+        "shift": 2,
+        "metadata_status": "as supplied, not independently verified",
+        "source_answer_key": "C"
+      },
+      "primary_competency_id": "CP-MULT",
+      "secondary_competency_ids": [
+        "CP-COND"
+      ],
+      "primary_microtopic_id": "MT-MULT",
+      "difficulty": "medium",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "An urn holds 6 white and 9 black balls. Draw two groups of four without replacement. Find P(all white first, all black second).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1/91"
+        },
+        {
+          "option_id": "B",
+          "text": "6/5915"
+        },
+        {
+          "option_id": "C",
+          "text": "3/715"
+        },
+        {
+          "option_id": "D",
+          "text": "6/715"
+        }
+      ],
+      "correct_answer": {
+        "value": "3/715",
+        "option_id": "C"
+      },
+      "solution": "P(first)=C(6,4)/C(15,4)=15/1365. Given this result there are 2 white and 9 black in 11, so P(second|first)=C(9,4)/C(11,4)=126/330. (15/1365)(126/330)=3/715. Therefore the answer is 3/715.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "The second group is sampled after the four white balls are removed."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "P(A∩B)=P(A)P(B|A); update counts after non-replaced draws."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "P(first)=C(6,4)/C(15,4)=15/1365. Given this result there are 2 white and 9 black in 11, so P(second|first)=C(9,4)/C(11,4)=126/330."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "(15/1365)(126/330)=3/715."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "P(first)=C(6,4)/C(15,4)=15/1365. Given this result there are 2 white and 9 black in 11, so P(second|first)=C(9,4)/C(11,4)=126/330. (15/1365)(126/330)=3/715. Therefore the answer is 3/715. Common pitfalls: Use original 15-ball denominator for both groups.; Count only the all-white first group.; Double the requested ordered colour sequence to include black-first as well.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "6/5915",
+          "option_id": "B",
+          "misconception_id": "PROB-J-5-M1",
+          "category": "procedural_mistake",
+          "microtopic_id": "MT-MULT",
+          "possible_reasoning": "Use original 15-ball denominator for both groups.",
+          "likely_misconception": "Use original 15-ball denominator for both groups.",
+          "correct_principle": "P(A∩B)=P(A)P(B|A); update counts after non-replaced draws.",
+          "corrective_explanation": "After first four white balls, 11 balls remain.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/91",
+          "option_id": "A",
+          "misconception_id": "PROB-J-5-M2",
+          "category": "counting_error",
+          "microtopic_id": "MT-MULT",
+          "possible_reasoning": "Count only the all-white first group.",
+          "likely_misconception": "Count only the all-white first group.",
+          "correct_principle": "P(A∩B)=P(A)P(B|A); update counts after non-replaced draws.",
+          "corrective_explanation": "Multiply by conditional chance second group is all black.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "6/715",
+          "option_id": "D",
+          "misconception_id": "PROB-J-5-M3",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-MULT",
+          "possible_reasoning": "Double the requested ordered colour sequence to include black-first as well.",
+          "likely_misconception": "Double the requested ordered colour sequence to include black-first as well.",
+          "correct_principle": "P(A∩B)=P(A)P(B|A); update counts after non-replaced draws.",
+          "corrective_explanation": "Only white-first then black is requested.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 60,
+        "max_seconds": 150,
+        "rationale": "Multiple dependent steps, enumeration, or combination of formulas. Topic: Multiplication and sequential dependence; stem contains 23 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-J-6",
+      "question_family_id": "FAM-J-6",
+      "source": {
+        "source_id": "J",
+        "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+        "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ],
+        "original_reference": "6",
+        "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options."
+      },
+      "exam": {
+        "name": "JEE Main",
+        "date": "22 Jan 2025",
+        "year": 2025,
+        "shift": 2,
+        "metadata_status": "as supplied, not independently verified",
+        "source_answer_key": "D"
+      },
+      "primary_competency_id": "CP-COND",
+      "secondary_competency_ids": [
+        "CP-SET",
+        "CP-ADD",
+        "CP-COMP"
+      ],
+      "primary_microtopic_id": "MT-COND",
+      "difficulty": "medium",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "P(A∩B)=.1. P(A|B) and P(B|A) solve 12x²−7x+1=0. Evaluate P(Aᶜ∪Bᶜ)/P(Aᶜ∩Bᶜ).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "2/3"
+        },
+        {
+          "option_id": "B",
+          "text": "4/9"
+        },
+        {
+          "option_id": "C",
+          "text": "9/4"
+        },
+        {
+          "option_id": "D",
+          "text": "3/2"
+        }
+      ],
+      "correct_answer": {
+        "value": "9/4",
+        "option_id": "C"
+      },
+      "solution": "(3x−1)(4x−1)=0; roots 1/3 and 1/4. Hence marginals .3 and .4 in either order. Union=.3+.4−.1=.6. De Morgan: complement union=.9; complement intersection=.4. Ratio=.9/.4=9/4. Therefore the answer is 9/4.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Factor the quadratic and use P(A|B)=P(A∩B)/P(B)."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "P(A|B)=P(A∩B)/P(B), provided P(B)>0."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "(3x−1)(4x−1)=0; roots 1/3 and 1/4. Hence marginals .3 and .4 in either order. Union=.3+.4−.1=.6."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "De Morgan: complement union=.9; complement intersection=.4. Ratio=.9/.4=9/4."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "(3x−1)(4x−1)=0; roots 1/3 and 1/4. Hence marginals .3 and .4 in either order. Union=.3+.4−.1=.6. De Morgan: complement union=.9; complement intersection=.4. Ratio=.9/.4=9/4. Therefore the answer is 9/4. Common mistakes: confuse neither with at least one, reverse the ratio, or fail to complement the union."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "2/3",
+          "option_id": "A",
+          "misconception_id": "PROB-J-6-M1",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-COND",
+          "possible_reasoning": "Compute .4/.6, the ratio of neither event to at least one, instead of the requested ratio.",
+          "likely_misconception": "Compute .4/.6, the ratio of neither event to at least one, instead of the requested ratio.",
+          "correct_principle": "P(A|B)=P(A∩B)/P(B), provided P(B)>0.",
+          "corrective_explanation": "Numerator is 1−P(A∩B), denominator 1−P(A∪B).",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "4/9",
+          "option_id": "B",
+          "misconception_id": "PROB-J-6-M2",
+          "category": "procedural_mistake",
+          "microtopic_id": "MT-COND",
+          "possible_reasoning": "Reverse numerator and denominator after identifying .9 and .4.",
+          "likely_misconception": "Reverse numerator and denominator after identifying .9 and .4.",
+          "correct_principle": "P(A|B)=P(A∩B)/P(B), provided P(B)>0.",
+          "corrective_explanation": "Keep the requested ratio in order.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "3/2",
+          "option_id": "D",
+          "misconception_id": "PROB-J-6-M3",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-COND",
+          "possible_reasoning": "Use P(A∪B)=.6 as denominator instead of its complement.",
+          "likely_misconception": "Use P(A∪B)=.6 as denominator instead of its complement.",
+          "correct_principle": "P(A|B)=P(A∩B)/P(B), provided P(B)>0.",
+          "corrective_explanation": "Aᶜ∩Bᶜ is complement of union.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 60,
+        "max_seconds": 150,
+        "rationale": "Multiple dependent steps, enumeration, or combination of formulas. Topic: Conditional probability; stem contains 8 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-J-7",
+      "question_family_id": "FAM-J-7",
+      "source": {
+        "source_id": "J",
+        "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+        "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ],
+        "original_reference": "7",
+        "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options."
+      },
+      "exam": {
+        "name": "JEE Main",
+        "date": "23 Jan 2026",
+        "year": 2026,
+        "shift": 1,
+        "metadata_status": "as supplied, not independently verified",
+        "source_answer_key": null
+      },
+      "primary_competency_id": "CP-COMB",
+      "secondary_competency_ids": [
+        "CP-COUNT"
+      ],
+      "primary_microtopic_id": "MT-COMB",
+      "difficulty": "medium",
+      "cognitive_level": "apply",
+      "response_type": "numerical",
+      "question": "Draw a then b uniformly without replacement from integers 1 through 100. If P(a−b≥10)=m/n in lowest terms, find m+n.",
+      "options": [],
+      "correct_answer": {
+        "value": "311",
+        "option_id": null
+      },
+      "solution": "b ranges 1 to 90; allowable a values number 91−b. Total ordered pairs 100×99. Sum 90+89+…+1=4095. Divide by 9900 to get 91/220. Thus m+n=311. Therefore the answer is 311.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "For each possible smaller b, count admissible larger a."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "b ranges 1 to 90; allowable a values number 91−b. Total ordered pairs 100×99."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "Sum 90+89+…+1=4095. Divide by 9900 to get 91/220. Thus m+n=311."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "b ranges 1 to 90; allowable a values number 91−b. Total ordered pairs 100×99. Sum 90+89+…+1=4095. Divide by 9900 to get 91/220. Thus m+n=311. Therefore the answer is 311. Common pitfalls: Use >10: favourable counts 89+…+1=4005, yielding 89/220 and 309.; Use unordered denominator C(100,2)=4950 with the ordered favourable 4095; reduce 91/110.; Use replacement denominator 10000: 4095/10000=819/2000, sum 2819.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "309",
+          "option_id": null,
+          "misconception_id": "PROB-J-7-M1",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Use >10: favourable counts 89+…+1=4005, yielding 89/220 and 309.",
+          "likely_misconception": "Use >10: favourable counts 89+…+1=4005, yielding 89/220 and 309.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "Include differences equal to 10.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "201",
+          "option_id": null,
+          "misconception_id": "PROB-J-7-M2",
+          "category": "counting_error",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Use unordered denominator C(100,2)=4950 with the ordered favourable 4095; reduce 91/110.",
+          "likely_misconception": "Use unordered denominator C(100,2)=4950 with the ordered favourable 4095; reduce 91/110.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "The ordered total is 100×99.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "2819",
+          "option_id": null,
+          "misconception_id": "PROB-J-7-M3",
+          "category": "procedural_mistake",
+          "microtopic_id": "MT-COMB",
+          "possible_reasoning": "Use replacement denominator 10000: 4095/10000=819/2000, sum 2819.",
+          "likely_misconception": "Use replacement denominator 10000: 4095/10000=819/2000, sum 2819.",
+          "correct_principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis.",
+          "corrective_explanation": "Without replacement the denominator is 9900.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 60,
+        "max_seconds": 150,
+        "rationale": "Multiple dependent steps, enumeration, or combination of formulas. Topic: Unordered selection and combinations; stem contains 19 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-J-8",
+      "question_family_id": "FAM-J-8",
+      "source": {
+        "source_id": "J",
+        "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+        "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ],
+        "original_reference": "8",
+        "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options."
+      },
+      "exam": {
+        "name": "JEE Main",
+        "date": "24 Jan 2026",
+        "year": 2026,
+        "shift": 1,
+        "metadata_status": "as supplied, not independently verified",
+        "source_answer_key": "D"
+      },
+      "primary_competency_id": "CP-BINOM",
+      "secondary_competency_ids": [
+        "CP-INDEP",
+        "CP-COMB"
+      ],
+      "primary_microtopic_id": "MT-BINOM",
+      "difficulty": "medium",
+      "cognitive_level": "apply",
+      "response_type": "single_correct_mcq",
+      "question": "Of 100 bulbs, 10 are defective. Sample 8 times with replacement. Find P(at least 7 defective).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1/100000000"
+        },
+        {
+          "option_id": "B",
+          "text": "1/10000000"
+        },
+        {
+          "option_id": "C",
+          "text": "73/100000000"
+        },
+        {
+          "option_id": "D",
+          "text": "9/12500000"
+        }
+      ],
+      "correct_answer": {
+        "value": "73/100000000",
+        "option_id": "C"
+      },
+      "solution": "n=8, p=.1, q=.9. P(X=7)=8(.1)^7(.9); P(X=8)=(.1)^8. Sum (72+1)/10^8=73/10^8. Therefore the answer is 73/100000000.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Use two binomial terms for 7 and 8 defects."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "P(X=k)=C(n,k)p^k(1−p)^(n−k); sum the required k values."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "n=8, p=.1, q=.9. P(X=7)=8(.1)^7(.9); P(X=8)=(.1)^8."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "Sum (72+1)/10^8=73/10^8."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "n=8, p=.1, q=.9. P(X=7)=8(.1)^7(.9); P(X=8)=(.1)^8. Sum (72+1)/10^8=73/10^8. Therefore the answer is 73/100000000. Common pitfalls: Count exactly 7 defects and omit all 8.; Count only 8 defects.; Count just one seven-defect sequence plus eight defects: .1^7×.9+.1^8.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "9/12500000",
+          "option_id": "D",
+          "misconception_id": "PROB-J-8-M1",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-BINOM",
+          "possible_reasoning": "Count exactly 7 defects and omit all 8.",
+          "likely_misconception": "Count exactly 7 defects and omit all 8.",
+          "correct_principle": "P(X=k)=C(n,k)p^k(1−p)^(n−k); sum the required k values.",
+          "corrective_explanation": "Include the all-defective case.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/100000000",
+          "option_id": "A",
+          "misconception_id": "PROB-J-8-M2",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-BINOM",
+          "possible_reasoning": "Count only 8 defects.",
+          "likely_misconception": "Count only 8 defects.",
+          "correct_principle": "P(X=k)=C(n,k)p^k(1−p)^(n−k); sum the required k values.",
+          "corrective_explanation": "At least 7 also includes exactly 7.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/10000000",
+          "option_id": "B",
+          "misconception_id": "PROB-J-8-M3",
+          "category": "counting_error",
+          "microtopic_id": "MT-BINOM",
+          "possible_reasoning": "Count just one seven-defect sequence plus eight defects: .1^7×.9+.1^8.",
+          "likely_misconception": "Count just one seven-defect sequence plus eight defects: .1^7×.9+.1^8.",
+          "correct_principle": "P(X=k)=C(n,k)p^k(1−p)^(n−k); sum the required k values.",
+          "corrective_explanation": "There are eight positions for the nondefect.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 60,
+        "max_seconds": 150,
+        "rationale": "Multiple dependent steps, enumeration, or combination of formulas. Topic: Bernoulli counts and binomial tails; stem contains 16 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-J-9",
+      "question_family_id": "FAM-J-9",
+      "source": {
+        "source_id": "J",
+        "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+        "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [
+          3
+        ],
+        "original_reference": "9",
+        "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options."
+      },
+      "exam": {
+        "name": "JEE Main",
+        "date": "24 Jan 2025",
+        "year": 2025,
+        "shift": 1,
+        "metadata_status": "as supplied, not independently verified",
+        "source_answer_key": "B"
+      },
+      "primary_competency_id": "CP-RECUR",
+      "secondary_competency_ids": [
+        "CP-INDEP",
+        "CP-TOTAL"
+      ],
+      "primary_microtopic_id": "MT-RECUR",
+      "difficulty": "hard",
+      "cognitive_level": "analyze",
+      "response_type": "single_correct_mcq",
+      "question": "A and B alternate rolling two fair dice. A wins with sum 5; B wins with sum 8. Play ends at first winning throw. A starts. Find P(A wins).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "10/19"
+        },
+        {
+          "option_id": "B",
+          "text": "9/19"
+        },
+        {
+          "option_id": "C",
+          "text": "1/9"
+        },
+        {
+          "option_id": "D",
+          "text": "4/9"
+        }
+      ],
+      "correct_answer": {
+        "value": "9/19",
+        "option_id": "B"
+      },
+      "solution": "A win=4/36=1/9; B win=5/36. Let p be A eventual win. p=1/9+(8/9)(31/36)p. p=(1/9)/(1−62/81)=9/19. Therefore the answer is 9/19.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Condition on the first two rolls; if both fail, the game restarts."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "Partition by the first trial or cycle; a restart with unchanged conditions has the original probability."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "A win=4/36=1/9; B win=5/36. Let p be A eventual win. p=1/9+(8/9)(31/36)p."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "p=(1/9)/(1−62/81)=9/19."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "A win=4/36=1/9; B win=5/36. Let p be A eventual win. p=1/9+(8/9)(31/36)p. p=(1/9)/(1−62/81)=9/19. Therefore the answer is 9/19. Common pitfalls: Use 4/(4+5), treating A and B successes as sharing one simultaneous contest.; Count only A winning on the first turn.; Return B’s complementary probability.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "4/9",
+          "option_id": "D",
+          "misconception_id": "PROB-J-9-M1",
+          "category": "incorrect_formula_selection",
+          "microtopic_id": "MT-RECUR",
+          "possible_reasoning": "Use 4/(4+5), treating A and B successes as sharing one simultaneous contest.",
+          "likely_misconception": "Use 4/(4+5), treating A and B successes as sharing one simultaneous contest.",
+          "correct_principle": "Partition by the first trial or cycle; a restart with unchanged conditions has the original probability.",
+          "corrective_explanation": "B rolls only after A fails.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/9",
+          "option_id": "C",
+          "misconception_id": "PROB-J-9-M2",
+          "category": "counting_error",
+          "microtopic_id": "MT-RECUR",
+          "possible_reasoning": "Count only A winning on the first turn.",
+          "likely_misconception": "Count only A winning on the first turn.",
+          "correct_principle": "Partition by the first trial or cycle; a restart with unchanged conditions has the original probability.",
+          "corrective_explanation": "Include all later restart cycles.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "10/19",
+          "option_id": "A",
+          "misconception_id": "PROB-J-9-M3",
+          "category": "language_misinterpretation",
+          "microtopic_id": "MT-RECUR",
+          "possible_reasoning": "Return B’s complementary probability.",
+          "likely_misconception": "Return B’s complementary probability.",
+          "correct_principle": "Partition by the first trial or cycle; a restart with unchanged conditions has the original probability.",
+          "corrective_explanation": "The question asks A, who starts.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 120,
+        "max_seconds": 300,
+        "rationale": "Multi-case reasoning, recurrence, conditional inference or advanced computation. Topic: Repeated games and stopping probabilities; stem contains 29 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    },
+    {
+      "question_id": "PROB-J-10",
+      "question_family_id": "FAM-mixed-pairs",
+      "source": {
+        "source_id": "J",
+        "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+        "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [
+          3
+        ],
+        "original_reference": "10",
+        "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options."
+      },
+      "exam": {
+        "name": "JEE Main",
+        "date": "6 Apr 2026",
+        "year": 2026,
+        "shift": 2,
+        "metadata_status": "as supplied, not independently verified",
+        "source_answer_key": "C"
+      },
+      "primary_competency_id": "CP-MULT",
+      "secondary_competency_ids": [
+        "CP-COND"
+      ],
+      "primary_microtopic_id": "MT-MULT",
+      "difficulty": "hard",
+      "cognitive_level": "analyze",
+      "response_type": "single_correct_mcq",
+      "question": "Randomly draw pairs without replacement from 6 blue and 6 green balls until none remain. Find P(every pair is mixed).",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "6/11"
+        },
+        {
+          "option_id": "B",
+          "text": "46656/1771561"
+        },
+        {
+          "option_id": "C",
+          "text": "1/64"
+        },
+        {
+          "option_id": "D",
+          "text": "16/231"
+        }
+      ],
+      "correct_answer": {
+        "value": "16/231",
+        "option_id": "D"
+      },
+      "solution": "When k blue and k green remain, mixed probability=2k²/[(2k)(2k−1)]=k/(2k−1). For k=6,5,…,1 multiply these factors. Product=(6/11)(5/9)(4/7)(3/5)(2/3)(1)=16/231. Alternatively favourable perfect matchings 6!, total 12!/(2^6·6!). Therefore the answer is 16/231.",
+      "solution_stages": [
+        {
+          "stage": 1,
+          "title": "Give me a hint",
+          "content": "Condition on success of each mixed pairing, then update remaining balls."
+        },
+        {
+          "stage": 2,
+          "title": "Help me understand",
+          "content": "P(A∩B)=P(A)P(B|A); update counts after non-replaced draws."
+        },
+        {
+          "stage": 3,
+          "title": "Guide me through the problem",
+          "content": "When k blue and k green remain, mixed probability=2k²/[(2k)(2k−1)]=k/(2k−1). For k=6,5,…,1 multiply these factors."
+        },
+        {
+          "stage": 4,
+          "title": "Continue the calculation",
+          "content": "Product=(6/11)(5/9)(4/7)(3/5)(2/3)(1)=16/231. Alternatively favourable perfect matchings 6!, total 12!/(2^6·6!)."
+        },
+        {
+          "stage": 5,
+          "title": "Show the complete solution",
+          "content": "When k blue and k green remain, mixed probability=2k²/[(2k)(2k−1)]=k/(2k−1). For k=6,5,…,1 multiply these factors. Product=(6/11)(5/9)(4/7)(3/5)(2/3)(1)=16/231. Alternatively favourable perfect matchings 6!, total 12!/(2^6·6!). Therefore the answer is 16/231. Common pitfalls: Compute only the first pair being mixed.; Raise first-pair probability to sixth power, ignoring depletion.; Treat each pair as mixed with probability 1/2 independently.."
+        }
+      ],
+      "diagnostic_mappings": [
+        {
+          "response": "6/11",
+          "option_id": "A",
+          "misconception_id": "PROB-J-10-M1",
+          "category": "counting_error",
+          "microtopic_id": "MT-MULT",
+          "possible_reasoning": "Compute only the first pair being mixed.",
+          "likely_misconception": "Compute only the first pair being mixed.",
+          "correct_principle": "P(A∩B)=P(A)P(B|A); update counts after non-replaced draws.",
+          "corrective_explanation": "Each of six pairs must be mixed.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "46656/1771561",
+          "option_id": "B",
+          "misconception_id": "PROB-J-10-M2",
+          "category": "procedural_mistake",
+          "microtopic_id": "MT-MULT",
+          "possible_reasoning": "Raise first-pair probability to sixth power, ignoring depletion.",
+          "likely_misconception": "Raise first-pair probability to sixth power, ignoring depletion.",
+          "correct_principle": "P(A∩B)=P(A)P(B|A); update counts after non-replaced draws.",
+          "corrective_explanation": "Update composition after each mixed pair.",
+          "inference_status": "hypothesis_not_certain"
+        },
+        {
+          "response": "1/64",
+          "option_id": "C",
+          "misconception_id": "PROB-J-10-M3",
+          "category": "conceptual_misunderstanding",
+          "microtopic_id": "MT-MULT",
+          "possible_reasoning": "Treat each pair as mixed with probability 1/2 independently.",
+          "likely_misconception": "Treat each pair as mixed with probability 1/2 independently.",
+          "correct_principle": "P(A∩B)=P(A)P(B|A); update counts after non-replaced draws.",
+          "corrective_explanation": "Pair colours are sampled without replacement, and the mixed conditional probability changes.",
+          "inference_status": "hypothesis_not_certain"
+        }
+      ],
+      "unrecognised_response_policy": "undiagnosed_error",
+      "timing_benchmark": {
+        "min_seconds": 120,
+        "max_seconds": 300,
+        "rationale": "Multi-case reasoning, recurrence, conditional inference or advanced computation. Topic: Multiplication and sequential dependence; stem contains 20 words.",
+        "status": "educator_estimate_configurable_not_empirical"
+      }
+    }
+  ],
+  "scope": "Curated exactly 30; not an exhaustive extraction of the four source PDFs."
+}

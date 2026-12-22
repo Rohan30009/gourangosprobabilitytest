@@ -1,0 +1,3039 @@
+{
+  "schema_version": "1.0",
+  "interventions": [
+    {
+      "intervention_id": "INT-MT-ADD-incorrect_formula_selection",
+      "microtopic_id": "MT-ADD",
+      "category": "incorrect_formula_selection",
+      "instruction": "Translate the event or conditions before choosing a formula; compare the selected rule with the correct rule.",
+      "concept_note_ids": [
+        "NOTE-MT-ADD"
+      ],
+      "recall_card_ids": [
+        "RC-MT-ADD-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex7:1",
+        "PROB-E-16-3-11:6"
+      ],
+      "practice_question_ids": [
+        "PROB-T-Ex7:1",
+        "PROB-E-16-3-11:6",
+        "PROB-T-14-2-12",
+        "PROB-J-1",
+        "PROB-J-6"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex7:1",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            16,
+            17
+          ],
+          "printed_pages": [
+            304,
+            305
+          ],
+          "original_reference": "Ex7:1",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-E-16-3-11:6",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            15
+          ],
+          "printed_pages": [
+            298
+          ],
+          "original_reference": "16.3-11:6",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-SET",
+        "MT-AXIOM"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-AXIOM-conceptual_misunderstanding",
+      "microtopic_id": "MT-AXIOM",
+      "category": "conceptual_misunderstanding",
+      "instruction": "Review the concept and recall card, explain the distinction in your own words, then study a guided example.",
+      "concept_note_ids": [
+        "NOTE-MT-AXIOM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-AXIOM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex4:5",
+        "PROB-E-16-3-5"
+      ],
+      "practice_question_ids": [
+        "PROB-T-Ex4:5",
+        "PROB-E-16-3-5",
+        "PROB-T-14-2-4:b",
+        "PROB-T-Ex7:1",
+        "PROB-E-16-3-11:6"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex4:5",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            9
+          ],
+          "printed_pages": [
+            297
+          ],
+          "original_reference": "Ex4:5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-E-16-3-5",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            14
+          ],
+          "printed_pages": [
+            297
+          ],
+          "original_reference": "16.3-5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-EVENT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-AXIOM-incorrect_formula_selection",
+      "microtopic_id": "MT-AXIOM",
+      "category": "incorrect_formula_selection",
+      "instruction": "Translate the event or conditions before choosing a formula; compare the selected rule with the correct rule.",
+      "concept_note_ids": [
+        "NOTE-MT-AXIOM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-AXIOM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex4:5",
+        "PROB-E-16-3-5"
+      ],
+      "practice_question_ids": [
+        "PROB-T-Ex4:5",
+        "PROB-E-16-3-5",
+        "PROB-T-14-2-4:b",
+        "PROB-T-Ex7:1",
+        "PROB-E-16-3-11:6"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex4:5",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            9
+          ],
+          "printed_pages": [
+            297
+          ],
+          "original_reference": "Ex4:5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-E-16-3-5",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            14
+          ],
+          "printed_pages": [
+            297
+          ],
+          "original_reference": "16.3-5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-EVENT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-BAYES-conceptual_misunderstanding",
+      "microtopic_id": "MT-BAYES",
+      "category": "conceptual_misunderstanding",
+      "instruction": "Review the concept and recall card, explain the distinction in your own words, then study a guided example.",
+      "concept_note_ids": [
+        "NOTE-MT-BAYES"
+      ],
+      "recall_card_ids": [
+        "RC-MT-BAYES-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill26"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill26"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill26",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            16
+          ],
+          "printed_pages": [
+            16
+          ],
+          "original_reference": "Ill26",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-TOTAL",
+        "MT-COND"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-BAYES-incorrect_formula_selection",
+      "microtopic_id": "MT-BAYES",
+      "category": "incorrect_formula_selection",
+      "instruction": "Translate the event or conditions before choosing a formula; compare the selected rule with the correct rule.",
+      "concept_note_ids": [
+        "NOTE-MT-BAYES"
+      ],
+      "recall_card_ids": [
+        "RC-MT-BAYES-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill26"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill26"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill26",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            16
+          ],
+          "printed_pages": [
+            16
+          ],
+          "original_reference": "Ill26",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-TOTAL",
+        "MT-COND"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-BINOM-counting_error",
+      "microtopic_id": "MT-BINOM",
+      "category": "counting_error",
+      "instruction": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+      "concept_note_ids": [
+        "NOTE-MT-BINOM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-BINOM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-8"
+      ],
+      "practice_question_ids": [
+        "PROB-J-8"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-8",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "8",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-INDEP",
+        "MT-COMB"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-BINOM-language_misinterpretation",
+      "microtopic_id": "MT-BINOM",
+      "category": "language_misinterpretation",
+      "instruction": "Underline the condition and rewrite it in mathematical notation before solving.",
+      "concept_note_ids": [
+        "NOTE-MT-BINOM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-BINOM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-8"
+      ],
+      "practice_question_ids": [
+        "PROB-J-8"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-8",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "8",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-INDEP",
+        "MT-COMB"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-BOUND-conceptual_misunderstanding",
+      "microtopic_id": "MT-BOUND",
+      "category": "conceptual_misunderstanding",
+      "instruction": "Review the concept and recall card, explain the distinction in your own words, then study a guided example.",
+      "concept_note_ids": [
+        "NOTE-MT-BOUND"
+      ],
+      "recall_card_ids": [
+        "RC-MT-BOUND-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-14-2-12"
+      ],
+      "practice_question_ids": [
+        "PROB-T-14-2-12"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-14-2-12",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            307
+          ],
+          "original_reference": "14.2-12",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-ADD",
+        "MT-COMP"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-COMB-counting_error",
+      "microtopic_id": "MT-COMB",
+      "category": "counting_error",
+      "instruction": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+      "concept_note_ids": [
+        "NOTE-MT-COMB"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COMB-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-E-Ex13",
+        "PROB-J-3"
+      ],
+      "practice_question_ids": [
+        "PROB-E-Ex13",
+        "PROB-J-3",
+        "PROB-T-Ex10:2",
+        "PROB-J-7",
+        "PROB-J-8"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-E-Ex13",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            12
+          ],
+          "printed_pages": [
+            295
+          ],
+          "original_reference": "Ex13",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-3",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "3",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-COMB-language_misinterpretation",
+      "microtopic_id": "MT-COMB",
+      "category": "language_misinterpretation",
+      "instruction": "Underline the condition and rewrite it in mathematical notation before solving.",
+      "concept_note_ids": [
+        "NOTE-MT-COMB"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COMB-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-E-Ex13",
+        "PROB-J-3"
+      ],
+      "practice_question_ids": [
+        "PROB-E-Ex13",
+        "PROB-J-3",
+        "PROB-T-Ex10:2",
+        "PROB-J-7",
+        "PROB-J-8"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-E-Ex13",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            12
+          ],
+          "printed_pages": [
+            295
+          ],
+          "original_reference": "Ex13",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-3",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "3",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-COMB-procedural_mistake",
+      "microtopic_id": "MT-COMB",
+      "category": "procedural_mistake",
+      "instruction": "Rework the setup one step at a time and check intermediate values before the final calculation.",
+      "concept_note_ids": [
+        "NOTE-MT-COMB"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COMB-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-E-Ex13",
+        "PROB-J-3"
+      ],
+      "practice_question_ids": [
+        "PROB-E-Ex13",
+        "PROB-J-3",
+        "PROB-T-Ex10:2",
+        "PROB-J-7",
+        "PROB-J-8"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-E-Ex13",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            12
+          ],
+          "printed_pages": [
+            295
+          ],
+          "original_reference": "Ex13",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-3",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "3",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-COMP-counting_error",
+      "microtopic_id": "MT-COMP",
+      "category": "counting_error",
+      "instruction": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+      "concept_note_ids": [
+        "NOTE-MT-COMP"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COMP-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-E-Ex4",
+        "PROB-T-14-2-12"
+      ],
+      "practice_question_ids": [
+        "PROB-E-Ex4",
+        "PROB-T-14-2-12",
+        "PROB-J-6"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-E-Ex4",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            7,
+            8
+          ],
+          "printed_pages": [
+            290,
+            291
+          ],
+          "original_reference": "Ex4",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-T-14-2-12",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            307
+          ],
+          "original_reference": "14.2-12",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-SET",
+        "MT-AXIOM"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-COMP-language_misinterpretation",
+      "microtopic_id": "MT-COMP",
+      "category": "language_misinterpretation",
+      "instruction": "Underline the condition and rewrite it in mathematical notation before solving.",
+      "concept_note_ids": [
+        "NOTE-MT-COMP"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COMP-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-E-Ex4",
+        "PROB-T-14-2-12"
+      ],
+      "practice_question_ids": [
+        "PROB-E-Ex4",
+        "PROB-T-14-2-12",
+        "PROB-J-6"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-E-Ex4",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            7,
+            8
+          ],
+          "printed_pages": [
+            290,
+            291
+          ],
+          "original_reference": "Ex4",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-T-14-2-12",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            307
+          ],
+          "original_reference": "14.2-12",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-SET",
+        "MT-AXIOM"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-COND-conceptual_misunderstanding",
+      "microtopic_id": "MT-COND",
+      "category": "conceptual_misunderstanding",
+      "instruction": "Review the concept and recall card, explain the distinction in your own words, then study a guided example.",
+      "concept_note_ids": [
+        "NOTE-MT-COND"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COND-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill10",
+        "PROB-J-6"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill10",
+        "PROB-J-6",
+        "PROB-P-Ill26",
+        "PROB-J-5",
+        "PROB-J-10"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill10",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            9
+          ],
+          "printed_pages": [
+            9
+          ],
+          "original_reference": "Ill10",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-6",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "6",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT",
+        "MT-SET"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-COND-incorrect_formula_selection",
+      "microtopic_id": "MT-COND",
+      "category": "incorrect_formula_selection",
+      "instruction": "Translate the event or conditions before choosing a formula; compare the selected rule with the correct rule.",
+      "concept_note_ids": [
+        "NOTE-MT-COND"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COND-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill10",
+        "PROB-J-6"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill10",
+        "PROB-J-6",
+        "PROB-P-Ill26",
+        "PROB-J-5",
+        "PROB-J-10"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill10",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            9
+          ],
+          "printed_pages": [
+            9
+          ],
+          "original_reference": "Ill10",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-6",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "6",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT",
+        "MT-SET"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-COND-procedural_mistake",
+      "microtopic_id": "MT-COND",
+      "category": "procedural_mistake",
+      "instruction": "Rework the setup one step at a time and check intermediate values before the final calculation.",
+      "concept_note_ids": [
+        "NOTE-MT-COND"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COND-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill10",
+        "PROB-J-6"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill10",
+        "PROB-J-6",
+        "PROB-P-Ill26",
+        "PROB-J-5",
+        "PROB-J-10"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill10",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            9
+          ],
+          "printed_pages": [
+            9
+          ],
+          "original_reference": "Ill10",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-6",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "6",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT",
+        "MT-SET"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-COUNT-counting_error",
+      "microtopic_id": "MT-COUNT",
+      "category": "counting_error",
+      "instruction": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+      "concept_note_ids": [
+        "NOTE-MT-COUNT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COUNT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-14-2-4:b",
+        "PROB-T-Ex9:5"
+      ],
+      "practice_question_ids": [
+        "PROB-T-14-2-4:b",
+        "PROB-T-Ex9:5",
+        "PROB-E-Ex13",
+        "PROB-P-Ill10",
+        "PROB-J-3"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-14-2-4:b",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            18
+          ],
+          "printed_pages": [
+            306
+          ],
+          "original_reference": "14.2-4:b",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-T-Ex9:5",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            20
+          ],
+          "printed_pages": [
+            308
+          ],
+          "original_reference": "Ex9:5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-SAMPLE",
+        "MT-AXIOM"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-COUNT-language_misinterpretation",
+      "microtopic_id": "MT-COUNT",
+      "category": "language_misinterpretation",
+      "instruction": "Underline the condition and rewrite it in mathematical notation before solving.",
+      "concept_note_ids": [
+        "NOTE-MT-COUNT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COUNT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-14-2-4:b",
+        "PROB-T-Ex9:5"
+      ],
+      "practice_question_ids": [
+        "PROB-T-14-2-4:b",
+        "PROB-T-Ex9:5",
+        "PROB-E-Ex13",
+        "PROB-P-Ill10",
+        "PROB-J-3"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-14-2-4:b",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            18
+          ],
+          "printed_pages": [
+            306
+          ],
+          "original_reference": "14.2-4:b",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-T-Ex9:5",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            20
+          ],
+          "printed_pages": [
+            308
+          ],
+          "original_reference": "Ex9:5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-SAMPLE",
+        "MT-AXIOM"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-DIGIT-counting_error",
+      "microtopic_id": "MT-DIGIT",
+      "category": "counting_error",
+      "instruction": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+      "concept_note_ids": [
+        "NOTE-MT-DIGIT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-DIGIT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-E-16-3-22"
+      ],
+      "practice_question_ids": [
+        "PROB-E-16-3-22"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-E-16-3-22",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            17
+          ],
+          "printed_pages": [
+            300
+          ],
+          "original_reference": "16.3-22",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-PERM",
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-DIGIT-language_misinterpretation",
+      "microtopic_id": "MT-DIGIT",
+      "category": "language_misinterpretation",
+      "instruction": "Underline the condition and rewrite it in mathematical notation before solving.",
+      "concept_note_ids": [
+        "NOTE-MT-DIGIT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-DIGIT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-E-16-3-22"
+      ],
+      "practice_question_ids": [
+        "PROB-E-16-3-22"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-E-16-3-22",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            17
+          ],
+          "printed_pages": [
+            300
+          ],
+          "original_reference": "16.3-22",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-PERM",
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-DIST-counting_error",
+      "microtopic_id": "MT-DIST",
+      "category": "counting_error",
+      "instruction": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+      "concept_note_ids": [
+        "NOTE-MT-DIST"
+      ],
+      "recall_card_ids": [
+        "RC-MT-DIST-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill30"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill30"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill30",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            18
+          ],
+          "printed_pages": [
+            18
+          ],
+          "original_reference": "Ill30",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-AXIOM",
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-DIST-incorrect_formula_selection",
+      "microtopic_id": "MT-DIST",
+      "category": "incorrect_formula_selection",
+      "instruction": "Translate the event or conditions before choosing a formula; compare the selected rule with the correct rule.",
+      "concept_note_ids": [
+        "NOTE-MT-DIST"
+      ],
+      "recall_card_ids": [
+        "RC-MT-DIST-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill30"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill30"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill30",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            18
+          ],
+          "printed_pages": [
+            18
+          ],
+          "original_reference": "Ill30",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-AXIOM",
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-DIST-language_misinterpretation",
+      "microtopic_id": "MT-DIST",
+      "category": "language_misinterpretation",
+      "instruction": "Underline the condition and rewrite it in mathematical notation before solving.",
+      "concept_note_ids": [
+        "NOTE-MT-DIST"
+      ],
+      "recall_card_ids": [
+        "RC-MT-DIST-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill30"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill30"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill30",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            18
+          ],
+          "printed_pages": [
+            18
+          ],
+          "original_reference": "Ill30",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-AXIOM",
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-GEOM-conceptual_misunderstanding",
+      "microtopic_id": "MT-GEOM",
+      "category": "conceptual_misunderstanding",
+      "instruction": "Review the concept and recall card, explain the distinction in your own words, then study a guided example.",
+      "concept_note_ids": [
+        "NOTE-MT-GEOM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-GEOM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill31"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill31"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill31",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            19
+          ],
+          "original_reference": "Ill31",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-GEOM-incorrect_formula_selection",
+      "microtopic_id": "MT-GEOM",
+      "category": "incorrect_formula_selection",
+      "instruction": "Translate the event or conditions before choosing a formula; compare the selected rule with the correct rule.",
+      "concept_note_ids": [
+        "NOTE-MT-GEOM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-GEOM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill31"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill31"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill31",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            19
+          ],
+          "original_reference": "Ill31",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-GEOM-language_misinterpretation",
+      "microtopic_id": "MT-GEOM",
+      "category": "language_misinterpretation",
+      "instruction": "Underline the condition and rewrite it in mathematical notation before solving.",
+      "concept_note_ids": [
+        "NOTE-MT-GEOM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-GEOM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill31"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill31"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill31",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            19
+          ],
+          "original_reference": "Ill31",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-INDEP-conceptual_misunderstanding",
+      "microtopic_id": "MT-INDEP",
+      "category": "conceptual_misunderstanding",
+      "instruction": "Review the concept and recall card, explain the distinction in your own words, then study a guided example.",
+      "concept_note_ids": [
+        "NOTE-MT-INDEP"
+      ],
+      "recall_card_ids": [
+        "RC-MT-INDEP-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-2",
+        "PROB-P-Ill18"
+      ],
+      "practice_question_ids": [
+        "PROB-J-2",
+        "PROB-P-Ill18",
+        "PROB-J-8",
+        "PROB-J-9"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-2",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "2",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-P-Ill18",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            11
+          ],
+          "printed_pages": [
+            11
+          ],
+          "original_reference": "Ill18",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-MULT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-INDEP-language_misinterpretation",
+      "microtopic_id": "MT-INDEP",
+      "category": "language_misinterpretation",
+      "instruction": "Underline the condition and rewrite it in mathematical notation before solving.",
+      "concept_note_ids": [
+        "NOTE-MT-INDEP"
+      ],
+      "recall_card_ids": [
+        "RC-MT-INDEP-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-2",
+        "PROB-P-Ill18"
+      ],
+      "practice_question_ids": [
+        "PROB-J-2",
+        "PROB-P-Ill18",
+        "PROB-J-8",
+        "PROB-J-9"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-2",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "2",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-P-Ill18",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            11
+          ],
+          "printed_pages": [
+            11
+          ],
+          "original_reference": "Ill18",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-MULT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-INDEP-procedural_mistake",
+      "microtopic_id": "MT-INDEP",
+      "category": "procedural_mistake",
+      "instruction": "Rework the setup one step at a time and check intermediate values before the final calculation.",
+      "concept_note_ids": [
+        "NOTE-MT-INDEP"
+      ],
+      "recall_card_ids": [
+        "RC-MT-INDEP-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-2",
+        "PROB-P-Ill18"
+      ],
+      "practice_question_ids": [
+        "PROB-J-2",
+        "PROB-P-Ill18",
+        "PROB-J-8",
+        "PROB-J-9"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-2",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "2",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-P-Ill18",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            11
+          ],
+          "printed_pages": [
+            11
+          ],
+          "original_reference": "Ill18",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-MULT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-MULT-conceptual_misunderstanding",
+      "microtopic_id": "MT-MULT",
+      "category": "conceptual_misunderstanding",
+      "instruction": "Review the concept and recall card, explain the distinction in your own words, then study a guided example.",
+      "concept_note_ids": [
+        "NOTE-MT-MULT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-MULT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-5",
+        "PROB-J-10"
+      ],
+      "practice_question_ids": [
+        "PROB-J-5",
+        "PROB-J-10",
+        "PROB-J-2",
+        "PROB-J-4",
+        "PROB-P-Ill18"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-5",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "5",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-10",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            3
+          ],
+          "printed_pages": [
+            3
+          ],
+          "original_reference": "10",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COND"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-MULT-counting_error",
+      "microtopic_id": "MT-MULT",
+      "category": "counting_error",
+      "instruction": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+      "concept_note_ids": [
+        "NOTE-MT-MULT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-MULT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-5",
+        "PROB-J-10"
+      ],
+      "practice_question_ids": [
+        "PROB-J-5",
+        "PROB-J-10",
+        "PROB-J-2",
+        "PROB-J-4",
+        "PROB-P-Ill18"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-5",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "5",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-10",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            3
+          ],
+          "printed_pages": [
+            3
+          ],
+          "original_reference": "10",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COND"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-MULT-language_misinterpretation",
+      "microtopic_id": "MT-MULT",
+      "category": "language_misinterpretation",
+      "instruction": "Underline the condition and rewrite it in mathematical notation before solving.",
+      "concept_note_ids": [
+        "NOTE-MT-MULT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-MULT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-5",
+        "PROB-J-10"
+      ],
+      "practice_question_ids": [
+        "PROB-J-5",
+        "PROB-J-10",
+        "PROB-J-2",
+        "PROB-J-4",
+        "PROB-P-Ill18"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-5",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "5",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-10",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            3
+          ],
+          "printed_pages": [
+            3
+          ],
+          "original_reference": "10",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COND"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-MULT-procedural_mistake",
+      "microtopic_id": "MT-MULT",
+      "category": "procedural_mistake",
+      "instruction": "Rework the setup one step at a time and check intermediate values before the final calculation.",
+      "concept_note_ids": [
+        "NOTE-MT-MULT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-MULT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-5",
+        "PROB-J-10"
+      ],
+      "practice_question_ids": [
+        "PROB-J-5",
+        "PROB-J-10",
+        "PROB-J-2",
+        "PROB-J-4",
+        "PROB-P-Ill18"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-5",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "5",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-10",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            3
+          ],
+          "printed_pages": [
+            3
+          ],
+          "original_reference": "10",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COND"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-ODDS-conceptual_misunderstanding",
+      "microtopic_id": "MT-ODDS",
+      "category": "conceptual_misunderstanding",
+      "instruction": "Review the concept and recall card, explain the distinction in your own words, then study a guided example.",
+      "concept_note_ids": [
+        "NOTE-MT-ODDS"
+      ],
+      "recall_card_ids": [
+        "RC-MT-ODDS-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill4"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill4"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill4",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            5
+          ],
+          "printed_pages": [
+            5
+          ],
+          "original_reference": "Ill4",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-AXIOM"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-PART-conceptual_misunderstanding",
+      "microtopic_id": "MT-PART",
+      "category": "conceptual_misunderstanding",
+      "instruction": "Review the concept and recall card, explain the distinction in your own words, then study a guided example.",
+      "concept_note_ids": [
+        "NOTE-MT-PART"
+      ],
+      "recall_card_ids": [
+        "RC-MT-PART-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex3",
+        "PROB-J-4"
+      ],
+      "practice_question_ids": [
+        "PROB-T-Ex3",
+        "PROB-J-4"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex3",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            6
+          ],
+          "printed_pages": [
+            294
+          ],
+          "original_reference": "Ex3",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-4",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "4",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-SET"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-PERM-counting_error",
+      "microtopic_id": "MT-PERM",
+      "category": "counting_error",
+      "instruction": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+      "concept_note_ids": [
+        "NOTE-MT-PERM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-PERM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex9:5",
+        "PROB-E-16-3-22"
+      ],
+      "practice_question_ids": [
+        "PROB-T-Ex9:5",
+        "PROB-E-16-3-22"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex9:5",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            20
+          ],
+          "printed_pages": [
+            308
+          ],
+          "original_reference": "Ex9:5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-E-16-3-22",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            17
+          ],
+          "printed_pages": [
+            300
+          ],
+          "original_reference": "16.3-22",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-PERM-language_misinterpretation",
+      "microtopic_id": "MT-PERM",
+      "category": "language_misinterpretation",
+      "instruction": "Underline the condition and rewrite it in mathematical notation before solving.",
+      "concept_note_ids": [
+        "NOTE-MT-PERM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-PERM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex9:5",
+        "PROB-E-16-3-22"
+      ],
+      "practice_question_ids": [
+        "PROB-T-Ex9:5",
+        "PROB-E-16-3-22"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex9:5",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            20
+          ],
+          "printed_pages": [
+            308
+          ],
+          "original_reference": "Ex9:5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-E-16-3-22",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            17
+          ],
+          "printed_pages": [
+            300
+          ],
+          "original_reference": "16.3-22",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-RECUR-counting_error",
+      "microtopic_id": "MT-RECUR",
+      "category": "counting_error",
+      "instruction": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+      "concept_note_ids": [
+        "NOTE-MT-RECUR"
+      ],
+      "recall_card_ids": [
+        "RC-MT-RECUR-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-9"
+      ],
+      "practice_question_ids": [
+        "PROB-J-9"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-9",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            3
+          ],
+          "printed_pages": [
+            3
+          ],
+          "original_reference": "9",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-INDEP",
+        "MT-TOTAL"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-RECUR-incorrect_formula_selection",
+      "microtopic_id": "MT-RECUR",
+      "category": "incorrect_formula_selection",
+      "instruction": "Translate the event or conditions before choosing a formula; compare the selected rule with the correct rule.",
+      "concept_note_ids": [
+        "NOTE-MT-RECUR"
+      ],
+      "recall_card_ids": [
+        "RC-MT-RECUR-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-9"
+      ],
+      "practice_question_ids": [
+        "PROB-J-9"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-9",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            3
+          ],
+          "printed_pages": [
+            3
+          ],
+          "original_reference": "9",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-INDEP",
+        "MT-TOTAL"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-RECUR-language_misinterpretation",
+      "microtopic_id": "MT-RECUR",
+      "category": "language_misinterpretation",
+      "instruction": "Underline the condition and rewrite it in mathematical notation before solving.",
+      "concept_note_ids": [
+        "NOTE-MT-RECUR"
+      ],
+      "recall_card_ids": [
+        "RC-MT-RECUR-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-9"
+      ],
+      "practice_question_ids": [
+        "PROB-J-9"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-9",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            3
+          ],
+          "printed_pages": [
+            3
+          ],
+          "original_reference": "9",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-INDEP",
+        "MT-TOTAL"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-SET-incorrect_formula_selection",
+      "microtopic_id": "MT-SET",
+      "category": "incorrect_formula_selection",
+      "instruction": "Translate the event or conditions before choosing a formula; compare the selected rule with the correct rule.",
+      "concept_note_ids": [
+        "NOTE-MT-SET"
+      ],
+      "recall_card_ids": [
+        "RC-MT-SET-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex1:3",
+        "PROB-T-Ex3"
+      ],
+      "practice_question_ids": [
+        "PROB-T-Ex1:3",
+        "PROB-T-Ex3",
+        "PROB-T-Ex7:1",
+        "PROB-E-16-3-11:6",
+        "PROB-P-Ill10"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex1:3",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            4
+          ],
+          "printed_pages": [
+            292
+          ],
+          "original_reference": "Ex1:3",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-T-Ex3",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            6
+          ],
+          "printed_pages": [
+            294
+          ],
+          "original_reference": "Ex3",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-EVENT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-THREE-counting_error",
+      "microtopic_id": "MT-THREE",
+      "category": "counting_error",
+      "instruction": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+      "concept_note_ids": [
+        "NOTE-MT-THREE"
+      ],
+      "recall_card_ids": [
+        "RC-MT-THREE-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-1"
+      ],
+      "practice_question_ids": [
+        "PROB-J-1"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-1",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "1",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-ADD"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-THREE-incorrect_formula_selection",
+      "microtopic_id": "MT-THREE",
+      "category": "incorrect_formula_selection",
+      "instruction": "Translate the event or conditions before choosing a formula; compare the selected rule with the correct rule.",
+      "concept_note_ids": [
+        "NOTE-MT-THREE"
+      ],
+      "recall_card_ids": [
+        "RC-MT-THREE-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-1"
+      ],
+      "practice_question_ids": [
+        "PROB-J-1"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-1",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "1",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-ADD"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-TOTAL-conceptual_misunderstanding",
+      "microtopic_id": "MT-TOTAL",
+      "category": "conceptual_misunderstanding",
+      "instruction": "Review the concept and recall card, explain the distinction in your own words, then study a guided example.",
+      "concept_note_ids": [
+        "NOTE-MT-TOTAL"
+      ],
+      "recall_card_ids": [
+        "RC-MT-TOTAL-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-4",
+        "PROB-P-Ill26"
+      ],
+      "practice_question_ids": [
+        "PROB-J-4",
+        "PROB-P-Ill26",
+        "PROB-P-Ill28:3",
+        "PROB-J-9"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-4",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "4",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-P-Ill26",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            16
+          ],
+          "printed_pages": [
+            16
+          ],
+          "original_reference": "Ill26",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-PART",
+        "MT-MULT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-TOTAL-counting_error",
+      "microtopic_id": "MT-TOTAL",
+      "category": "counting_error",
+      "instruction": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+      "concept_note_ids": [
+        "NOTE-MT-TOTAL"
+      ],
+      "recall_card_ids": [
+        "RC-MT-TOTAL-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-4",
+        "PROB-P-Ill26"
+      ],
+      "practice_question_ids": [
+        "PROB-J-4",
+        "PROB-P-Ill26",
+        "PROB-P-Ill28:3",
+        "PROB-J-9"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-4",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "4",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-P-Ill26",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            16
+          ],
+          "printed_pages": [
+            16
+          ],
+          "original_reference": "Ill26",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-PART",
+        "MT-MULT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-TOTAL-procedural_mistake",
+      "microtopic_id": "MT-TOTAL",
+      "category": "procedural_mistake",
+      "instruction": "Rework the setup one step at a time and check intermediate values before the final calculation.",
+      "concept_note_ids": [
+        "NOTE-MT-TOTAL"
+      ],
+      "recall_card_ids": [
+        "RC-MT-TOTAL-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-4",
+        "PROB-P-Ill26"
+      ],
+      "practice_question_ids": [
+        "PROB-J-4",
+        "PROB-P-Ill26",
+        "PROB-P-Ill28:3",
+        "PROB-J-9"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-4",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "4",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-P-Ill26",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            16
+          ],
+          "printed_pages": [
+            16
+          ],
+          "original_reference": "Ill26",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-PART",
+        "MT-MULT"
+      ]
+    },
+    {
+      "intervention_id": "INT-MT-TREE-incorrect_formula_selection",
+      "microtopic_id": "MT-TREE",
+      "category": "incorrect_formula_selection",
+      "instruction": "Translate the event or conditions before choosing a formula; compare the selected rule with the correct rule.",
+      "concept_note_ids": [
+        "NOTE-MT-TREE"
+      ],
+      "recall_card_ids": [
+        "RC-MT-TREE-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill28:3"
+      ],
+      "practice_question_ids": [
+        "PROB-P-Ill28:3"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill28:3",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            17,
+            18
+          ],
+          "printed_pages": [
+            17,
+            18
+          ],
+          "original_reference": "Ill28:3",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ],
+      "practice_evidence": "familiar_if_previously_attempted; not independent reassessment",
+      "prerequisite_microtopic_ids": [
+        "MT-MULT",
+        "MT-TOTAL"
+      ]
+    }
+  ],
+  "misconception_links": [
+    {
+      "misconception_id": "PROB-T-Ex7:1-M1",
+      "question_id": "PROB-T-Ex7:1",
+      "intervention_id": "INT-MT-ADD-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex7:1-M2",
+      "question_id": "PROB-T-Ex7:1",
+      "intervention_id": "INT-MT-ADD-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex7:1-M3",
+      "question_id": "PROB-T-Ex7:1",
+      "intervention_id": "INT-MT-ADD-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-16-3-11:6-M1",
+      "question_id": "PROB-E-16-3-11:6",
+      "intervention_id": "INT-MT-ADD-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-16-3-11:6-M2",
+      "question_id": "PROB-E-16-3-11:6",
+      "intervention_id": "INT-MT-ADD-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-16-3-11:6-M3",
+      "question_id": "PROB-E-16-3-11:6",
+      "intervention_id": "INT-MT-ADD-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex4:5-M1",
+      "question_id": "PROB-T-Ex4:5",
+      "intervention_id": "INT-MT-AXIOM-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex4:5-M2",
+      "question_id": "PROB-T-Ex4:5",
+      "intervention_id": "INT-MT-AXIOM-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex4:5-M3",
+      "question_id": "PROB-T-Ex4:5",
+      "intervention_id": "INT-MT-AXIOM-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-16-3-5-M1",
+      "question_id": "PROB-E-16-3-5",
+      "intervention_id": "INT-MT-AXIOM-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-16-3-5-M2",
+      "question_id": "PROB-E-16-3-5",
+      "intervention_id": "INT-MT-AXIOM-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-16-3-5-M3",
+      "question_id": "PROB-E-16-3-5",
+      "intervention_id": "INT-MT-AXIOM-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill26-M1",
+      "question_id": "PROB-P-Ill26",
+      "intervention_id": "INT-MT-BAYES-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill26-M2",
+      "question_id": "PROB-P-Ill26",
+      "intervention_id": "INT-MT-BAYES-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill26-M3",
+      "question_id": "PROB-P-Ill26",
+      "intervention_id": "INT-MT-BAYES-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-8-M3",
+      "question_id": "PROB-J-8",
+      "intervention_id": "INT-MT-BINOM-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-8-M1",
+      "question_id": "PROB-J-8",
+      "intervention_id": "INT-MT-BINOM-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-8-M2",
+      "question_id": "PROB-J-8",
+      "intervention_id": "INT-MT-BINOM-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-14-2-12-M1",
+      "question_id": "PROB-T-14-2-12",
+      "intervention_id": "INT-MT-BOUND-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-14-2-12-M2",
+      "question_id": "PROB-T-14-2-12",
+      "intervention_id": "INT-MT-BOUND-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-14-2-12-M3",
+      "question_id": "PROB-T-14-2-12",
+      "intervention_id": "INT-MT-BOUND-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex10:2-M2",
+      "question_id": "PROB-T-Ex10:2",
+      "intervention_id": "INT-MT-COMB-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex10:2-M3",
+      "question_id": "PROB-T-Ex10:2",
+      "intervention_id": "INT-MT-COMB-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-Ex13-M2",
+      "question_id": "PROB-E-Ex13",
+      "intervention_id": "INT-MT-COMB-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-Ex13-M3",
+      "question_id": "PROB-E-Ex13",
+      "intervention_id": "INT-MT-COMB-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-3-M1",
+      "question_id": "PROB-J-3",
+      "intervention_id": "INT-MT-COMB-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-3-M3",
+      "question_id": "PROB-J-3",
+      "intervention_id": "INT-MT-COMB-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-7-M2",
+      "question_id": "PROB-J-7",
+      "intervention_id": "INT-MT-COMB-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex10:2-M1",
+      "question_id": "PROB-T-Ex10:2",
+      "intervention_id": "INT-MT-COMB-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-Ex13-M1",
+      "question_id": "PROB-E-Ex13",
+      "intervention_id": "INT-MT-COMB-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-3-M2",
+      "question_id": "PROB-J-3",
+      "intervention_id": "INT-MT-COMB-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-7-M1",
+      "question_id": "PROB-J-7",
+      "intervention_id": "INT-MT-COMB-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-7-M3",
+      "question_id": "PROB-J-7",
+      "intervention_id": "INT-MT-COMB-procedural_mistake",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-Ex4-M2",
+      "question_id": "PROB-E-Ex4",
+      "intervention_id": "INT-MT-COMP-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-Ex4-M3",
+      "question_id": "PROB-E-Ex4",
+      "intervention_id": "INT-MT-COMP-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-Ex4-M1",
+      "question_id": "PROB-E-Ex4",
+      "intervention_id": "INT-MT-COMP-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill10-M1",
+      "question_id": "PROB-P-Ill10",
+      "intervention_id": "INT-MT-COND-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill10-M2",
+      "question_id": "PROB-P-Ill10",
+      "intervention_id": "INT-MT-COND-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill10-M3",
+      "question_id": "PROB-P-Ill10",
+      "intervention_id": "INT-MT-COND-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-6-M1",
+      "question_id": "PROB-J-6",
+      "intervention_id": "INT-MT-COND-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-6-M3",
+      "question_id": "PROB-J-6",
+      "intervention_id": "INT-MT-COND-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-6-M2",
+      "question_id": "PROB-J-6",
+      "intervention_id": "INT-MT-COND-procedural_mistake",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-14-2-4:b-M2",
+      "question_id": "PROB-T-14-2-4:b",
+      "intervention_id": "INT-MT-COUNT-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-14-2-4:b-M3",
+      "question_id": "PROB-T-14-2-4:b",
+      "intervention_id": "INT-MT-COUNT-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-14-2-4:b-M1",
+      "question_id": "PROB-T-14-2-4:b",
+      "intervention_id": "INT-MT-COUNT-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-16-3-22-M2",
+      "question_id": "PROB-E-16-3-22",
+      "intervention_id": "INT-MT-DIGIT-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-16-3-22-M3",
+      "question_id": "PROB-E-16-3-22",
+      "intervention_id": "INT-MT-DIGIT-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-E-16-3-22-M1",
+      "question_id": "PROB-E-16-3-22",
+      "intervention_id": "INT-MT-DIGIT-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill30-M1",
+      "question_id": "PROB-P-Ill30",
+      "intervention_id": "INT-MT-DIST-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill30-M3",
+      "question_id": "PROB-P-Ill30",
+      "intervention_id": "INT-MT-DIST-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill30-M2",
+      "question_id": "PROB-P-Ill30",
+      "intervention_id": "INT-MT-DIST-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill31-M2",
+      "question_id": "PROB-P-Ill31",
+      "intervention_id": "INT-MT-GEOM-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill31-M3",
+      "question_id": "PROB-P-Ill31",
+      "intervention_id": "INT-MT-GEOM-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill31-M1",
+      "question_id": "PROB-P-Ill31",
+      "intervention_id": "INT-MT-GEOM-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill18-M1",
+      "question_id": "PROB-P-Ill18",
+      "intervention_id": "INT-MT-INDEP-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill18-M2",
+      "question_id": "PROB-P-Ill18",
+      "intervention_id": "INT-MT-INDEP-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill18-M3",
+      "question_id": "PROB-P-Ill18",
+      "intervention_id": "INT-MT-INDEP-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-2-M1",
+      "question_id": "PROB-J-2",
+      "intervention_id": "INT-MT-INDEP-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-2-M2",
+      "question_id": "PROB-J-2",
+      "intervention_id": "INT-MT-INDEP-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-2-M3",
+      "question_id": "PROB-J-2",
+      "intervention_id": "INT-MT-INDEP-procedural_mistake",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-10-M3",
+      "question_id": "PROB-J-10",
+      "intervention_id": "INT-MT-MULT-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-5-M2",
+      "question_id": "PROB-J-5",
+      "intervention_id": "INT-MT-MULT-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-10-M1",
+      "question_id": "PROB-J-10",
+      "intervention_id": "INT-MT-MULT-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-5-M3",
+      "question_id": "PROB-J-5",
+      "intervention_id": "INT-MT-MULT-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-5-M1",
+      "question_id": "PROB-J-5",
+      "intervention_id": "INT-MT-MULT-procedural_mistake",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-10-M2",
+      "question_id": "PROB-J-10",
+      "intervention_id": "INT-MT-MULT-procedural_mistake",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill4-M1",
+      "question_id": "PROB-P-Ill4",
+      "intervention_id": "INT-MT-ODDS-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill4-M2",
+      "question_id": "PROB-P-Ill4",
+      "intervention_id": "INT-MT-ODDS-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill4-M3",
+      "question_id": "PROB-P-Ill4",
+      "intervention_id": "INT-MT-ODDS-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex3-M1",
+      "question_id": "PROB-T-Ex3",
+      "intervention_id": "INT-MT-PART-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex3-M2",
+      "question_id": "PROB-T-Ex3",
+      "intervention_id": "INT-MT-PART-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex3-M3",
+      "question_id": "PROB-T-Ex3",
+      "intervention_id": "INT-MT-PART-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex9:5-M2",
+      "question_id": "PROB-T-Ex9:5",
+      "intervention_id": "INT-MT-PERM-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex9:5-M3",
+      "question_id": "PROB-T-Ex9:5",
+      "intervention_id": "INT-MT-PERM-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex9:5-M1",
+      "question_id": "PROB-T-Ex9:5",
+      "intervention_id": "INT-MT-PERM-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-9-M2",
+      "question_id": "PROB-J-9",
+      "intervention_id": "INT-MT-RECUR-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-9-M1",
+      "question_id": "PROB-J-9",
+      "intervention_id": "INT-MT-RECUR-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-9-M3",
+      "question_id": "PROB-J-9",
+      "intervention_id": "INT-MT-RECUR-language_misinterpretation",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex1:3-M1",
+      "question_id": "PROB-T-Ex1:3",
+      "intervention_id": "INT-MT-SET-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex1:3-M2",
+      "question_id": "PROB-T-Ex1:3",
+      "intervention_id": "INT-MT-SET-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-T-Ex1:3-M3",
+      "question_id": "PROB-T-Ex1:3",
+      "intervention_id": "INT-MT-SET-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-1-M1",
+      "question_id": "PROB-J-1",
+      "intervention_id": "INT-MT-THREE-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-1-M3",
+      "question_id": "PROB-J-1",
+      "intervention_id": "INT-MT-THREE-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-1-M2",
+      "question_id": "PROB-J-1",
+      "intervention_id": "INT-MT-THREE-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-4-M2",
+      "question_id": "PROB-J-4",
+      "intervention_id": "INT-MT-TOTAL-conceptual_misunderstanding",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-4-M3",
+      "question_id": "PROB-J-4",
+      "intervention_id": "INT-MT-TOTAL-counting_error",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-J-4-M1",
+      "question_id": "PROB-J-4",
+      "intervention_id": "INT-MT-TOTAL-procedural_mistake",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill28:3-M1",
+      "question_id": "PROB-P-Ill28:3",
+      "intervention_id": "INT-MT-TREE-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill28:3-M2",
+      "question_id": "PROB-P-Ill28:3",
+      "intervention_id": "INT-MT-TREE-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    },
+    {
+      "misconception_id": "PROB-P-Ill28:3-M3",
+      "question_id": "PROB-P-Ill28:3",
+      "intervention_id": "INT-MT-TREE-incorrect_formula_selection",
+      "specific_feedback_source": "misconception_bank.corrective_explanation",
+      "inference_status": "hypothesis_not_certain"
+    }
+  ],
+  "category_fallbacks": {
+    "conceptual_misunderstanding": "Review the concept and recall card, explain the distinction in your own words, then study a guided example.",
+    "incorrect_formula_selection": "Translate the event or conditions before choosing a formula; compare the selected rule with the correct rule.",
+    "counting_error": "Write the elementary outcome basis, count favourable and total cases consistently, and check for overlap or omitted cases.",
+    "procedural_mistake": "Rework the setup one step at a time and check intermediate values before the final calculation.",
+    "language_misinterpretation": "Underline the condition and rewrite it in mathematical notation before solving.",
+    "arithmetic_error": "Recalculate the existing expression, check fraction reduction and verify the result; do not require full concept relearning for an isolated arithmetic slip."
+  },
+  "policy": {
+    "slow_correct": "Offer optional fluency practice; no conceptual weakness inferred from time alone.",
+    "unrecognised_numerical_response": "Undiagnosed error; offer solution review without assigning a misconception.",
+    "isolated_error": "Present specific feedback as a possibility, not a confirmed weakness.",
+    "reassessment": "All 30 questions are diagnostic items; familiar practice is not independent evidence.",
+    "arithmetic_error": "No explicit arithmetic_error mappings in supplied bank; fallback only."
+  }
+}

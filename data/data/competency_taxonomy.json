@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "competencies": [
+    {
+      "microtopic_id": "MT-SAMPLE",
+      "competency_id": "CP-SAMPLE",
+      "name": "Sample spaces and equally likely elementary outcomes",
+      "level": "foundational",
+      "prerequisite_microtopic_ids": [],
+      "principle": "List distinct elementary outcomes; distinguish outcomes from labels or counts."
+    },
+    {
+      "microtopic_id": "MT-EVENT",
+      "competency_id": "CP-EVENT",
+      "name": "Event membership and simple, compound, sure and impossible events",
+      "level": "foundational",
+      "prerequisite_microtopic_ids": [
+        "MT-SAMPLE"
+      ],
+      "principle": "An event is a subset of the sample space; a simple event has one outcome."
+    },
+    {
+      "microtopic_id": "MT-SET",
+      "competency_id": "CP-SET",
+      "name": "Event union, intersection, difference and complement",
+      "level": "foundational",
+      "prerequisite_microtopic_ids": [
+        "MT-EVENT"
+      ],
+      "principle": "A∪B means at least one; A∩B means both; A−B means A but not B; Aᶜ=S−A."
+    },
+    {
+      "microtopic_id": "MT-PART",
+      "competency_id": "CP-PART",
+      "name": "Mutual exclusivity and exhaustiveness",
+      "level": "foundational",
+      "prerequisite_microtopic_ids": [
+        "MT-SET"
+      ],
+      "principle": "Disjoint events have empty pairwise intersections; exhaustive events cover all of S."
+    },
+    {
+      "microtopic_id": "MT-AXIOM",
+      "competency_id": "CP-AXIOM",
+      "name": "Probability bounds, normalization and weighted outcomes",
+      "level": "foundational",
+      "prerequisite_microtopic_ids": [
+        "MT-EVENT"
+      ],
+      "principle": "Each elementary probability is nonnegative and the total is 1; event probability is the sum of its elementary probabilities."
+    },
+    {
+      "microtopic_id": "MT-COUNT",
+      "competency_id": "CP-COUNT",
+      "name": "Classical probability from equally likely outcomes",
+      "level": "applicational",
+      "prerequisite_microtopic_ids": [
+        "MT-SAMPLE",
+        "MT-AXIOM"
+      ],
+      "principle": "When elementary outcomes are equally likely, P(E)=|E|/|S|."
+    },
+    {
+      "microtopic_id": "MT-COMP",
+      "competency_id": "CP-COMP",
+      "name": "Complement and at least one",
+      "level": "applicational",
+      "prerequisite_microtopic_ids": [
+        "MT-SET",
+        "MT-AXIOM"
+      ],
+      "principle": "P(Eᶜ)=1−P(E); translate the negation before counting."
+    },
+    {
+      "microtopic_id": "MT-ADD",
+      "competency_id": "CP-ADD",
+      "name": "Two-event addition and overlap",
+      "level": "applicational",
+      "prerequisite_microtopic_ids": [
+        "MT-SET",
+        "MT-AXIOM"
+      ],
+      "principle": "P(A∪B)=P(A)+P(B)−P(A∩B)."
+    },
+    {
+      "microtopic_id": "MT-BOUND",
+      "competency_id": "CP-BOUND",
+      "name": "Consistency and probability bounds",
+      "level": "analytical",
+      "prerequisite_microtopic_ids": [
+        "MT-ADD",
+        "MT-COMP"
+      ],
+      "principle": "max(0,p+q−1)≤P(A∩B)≤min(p,q)."
+    },
+    {
+      "microtopic_id": "MT-THREE",
+      "competency_id": "CP-THREE",
+      "name": "Three-event inclusion-exclusion",
+      "level": "analytical",
+      "prerequisite_microtopic_ids": [
+        "MT-ADD"
+      ],
+      "principle": "Add singles, subtract all pair intersections, add the triple intersection."
+    },
+    {
+      "microtopic_id": "MT-PERM",
+      "competency_id": "CP-PERM",
+      "name": "Ordered counting, arrangements and block methods",
+      "level": "applicational",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ],
+      "principle": "Use permutations for ordered positions; account for internal order and repeated objects."
+    },
+    {
+      "microtopic_id": "MT-COMB",
+      "competency_id": "CP-COMB",
+      "name": "Unordered selection and combinations",
+      "level": "applicational",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ],
+      "principle": "Use C(n,k) for unordered k-element selections; count favourable selections on the same basis."
+    },
+    {
+      "microtopic_id": "MT-DIGIT",
+      "competency_id": "CP-DIGIT",
+      "name": "Digit and divisibility restrictions",
+      "level": "analytical",
+      "prerequisite_microtopic_ids": [
+        "MT-PERM",
+        "MT-COUNT"
+      ],
+      "principle": "Respect leading-zero, divisibility and repetition constraints; count valid cases separately."
+    },
+    {
+      "microtopic_id": "MT-COND",
+      "competency_id": "CP-COND",
+      "name": "Conditional probability",
+      "level": "applicational",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT",
+        "MT-SET"
+      ],
+      "principle": "P(A|B)=P(A∩B)/P(B), provided P(B)>0."
+    },
+    {
+      "microtopic_id": "MT-MULT",
+      "competency_id": "CP-MULT",
+      "name": "Multiplication and sequential dependence",
+      "level": "applicational",
+      "prerequisite_microtopic_ids": [
+        "MT-COND"
+      ],
+      "principle": "P(A∩B)=P(A)P(B|A); update counts after non-replaced draws."
+    },
+    {
+      "microtopic_id": "MT-INDEP",
+      "competency_id": "CP-INDEP",
+      "name": "Independence and repeated trials",
+      "level": "applicational",
+      "prerequisite_microtopic_ids": [
+        "MT-MULT"
+      ],
+      "principle": "For independent events P(A∩B)=P(A)P(B); replacement typically restores probabilities."
+    },
+    {
+      "microtopic_id": "MT-TOTAL",
+      "competency_id": "CP-TOTAL",
+      "name": "Partition / total probability",
+      "level": "analytical",
+      "prerequisite_microtopic_ids": [
+        "MT-PART",
+        "MT-MULT"
+      ],
+      "principle": "P(E)=Σ P(H_i)P(E|H_i), where the H_i form a partition."
+    },
+    {
+      "microtopic_id": "MT-BAYES",
+      "competency_id": "CP-BAYES",
+      "name": "Bayes and posterior source inference",
+      "level": "advanced",
+      "prerequisite_microtopic_ids": [
+        "MT-TOTAL",
+        "MT-COND"
+      ],
+      "principle": "P(H_i|E)=P(H_i)P(E|H_i)/Σ P(H_j)P(E|H_j)."
+    },
+    {
+      "microtopic_id": "MT-BINOM",
+      "competency_id": "CP-BINOM",
+      "name": "Bernoulli counts and binomial tails",
+      "level": "analytical",
+      "prerequisite_microtopic_ids": [
+        "MT-INDEP",
+        "MT-COMB"
+      ],
+      "principle": "P(X=k)=C(n,k)p^k(1−p)^(n−k); sum the required k values."
+    },
+    {
+      "microtopic_id": "MT-RECUR",
+      "competency_id": "CP-RECUR",
+      "name": "Repeated games and stopping probabilities",
+      "level": "advanced",
+      "prerequisite_microtopic_ids": [
+        "MT-INDEP",
+        "MT-TOTAL"
+      ],
+      "principle": "Partition by the first trial or cycle; a restart with unchanged conditions has the original probability."
+    },
+    {
+      "microtopic_id": "MT-DIST",
+      "competency_id": "CP-DIST",
+      "name": "Discrete probability distributions and moments",
+      "level": "analytical",
+      "prerequisite_microtopic_ids": [
+        "MT-AXIOM",
+        "MT-COUNT"
+      ],
+      "principle": "Sum p_i over desired outcomes; E[X]=Σx_i p_i and Var(X)=Σx_i²p_i−E[X]²."
+    },
+    {
+      "microtopic_id": "MT-GEOM",
+      "competency_id": "CP-GEOM",
+      "name": "Uniform geometric probability",
+      "level": "advanced",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ],
+      "principle": "For a uniform point, probability is the favourable length or area divided by total length or area."
+    },
+    {
+      "microtopic_id": "MT-ODDS",
+      "competency_id": "CP-ODDS",
+      "name": "Odds and probabilities",
+      "level": "applicational",
+      "prerequisite_microtopic_ids": [
+        "MT-AXIOM"
+      ],
+      "principle": "Odds for E of a:b mean P(E)=a/(a+b); odds against reverse the event."
+    },
+    {
+      "microtopic_id": "MT-TREE",
+      "competency_id": "CP-TREE",
+      "name": "Changing urn composition and path enumeration",
+      "level": "advanced",
+      "prerequisite_microtopic_ids": [
+        "MT-MULT",
+        "MT-TOTAL"
+      ],
+      "principle": "Multiply conditional probabilities along each path and sum mutually exclusive paths."
+    }
+  ],
+  "scope": "Microtopics represented by the 30-item pilot or prerequisite closure."
+}

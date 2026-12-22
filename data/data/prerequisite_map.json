@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "direction": "prerequisite → dependent",
+  "nodes": [
+    "MT-ADD",
+    "MT-AXIOM",
+    "MT-BAYES",
+    "MT-BINOM",
+    "MT-BOUND",
+    "MT-COMB",
+    "MT-COMP",
+    "MT-COND",
+    "MT-COUNT",
+    "MT-DIGIT",
+    "MT-DIST",
+    "MT-EVENT",
+    "MT-GEOM",
+    "MT-INDEP",
+    "MT-MULT",
+    "MT-ODDS",
+    "MT-PART",
+    "MT-PERM",
+    "MT-RECUR",
+    "MT-SAMPLE",
+    "MT-SET",
+    "MT-THREE",
+    "MT-TOTAL",
+    "MT-TREE"
+  ],
+  "edges": [
+    {
+      "prerequisite": "MT-SAMPLE",
+      "dependent": "MT-EVENT"
+    },
+    {
+      "prerequisite": "MT-EVENT",
+      "dependent": "MT-SET"
+    },
+    {
+      "prerequisite": "MT-SET",
+      "dependent": "MT-PART"
+    },
+    {
+      "prerequisite": "MT-EVENT",
+      "dependent": "MT-AXIOM"
+    },
+    {
+      "prerequisite": "MT-SAMPLE",
+      "dependent": "MT-COUNT"
+    },
+    {
+      "prerequisite": "MT-AXIOM",
+      "dependent": "MT-COUNT"
+    },
+    {
+      "prerequisite": "MT-SET",
+      "dependent": "MT-COMP"
+    },
+    {
+      "prerequisite": "MT-AXIOM",
+      "dependent": "MT-COMP"
+    },
+    {
+      "prerequisite": "MT-SET",
+      "dependent": "MT-ADD"
+    },
+    {
+      "prerequisite": "MT-AXIOM",
+      "dependent": "MT-ADD"
+    },
+    {
+      "prerequisite": "MT-ADD",
+      "dependent": "MT-BOUND"
+    },
+    {
+      "prerequisite": "MT-COMP",
+      "dependent": "MT-BOUND"
+    },
+    {
+      "prerequisite": "MT-ADD",
+      "dependent": "MT-THREE"
+    },
+    {
+      "prerequisite": "MT-COUNT",
+      "dependent": "MT-PERM"
+    },
+    {
+      "prerequisite": "MT-COUNT",
+      "dependent": "MT-COMB"
+    },
+    {
+      "prerequisite": "MT-PERM",
+      "dependent": "MT-DIGIT"
+    },
+    {
+      "prerequisite": "MT-COUNT",
+      "dependent": "MT-DIGIT"
+    },
+    {
+      "prerequisite": "MT-COUNT",
+      "dependent": "MT-COND"
+    },
+    {
+      "prerequisite": "MT-SET",
+      "dependent": "MT-COND"
+    },
+    {
+      "prerequisite": "MT-COND",
+      "dependent": "MT-MULT"
+    },
+    {
+      "prerequisite": "MT-MULT",
+      "dependent": "MT-INDEP"
+    },
+    {
+      "prerequisite": "MT-PART",
+      "dependent": "MT-TOTAL"
+    },
+    {
+      "prerequisite": "MT-MULT",
+      "dependent": "MT-TOTAL"
+    },
+    {
+      "prerequisite": "MT-TOTAL",
+      "dependent": "MT-BAYES"
+    },
+    {
+      "prerequisite": "MT-COND",
+      "dependent": "MT-BAYES"
+    },
+    {
+      "prerequisite": "MT-INDEP",
+      "dependent": "MT-BINOM"
+    },
+    {
+      "prerequisite": "MT-COMB",
+      "dependent": "MT-BINOM"
+    },
+    {
+      "prerequisite": "MT-INDEP",
+      "dependent": "MT-RECUR"
+    },
+    {
+      "prerequisite": "MT-TOTAL",
+      "dependent": "MT-RECUR"
+    },
+    {
+      "prerequisite": "MT-AXIOM",
+      "dependent": "MT-DIST"
+    },
+    {
+      "prerequisite": "MT-COUNT",
+      "dependent": "MT-DIST"
+    },
+    {
+      "prerequisite": "MT-COUNT",
+      "dependent": "MT-GEOM"
+    },
+    {
+      "prerequisite": "MT-AXIOM",
+      "dependent": "MT-ODDS"
+    },
+    {
+      "prerequisite": "MT-MULT",
+      "dependent": "MT-TREE"
+    },
+    {
+      "prerequisite": "MT-TOTAL",
+      "dependent": "MT-TREE"
+    }
+  ],
+  "is_dag": true
+}

@@ -1,0 +1,1240 @@
+{
+  "schema_version": "1.0",
+  "scope": "Original compact teaching notes for existing taxonomy; no additional assessment questions. Source references are inherited question locations.",
+  "concept_notes": [
+    {
+      "note_id": "NOTE-MT-SAMPLE",
+      "microtopic_id": "MT-SAMPLE",
+      "competency_id": "CP-SAMPLE",
+      "title": "Sample spaces and equally likely elementary outcomes",
+      "explanation": "A sample space lists every possible elementary result once. Preserve order when it matters.",
+      "formulas_and_conditions": "S={all possible outcomes}; for independent stages with m and n possible results, there are mn ordered outcomes.",
+      "illustrative_example": "Two fair independent coins have HH, HT, TH, TT; head counts 0,1,2 are not equally likely.",
+      "common_mistakes": "Confusing outcomes with categories; omitting HT or TH.",
+      "prerequisite_microtopic_ids": [],
+      "recall_card_ids": [
+        "RC-MT-SAMPLE-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-14-2-4:b"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-14-2-4:b",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            18
+          ],
+          "printed_pages": [
+            306
+          ],
+          "original_reference": "14.2-4:b",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-EVENT",
+      "microtopic_id": "MT-EVENT",
+      "competency_id": "CP-EVENT",
+      "title": "Event membership and simple, compound, sure and impossible events",
+      "explanation": "An event is a collection of outcomes satisfying a condition. It occurs when the observed outcome belongs to that collection.",
+      "formulas_and_conditions": "E⊆S; P(∅)=0; P(S)=1.",
+      "illustrative_example": "On a die, even={2,4,6}; {6} is simple and even is compound.",
+      "common_mistakes": "Confusing an outcome with a set; treating at least one as exactly one.",
+      "prerequisite_microtopic_ids": [
+        "MT-SAMPLE"
+      ],
+      "recall_card_ids": [
+        "RC-MT-EVENT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex1:3",
+        "PROB-T-Ex4:5"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex1:3",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            4
+          ],
+          "printed_pages": [
+            292
+          ],
+          "original_reference": "Ex1:3",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-T-Ex4:5",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            9
+          ],
+          "printed_pages": [
+            297
+          ],
+          "original_reference": "Ex4:5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-SET",
+      "microtopic_id": "MT-SET",
+      "competency_id": "CP-SET",
+      "title": "Event union, intersection, difference and complement",
+      "explanation": "Translate words into sets before calculating. Union includes overlap; intersection requires both conditions; difference is directional.",
+      "formulas_and_conditions": "A−B=A∩Bᶜ; (A∪B)ᶜ=Aᶜ∩Bᶜ; (A∩B)ᶜ=Aᶜ∪Bᶜ.",
+      "illustrative_example": "A={1,2}, B={2,3}: union={1,2,3}, intersection={2}, A−B={1}.",
+      "common_mistakes": "Reversing difference; treating or as exclusive; failing to swap union and intersection under complementation.",
+      "prerequisite_microtopic_ids": [
+        "MT-EVENT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-SET-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex1:3",
+        "PROB-T-Ex3"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex1:3",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            4
+          ],
+          "printed_pages": [
+            292
+          ],
+          "original_reference": "Ex1:3",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-T-Ex3",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            6
+          ],
+          "printed_pages": [
+            294
+          ],
+          "original_reference": "Ex3",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-PART",
+      "microtopic_id": "MT-PART",
+      "competency_id": "CP-PART",
+      "title": "Mutual exclusivity and exhaustiveness",
+      "explanation": "Disjoint events cannot occur together. Exhaustive events cover every outcome. A partition satisfies both properties.",
+      "formulas_and_conditions": "Aᵢ∩Aⱼ=∅ for i≠j; ∪Aᵢ=S for exhaustiveness.",
+      "illustrative_example": "Odd and even die outcomes partition the sample space.",
+      "common_mistakes": "Confusing no overlap with complete coverage; confusing disjointness with independence.",
+      "prerequisite_microtopic_ids": [
+        "MT-SET"
+      ],
+      "recall_card_ids": [
+        "RC-MT-PART-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex3",
+        "PROB-J-4"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex3",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            6
+          ],
+          "printed_pages": [
+            294
+          ],
+          "original_reference": "Ex3",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-4",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "4",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-AXIOM",
+      "microtopic_id": "MT-AXIOM",
+      "competency_id": "CP-AXIOM",
+      "title": "Probability bounds, normalization and weighted outcomes",
+      "explanation": "Probability is a normalized weight. Elementary outcomes need not have equal weights.",
+      "formulas_and_conditions": "0≤pᵢ≤1; Σpᵢ=1; P(E)=Σ pᵢ over E. For relative weights wᵢ, pᵢ=wᵢ/Σwᵢ.",
+      "illustrative_example": "Weights 1,2,3 give probabilities 1/6,2/6,3/6.",
+      "common_mistakes": "Checking individual bounds but not total; treating unequal weights as invalid.",
+      "prerequisite_microtopic_ids": [
+        "MT-EVENT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-AXIOM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex4:5",
+        "PROB-E-16-3-5"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex4:5",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            9
+          ],
+          "printed_pages": [
+            297
+          ],
+          "original_reference": "Ex4:5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-E-16-3-5",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            14
+          ],
+          "printed_pages": [
+            297
+          ],
+          "original_reference": "16.3-5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-COUNT",
+      "microtopic_id": "MT-COUNT",
+      "competency_id": "CP-COUNT",
+      "title": "Classical probability from equally likely outcomes",
+      "explanation": "Classical probability compares favourable elementary outcomes with all elementary outcomes, on the same counting basis.",
+      "formulas_and_conditions": "P(E)=n(E)/n(S), only for a finite equally likely sample space.",
+      "illustrative_example": "A fair die has two outcomes above 4, so probability is 2/6.",
+      "common_mistakes": "Counting categories rather than equally likely outcomes; mixing ordered and unordered counts.",
+      "prerequisite_microtopic_ids": [
+        "MT-SAMPLE",
+        "MT-AXIOM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COUNT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-14-2-4:b",
+        "PROB-T-Ex9:5"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-14-2-4:b",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            18
+          ],
+          "printed_pages": [
+            306
+          ],
+          "original_reference": "14.2-4:b",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-T-Ex9:5",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            20
+          ],
+          "printed_pages": [
+            308
+          ],
+          "original_reference": "Ex9:5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-COMP",
+      "microtopic_id": "MT-COMP",
+      "competency_id": "CP-COMP",
+      "title": "Complement and at least one",
+      "explanation": "Count the opposite event when it is simpler. Translate the negation exactly.",
+      "formulas_and_conditions": "P(Eᶜ)=1−P(E); P(at least one)=1−P(none).",
+      "illustrative_example": "Two independent fair tosses: at least one head has probability 1−1/4=3/4.",
+      "common_mistakes": "Confusing none with exactly one; subtracting the wrong event.",
+      "prerequisite_microtopic_ids": [
+        "MT-SET",
+        "MT-AXIOM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COMP-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-E-Ex4",
+        "PROB-T-14-2-12"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-E-Ex4",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            7,
+            8
+          ],
+          "printed_pages": [
+            290,
+            291
+          ],
+          "original_reference": "Ex4",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-T-14-2-12",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            307
+          ],
+          "original_reference": "14.2-12",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-ADD",
+      "microtopic_id": "MT-ADD",
+      "competency_id": "CP-ADD",
+      "title": "Two-event addition and overlap",
+      "explanation": "Adding two event probabilities counts their shared outcomes twice, so subtract the overlap once.",
+      "formulas_and_conditions": "P(A∪B)=P(A)+P(B)−P(A∩B); P(neither)=1−P(A∪B).",
+      "illustrative_example": "With probabilities .4,.5 and overlap .2, union=.7 and neither=.3.",
+      "common_mistakes": "Adding overlapping events directly; confusing exactly one with union.",
+      "prerequisite_microtopic_ids": [
+        "MT-SET",
+        "MT-AXIOM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-ADD-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex7:1",
+        "PROB-E-16-3-11:6"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex7:1",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            16,
+            17
+          ],
+          "printed_pages": [
+            304,
+            305
+          ],
+          "original_reference": "Ex7:1",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-E-16-3-11:6",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            15
+          ],
+          "printed_pages": [
+            298
+          ],
+          "original_reference": "16.3-11:6",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-BOUND",
+      "microtopic_id": "MT-BOUND",
+      "competency_id": "CP-BOUND",
+      "title": "Consistency and probability bounds",
+      "explanation": "An intersection cannot exceed either event, and the union cannot exceed one. Check all four Venn regions for nonnegative values.",
+      "formulas_and_conditions": "max(0,p+q−1)≤P(A∩B)≤min(p,q).",
+      "illustrative_example": "If p=.6 and q=.7, overlap must lie from .3 to .6.",
+      "common_mistakes": "Checking only whether each supplied probability lies in [0,1].",
+      "prerequisite_microtopic_ids": [
+        "MT-ADD",
+        "MT-COMP"
+      ],
+      "recall_card_ids": [
+        "RC-MT-BOUND-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-14-2-12"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-14-2-12",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            307
+          ],
+          "original_reference": "14.2-12",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-THREE",
+      "microtopic_id": "MT-THREE",
+      "competency_id": "CP-THREE",
+      "title": "Three-event inclusion-exclusion",
+      "explanation": "For three overlapping events, add singles, remove pair overlaps, then restore the triple overlap.",
+      "formulas_and_conditions": "P(A∪B∪C)=P(A)+P(B)+P(C)−P(A∩B)−P(A∩C)−P(B∩C)+P(A∩B∩C).",
+      "illustrative_example": "Among 1 to 12, multiples of 2,3,4 have counts 6,4,3; pair counts 2,3,1; triple 1; union count 8.",
+      "common_mistakes": "Forgetting triple overlap; using products instead of LCM for divisibility.",
+      "prerequisite_microtopic_ids": [
+        "MT-ADD"
+      ],
+      "recall_card_ids": [
+        "RC-MT-THREE-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-1"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-1",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "1",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-PERM",
+      "microtopic_id": "MT-PERM",
+      "competency_id": "CP-PERM",
+      "title": "Ordered counting, arrangements and block methods",
+      "explanation": "Use arrangements when positions matter. Treat required adjacent objects as a block and account for internal order.",
+      "formulas_and_conditions": "P(n,r)=n!/(n−r)!; repeated identical objects: n!/(r₁!r₂!…).",
+      "illustrative_example": "Three distinct books with A immediately before B: AB and C can be arranged in 2 ways out of 6.",
+      "common_mistakes": "Using combinations for ordered outcomes; multiplying by internal orders that are forbidden.",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-PERM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-T-Ex9:5",
+        "PROB-E-16-3-22"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-T-Ex9:5",
+          "source_id": "T",
+          "document": "NCERT Mathematics Class XI, Chapter 14: Probability",
+          "filename": "kemh114(2).pdf",
+          "pdf_pages": [
+            20
+          ],
+          "printed_pages": [
+            308
+          ],
+          "original_reference": "Ex9:5",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-E-16-3-22",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            17
+          ],
+          "printed_pages": [
+            300
+          ],
+          "original_reference": "16.3-22",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-COMB",
+      "microtopic_id": "MT-COMB",
+      "competency_id": "CP-COMB",
+      "title": "Unordered selection and combinations",
+      "explanation": "Use combinations when only membership matters. Count selections by multiplying choices from disjoint categories.",
+      "formulas_and_conditions": "C(n,r)=n!/[r!(n−r)!]; 0≤r≤n.",
+      "illustrative_example": "Selecting two from three red and two blue: one of each gives C(3,1)C(2,1)=6 of C(5,2)=10.",
+      "common_mistakes": "Mixing ordered and unordered counts; omitting the choices from one category.",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COMB-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-E-Ex13",
+        "PROB-J-3"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-E-Ex13",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            12
+          ],
+          "printed_pages": [
+            295
+          ],
+          "original_reference": "Ex13",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-3",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "3",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-DIGIT",
+      "microtopic_id": "MT-DIGIT",
+      "competency_id": "CP-DIGIT",
+      "title": "Digit and divisibility restrictions",
+      "explanation": "Count valid numbers by splitting into disjoint cases for restricted positions. A leading zero is not allowed in a fixed-length integer.",
+      "formulas_and_conditions": "Multiply available choices within a case; add disjoint cases. Divisibility by 5 requires final digit 0 or 5.",
+      "illustrative_example": "From 0,1,5 without repetition, valid two-digit multiples of 5 are 10,15,50.",
+      "common_mistakes": "Allowing leading zero; ignoring used digits; overlapping cases.",
+      "prerequisite_microtopic_ids": [
+        "MT-PERM",
+        "MT-COUNT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-DIGIT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-E-16-3-22"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-E-16-3-22",
+          "source_id": "E",
+          "document": "NCERT Exemplar Problems Class XI, Chapter 16: Probability",
+          "filename": "keep216(2).pdf",
+          "pdf_pages": [
+            17
+          ],
+          "printed_pages": [
+            300
+          ],
+          "original_reference": "16.3-22",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-COND",
+      "microtopic_id": "MT-COND",
+      "competency_id": "CP-COND",
+      "title": "Conditional probability",
+      "explanation": "Conditioning restricts attention to outcomes where the given event occurred, then renormalizes probability.",
+      "formulas_and_conditions": "P(A given B)=P(A∩B)/P(B), P(B)>0.",
+      "illustrative_example": "Given an even fair die result, probability of 6 is 1/3.",
+      "common_mistakes": "Using the original denominator; reversing the given and target events.",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT",
+        "MT-SET"
+      ],
+      "recall_card_ids": [
+        "RC-MT-COND-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill10",
+        "PROB-J-6"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill10",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            9
+          ],
+          "printed_pages": [
+            9
+          ],
+          "original_reference": "Ill10",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-6",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "6",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-MULT",
+      "microtopic_id": "MT-MULT",
+      "competency_id": "CP-MULT",
+      "title": "Multiplication and sequential dependence",
+      "explanation": "For a sequence, multiply the first probability by the next probability given the earlier results.",
+      "formulas_and_conditions": "P(A∩B)=P(A)P(B given A), when P(A)>0.",
+      "illustrative_example": "From 3 red and 2 blue balls, red then blue without replacement has probability (3/5)(2/4)=3/10.",
+      "common_mistakes": "Keeping the original denominator after removal; adding sequential probabilities.",
+      "prerequisite_microtopic_ids": [
+        "MT-COND"
+      ],
+      "recall_card_ids": [
+        "RC-MT-MULT-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-5",
+        "PROB-J-10"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-5",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "5",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-J-10",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            3
+          ],
+          "printed_pages": [
+            3
+          ],
+          "original_reference": "10",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-INDEP",
+      "microtopic_id": "MT-INDEP",
+      "competency_id": "CP-INDEP",
+      "title": "Independence and repeated trials",
+      "explanation": "Independence means learning one event occurred does not change the probability of another. Pairwise independence alone does not guarantee mutual independence.",
+      "formulas_and_conditions": "P(A∩B)=P(A)P(B); mutual independence requires product equality for every subset of two or more events.",
+      "illustrative_example": "Two independent fair tosses: probability of two heads is 1/4.",
+      "common_mistakes": "Confusing disjointness with independence; assuming replacement guarantees independence even when the process changes.",
+      "prerequisite_microtopic_ids": [
+        "MT-MULT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-INDEP-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-2",
+        "PROB-P-Ill18"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-2",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "2",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-P-Ill18",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            11
+          ],
+          "printed_pages": [
+            11
+          ],
+          "original_reference": "Ill18",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-TOTAL",
+      "microtopic_id": "MT-TOTAL",
+      "competency_id": "CP-TOTAL",
+      "title": "Partition / total probability",
+      "explanation": "When an event can arise from several disjoint and exhaustive sources, weight each source-specific probability by its source probability.",
+      "formulas_and_conditions": "P(E)=ΣP(Hᵢ)P(E given Hᵢ), for a partition with positive-probability branches.",
+      "illustrative_example": "Two equally likely boxes with red chances .2 and .8 give overall red chance .5.",
+      "common_mistakes": "Adding conditional probabilities without weights; averaging when priors differ.",
+      "prerequisite_microtopic_ids": [
+        "MT-PART",
+        "MT-MULT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-TOTAL-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-4",
+        "PROB-P-Ill26"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-4",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            1
+          ],
+          "printed_pages": [
+            1
+          ],
+          "original_reference": "4",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        },
+        {
+          "question_id": "PROB-P-Ill26",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            16
+          ],
+          "printed_pages": [
+            16
+          ],
+          "original_reference": "Ill26",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-BAYES",
+      "microtopic_id": "MT-BAYES",
+      "competency_id": "CP-BAYES",
+      "title": "Bayes and posterior source inference",
+      "explanation": "Reverse a conditional probability by comparing the joint weight of the target source and observation with the total weight of the observation.",
+      "formulas_and_conditions": "P(Hᵢ given E)=P(Hᵢ)P(E given Hᵢ)/ΣP(Hⱼ)P(E given Hⱼ), denominator positive.",
+      "illustrative_example": "Equal source priors with red chances .2 and .8: given red, posterior for the second source is .4/.5=.8.",
+      "common_mistakes": "Confusing likelihood with posterior; ignoring priors or alternative sources.",
+      "prerequisite_microtopic_ids": [
+        "MT-TOTAL",
+        "MT-COND"
+      ],
+      "recall_card_ids": [
+        "RC-MT-BAYES-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill26"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill26",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            16
+          ],
+          "printed_pages": [
+            16
+          ],
+          "original_reference": "Ill26",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-BINOM",
+      "microtopic_id": "MT-BINOM",
+      "competency_id": "CP-BINOM",
+      "title": "Bernoulli counts and binomial tails",
+      "explanation": "Count successes in a fixed number of independent trials with the same success probability. Each success-position pattern has the same probability.",
+      "formulas_and_conditions": "P(X=k)=C(n,k)p^k(1−p)^(n−k); sum allowed k for a tail.",
+      "illustrative_example": "Three fair independent tosses: exactly two heads has probability 3/8.",
+      "common_mistakes": "Omitting the combination factor; treating at least as exactly; applying binomial to changing probabilities.",
+      "prerequisite_microtopic_ids": [
+        "MT-INDEP",
+        "MT-COMB"
+      ],
+      "recall_card_ids": [
+        "RC-MT-BINOM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-8"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-8",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            2
+          ],
+          "original_reference": "8",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-RECUR",
+      "microtopic_id": "MT-RECUR",
+      "competency_id": "CP-RECUR",
+      "title": "Repeated games and stopping probabilities",
+      "explanation": "For a repeating process, split into immediate success, terminal failure and a return to the original state. Only an unchanged restart uses the same unknown probability.",
+      "formulas_and_conditions": "If success probability per cycle is s and restart probability r<1, then x=s+rx=s/(1−r).",
+      "illustrative_example": "A cycle wins with .2, loses with .3 and restarts with .5; eventual win=.4.",
+      "common_mistakes": "Ignoring the opponent's chance; restarting after a terminal event; adding an unweighted x.",
+      "prerequisite_microtopic_ids": [
+        "MT-INDEP",
+        "MT-TOTAL"
+      ],
+      "recall_card_ids": [
+        "RC-MT-RECUR-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-J-9"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-J-9",
+          "source_id": "J",
+          "document": "Supplied JEE Main Probability 10 PYQs (paraphrased compilation)",
+          "filename": "JEE_Main_Probability_10_PYQs(2).pdf",
+          "pdf_pages": [
+            3
+          ],
+          "printed_pages": [
+            3
+          ],
+          "original_reference": "9",
+          "editorial_note": "Question paraphrased in supplied compilation. MCQ distractors are diagnostically engineered and may differ from supplied options.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-DIST",
+      "microtopic_id": "MT-DIST",
+      "competency_id": "CP-DIST",
+      "title": "Discrete probability distributions and moments",
+      "explanation": "A discrete distribution assigns probabilities to numerical outcomes. Its mean is a weighted average and variance measures squared spread.",
+      "formulas_and_conditions": "E[X]=Σxᵢpᵢ; Var(X)=Σxᵢ²pᵢ−E[X]²; binomial mean=np, variance=np(1−p).",
+      "illustrative_example": "Binomial n=4,p=.5 has mean 2 and variance 1.",
+      "common_mistakes": "Confusing variance with standard deviation; using binomial moments for arbitrary distributions.",
+      "prerequisite_microtopic_ids": [
+        "MT-AXIOM",
+        "MT-COUNT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-DIST-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill30"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill30",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            18
+          ],
+          "printed_pages": [
+            18
+          ],
+          "original_reference": "Ill30",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-GEOM",
+      "microtopic_id": "MT-GEOM",
+      "competency_id": "CP-GEOM",
+      "title": "Uniform geometric probability",
+      "explanation": "For a uniform point in a region, probability is the fraction of length or area satisfying the event. Choose coordinates with the correct density.",
+      "formulas_and_conditions": "P(E)=measure(E)/measure(S) for uniform sampling with finite positive measure.",
+      "illustrative_example": "A uniform point on [0,10] lies in [2,5] with probability 3/10.",
+      "common_mistakes": "Using area ratios for nonuniform points; ignoring geometric constraints.",
+      "prerequisite_microtopic_ids": [
+        "MT-COUNT"
+      ],
+      "recall_card_ids": [
+        "RC-MT-GEOM-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill31"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill31",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            19
+          ],
+          "printed_pages": [
+            19
+          ],
+          "original_reference": "Ill31",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-ODDS",
+      "microtopic_id": "MT-ODDS",
+      "competency_id": "CP-ODDS",
+      "title": "Odds and probabilities",
+      "explanation": "Odds compare the probability of success with the probability of failure, not with the total.",
+      "formulas_and_conditions": "Odds in favour=a:b ⇒ P(E)=a/(a+b); odds against=b:a.",
+      "illustrative_example": "Probability 3/5 corresponds to odds in favour 3:2.",
+      "common_mistakes": "Reporting probability as odds; reversing success and failure.",
+      "prerequisite_microtopic_ids": [
+        "MT-AXIOM"
+      ],
+      "recall_card_ids": [
+        "RC-MT-ODDS-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill4"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill4",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            5
+          ],
+          "printed_pages": [
+            5
+          ],
+          "original_reference": "Ill4",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    },
+    {
+      "note_id": "NOTE-MT-TREE",
+      "microtopic_id": "MT-TREE",
+      "competency_id": "CP-TREE",
+      "title": "Changing urn composition and path enumeration",
+      "explanation": "A probability tree tracks how the state changes along a sequence. Each complete path is a joint event.",
+      "formulas_and_conditions": "Multiply conditional branch probabilities along a path; sum disjoint paths; divide by evidence probability when conditioning.",
+      "illustrative_example": "A fair coin selects a box; red chances .2 and .6 yield red path weights .1 and .3, total .4.",
+      "common_mistakes": "Using unchanged branch probabilities after reinforcement; adding along a path; forgetting conditioning.",
+      "prerequisite_microtopic_ids": [
+        "MT-MULT",
+        "MT-TOTAL"
+      ],
+      "recall_card_ids": [
+        "RC-MT-TREE-1"
+      ],
+      "guided_example_question_ids": [
+        "PROB-P-Ill28:3"
+      ],
+      "source_references": [
+        {
+          "question_id": "PROB-P-Ill28:3",
+          "source_id": "P",
+          "document": "Physics Wallah Lakshya JEE AIR (2025), Probability",
+          "filename": "33acf734-3955-4e9f-b83d-e97a3e6c85b5(1).pdf",
+          "pdf_pages": [
+            17,
+            18
+          ],
+          "printed_pages": [
+            17,
+            18
+          ],
+          "original_reference": "Ill28:3",
+          "editorial_note": "Options may be adapted to elicit specific error patterns.",
+          "reference_type": "existing_question_location_not_independently_verified_concept_section"
+        }
+      ]
+    }
+  ],
+  "recall_cards": [
+    {
+      "card_id": "RC-MT-SAMPLE-1",
+      "microtopic_id": "MT-SAMPLE",
+      "front": "Why are head counts not equally likely?",
+      "back": "One head has two elementary outcomes, whereas zero and two each have one."
+    },
+    {
+      "card_id": "RC-MT-EVENT-1",
+      "microtopic_id": "MT-EVENT",
+      "front": "What makes an event simple?",
+      "back": "It contains exactly one elementary outcome."
+    },
+    {
+      "card_id": "RC-MT-SET-1",
+      "microtopic_id": "MT-SET",
+      "front": "How does A−B differ from B−A?",
+      "back": "The first retains only A outcomes outside B; the second retains only B outcomes outside A."
+    },
+    {
+      "card_id": "RC-MT-PART-1",
+      "microtopic_id": "MT-PART",
+      "front": "What two tests establish a partition?",
+      "back": "Check pairwise empty intersections and that the union equals S."
+    },
+    {
+      "card_id": "RC-MT-AXIOM-1",
+      "microtopic_id": "MT-AXIOM",
+      "front": "How are relative weights converted to probabilities?",
+      "back": "Divide each nonnegative weight by the positive total weight."
+    },
+    {
+      "card_id": "RC-MT-COUNT-1",
+      "microtopic_id": "MT-COUNT",
+      "front": "When is favourable divided by total valid?",
+      "back": "When the elementary outcomes counted are equally likely."
+    },
+    {
+      "card_id": "RC-MT-COMP-1",
+      "microtopic_id": "MT-COMP",
+      "front": "What is the complement of at least two successes?",
+      "back": "Zero or one success."
+    },
+    {
+      "card_id": "RC-MT-ADD-1",
+      "microtopic_id": "MT-ADD",
+      "front": "How do you calculate exactly one of A and B?",
+      "back": "P(A)+P(B)−2P(A∩B)."
+    },
+    {
+      "card_id": "RC-MT-BOUND-1",
+      "microtopic_id": "MT-BOUND",
+      "front": "Why must overlap be at least p+q−1?",
+      "back": "Otherwise the union would exceed 1."
+    },
+    {
+      "card_id": "RC-MT-THREE-1",
+      "microtopic_id": "MT-THREE",
+      "front": "Why add the triple overlap back?",
+      "back": "It was counted three times and subtracted three times, leaving zero copies."
+    },
+    {
+      "card_id": "RC-MT-PERM-1",
+      "microtopic_id": "MT-PERM",
+      "front": "When does a block of two contribute a factor of 2!?",
+      "back": "When both internal orders are allowed."
+    },
+    {
+      "card_id": "RC-MT-COMB-1",
+      "microtopic_id": "MT-COMB",
+      "front": "When is C(n,r) preferable to P(n,r)?",
+      "back": "When the order of selected objects does not matter."
+    },
+    {
+      "card_id": "RC-MT-DIGIT-1",
+      "microtopic_id": "MT-DIGIT",
+      "front": "Why count endings 0 and 5 separately?",
+      "back": "They leave different choices for the nonzero leading digit."
+    },
+    {
+      "card_id": "RC-MT-COND-1",
+      "microtopic_id": "MT-COND",
+      "front": "What is the denominator in P(A given B)?",
+      "back": "P(B), the probability of the given event."
+    },
+    {
+      "card_id": "RC-MT-MULT-1",
+      "microtopic_id": "MT-MULT",
+      "front": "What changes after a draw without replacement?",
+      "back": "The total and possibly the favourable count for the next draw."
+    },
+    {
+      "card_id": "RC-MT-INDEP-1",
+      "microtopic_id": "MT-INDEP",
+      "front": "Can disjoint events of positive probability be independent?",
+      "back": "No: their intersection is zero but the product is positive."
+    },
+    {
+      "card_id": "RC-MT-TOTAL-1",
+      "microtopic_id": "MT-TOTAL",
+      "front": "Why must the source events form a partition?",
+      "back": "So every possible path is included once without overlap."
+    },
+    {
+      "card_id": "RC-MT-BAYES-1",
+      "microtopic_id": "MT-BAYES",
+      "front": "What normalizes a Bayes posterior?",
+      "back": "The total probability of the observed evidence."
+    },
+    {
+      "card_id": "RC-MT-BINOM-1",
+      "microtopic_id": "MT-BINOM",
+      "front": "What conditions justify a binomial model?",
+      "back": "Fixed n, two outcomes per trial, independent trials and constant p."
+    },
+    {
+      "card_id": "RC-MT-RECUR-1",
+      "microtopic_id": "MT-RECUR",
+      "front": "Why multiply x by the restart probability?",
+      "back": "The future chance applies only on paths that reach the same state again."
+    },
+    {
+      "card_id": "RC-MT-DIST-1",
+      "microtopic_id": "MT-DIST",
+      "front": "How do binomial mean μ and variance v determine p when μ>0?",
+      "back": "p=1−v/μ; then n=μ/p, which must be a valid integer."
+    },
+    {
+      "card_id": "RC-MT-GEOM-1",
+      "microtopic_id": "MT-GEOM",
+      "front": "When is a favourable-area ratio valid?",
+      "back": "When the joint sampling density is uniform over the total region."
+    },
+    {
+      "card_id": "RC-MT-ODDS-1",
+      "microtopic_id": "MT-ODDS",
+      "front": "Convert odds in favour 2:3 to probability.",
+      "back": "2/5."
+    },
+    {
+      "card_id": "RC-MT-TREE-1",
+      "microtopic_id": "MT-TREE",
+      "front": "How do you combine two disjoint paths leading to the same event?",
+      "back": "Multiply within each path, then add the resulting path probabilities."
+    }
+  ]
+}

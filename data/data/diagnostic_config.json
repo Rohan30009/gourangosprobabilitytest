@@ -1,0 +1,769 @@
+{
+  "schema_version": "1.0",
+  "dataset_scope": {
+    "questions": 30,
+    "fresh_reassessment_available": false,
+    "input_files": [
+      "question_bank.json",
+      "competency_taxonomy.json",
+      "prerequisite_map.json",
+      "misconception_bank.json",
+      "learning_library.json",
+      "intervention_map.json"
+    ],
+    "note": "Use canonical names on deployment; uploaded numbered suffixes are copies."
+  },
+  "examinations": [
+    {
+      "exam_id": "FOUNDATION",
+      "name": "Foundational Diagnostic",
+      "question_ids": [
+        "PROB-T-Ex1:3",
+        "PROB-T-Ex3",
+        "PROB-T-Ex4:5",
+        "PROB-T-14-2-4:b",
+        "PROB-T-Ex7:1",
+        "PROB-T-14-2-12",
+        "PROB-T-Ex9:5",
+        "PROB-E-Ex13",
+        "PROB-E-16-3-5",
+        "PROB-E-16-3-11:6"
+      ],
+      "question_count": 10,
+      "difficulty_counts": {
+        "easy": 10,
+        "medium": 0,
+        "hard": 0
+      },
+      "primary_group_counts": {
+        "G-EVENT": 7,
+        "G-COUNT": 3,
+        "G-COND": 0,
+        "G-SEQ": 0,
+        "G-DIST": 0
+      }
+    },
+    {
+      "exam_id": "APPLICATION",
+      "name": "Applicational and Analytical Diagnostic",
+      "question_ids": [
+        "PROB-P-Ill10",
+        "PROB-T-Ex10:2",
+        "PROB-E-Ex4",
+        "PROB-E-16-3-22",
+        "PROB-P-Ill4",
+        "PROB-P-Ill26",
+        "PROB-P-Ill30",
+        "PROB-P-Ill18",
+        "PROB-P-Ill28:3",
+        "PROB-P-Ill31"
+      ],
+      "question_count": 10,
+      "difficulty_counts": {
+        "easy": 1,
+        "medium": 6,
+        "hard": 3
+      },
+      "primary_group_counts": {
+        "G-EVENT": 2,
+        "G-COUNT": 3,
+        "G-COND": 2,
+        "G-SEQ": 2,
+        "G-DIST": 1
+      }
+    },
+    {
+      "exam_id": "JEE",
+      "name": "Advanced JEE Main Diagnostic",
+      "question_ids": [
+        "PROB-J-1",
+        "PROB-J-2",
+        "PROB-J-3",
+        "PROB-J-4",
+        "PROB-J-5",
+        "PROB-J-6",
+        "PROB-J-7",
+        "PROB-J-8",
+        "PROB-J-9",
+        "PROB-J-10"
+      ],
+      "question_count": 10,
+      "difficulty_counts": {
+        "easy": 4,
+        "medium": 4,
+        "hard": 2
+      },
+      "primary_group_counts": {
+        "G-EVENT": 1,
+        "G-COUNT": 2,
+        "G-COND": 2,
+        "G-SEQ": 4,
+        "G-DIST": 1
+      }
+    }
+  ],
+  "competency_groups": [
+    {
+      "group_id": "G-EVENT",
+      "name": "Events and probability rules",
+      "microtopic_ids": [
+        "MT-SAMPLE",
+        "MT-EVENT",
+        "MT-SET",
+        "MT-PART",
+        "MT-AXIOM",
+        "MT-COMP",
+        "MT-ADD",
+        "MT-BOUND",
+        "MT-THREE",
+        "MT-ODDS"
+      ]
+    },
+    {
+      "group_id": "G-COUNT",
+      "name": "Counting and geometric probability",
+      "microtopic_ids": [
+        "MT-COUNT",
+        "MT-PERM",
+        "MT-COMB",
+        "MT-DIGIT",
+        "MT-GEOM"
+      ]
+    },
+    {
+      "group_id": "G-COND",
+      "name": "Conditioning and inference",
+      "microtopic_ids": [
+        "MT-COND",
+        "MT-TOTAL",
+        "MT-BAYES"
+      ]
+    },
+    {
+      "group_id": "G-SEQ",
+      "name": "Sequential probability and independence",
+      "microtopic_ids": [
+        "MT-MULT",
+        "MT-INDEP",
+        "MT-TREE",
+        "MT-RECUR"
+      ]
+    },
+    {
+      "group_id": "G-DIST",
+      "name": "Distributions and repeated trials",
+      "microtopic_ids": [
+        "MT-BINOM",
+        "MT-DIST"
+      ]
+    }
+  ],
+  "question_group_by_id": {
+    "PROB-T-Ex1:3": "G-EVENT",
+    "PROB-T-Ex3": "G-EVENT",
+    "PROB-T-Ex4:5": "G-EVENT",
+    "PROB-T-14-2-4:b": "G-COUNT",
+    "PROB-T-Ex7:1": "G-EVENT",
+    "PROB-T-14-2-12": "G-EVENT",
+    "PROB-T-Ex9:5": "G-COUNT",
+    "PROB-T-Ex10:2": "G-COUNT",
+    "PROB-E-Ex4": "G-EVENT",
+    "PROB-E-Ex13": "G-COUNT",
+    "PROB-E-16-3-5": "G-EVENT",
+    "PROB-E-16-3-11:6": "G-EVENT",
+    "PROB-E-16-3-22": "G-COUNT",
+    "PROB-P-Ill4": "G-EVENT",
+    "PROB-P-Ill10": "G-COND",
+    "PROB-P-Ill18": "G-SEQ",
+    "PROB-P-Ill26": "G-COND",
+    "PROB-P-Ill28:3": "G-SEQ",
+    "PROB-P-Ill30": "G-DIST",
+    "PROB-P-Ill31": "G-COUNT",
+    "PROB-J-1": "G-EVENT",
+    "PROB-J-2": "G-SEQ",
+    "PROB-J-3": "G-COUNT",
+    "PROB-J-4": "G-COND",
+    "PROB-J-5": "G-SEQ",
+    "PROB-J-6": "G-COND",
+    "PROB-J-7": "G-COUNT",
+    "PROB-J-8": "G-DIST",
+    "PROB-J-9": "G-SEQ",
+    "PROB-J-10": "G-SEQ"
+  },
+  "scoring": {
+    "correct": 1,
+    "incorrect": 0,
+    "unanswered": 0,
+    "negative_marking": false,
+    "mcq_input": "option_id",
+    "numeric_input": "trim; accept signed integers, decimals or rational a/b only; exact rational equality; no eval; reject invalid or zero denominator; blank is unanswered",
+    "invalid_input": "Reject invalid on entry/submit until valid or blank; never silently score invalid as wrong.",
+    "report_accuracy": "correct / attempted; null if attempted=0; marks always /10 and combined /30"
+  },
+  "timing": {
+    "untimed": true,
+    "benchmark_source": "question_bank.timing_benchmark.min_seconds/max_seconds",
+    "clock": "monotonic performance.now for active intervals; Date.now for wall-clock duration; store milliseconds; convert to seconds for comparison",
+    "active_conditions": [
+      "active unsubmitted exam",
+      "question selected",
+      "document visible",
+      "not explicitly paused"
+    ],
+    "close_interval_events": [
+      "question navigation",
+      "visibility hidden",
+      "explicit pause",
+      "pagehide",
+      "submit"
+    ],
+    "open_interval_events": [
+      "question selected",
+      "visibility visible",
+      "resume",
+      "reload with visible active exam"
+    ],
+    "persist_interval_checkpoint_seconds": 5,
+    "inactivity_flag_seconds": 120,
+    "inactivity_policy": "Flag interval after 120 seconds without input; do not automatically subtract or diagnose; writing on paper may be active. Restart idle counter on interaction.",
+    "duration": "submission epoch − first start epoch; active total=sum recorded active milliseconds; first visit and revisit times separate",
+    "revisit_count": "increment on question re-entry after navigating to another question; visibility/resume alone is not revisit",
+    "answer_changes": "count nonblank answer replaced with another distinct value or cleared; first entry not counted; identical value ignored",
+    "time_labels": {
+      "short": "seconds < min_seconds",
+      "within": "min_seconds <= seconds <= max_seconds",
+      "extended": "seconds > max_seconds",
+      "unknown": "missing or unreliable timing"
+    },
+    "timing_does_not_change_mastery": true,
+    "unanswered_timing": "record if visited, report separately; no BKT observation",
+    "reload_recovery": "Close last recorded segment at most recent persisted checkpoint; do not count time between page unload and reload. Label interrupted interval as approximate (up to checkpoint interval lost); persist each event immediately.",
+    "report_cross_tab": "If document.hidden or paused, record no active interval. Resume only when all active conditions restored. Never double-count two intervals. Timer benchmarks provisional, not deadlines."
+  },
+  "bkt": {
+    "initial_mastery": 0.5,
+    "guess_mcq": 0.25,
+    "guess_numerical": 0.05,
+    "slip": 0.1,
+    "learn_transition": 0.1,
+    "minimum_independent_observations": 3,
+    "display_decimals_percent": 1,
+    "update_primary_group_only": true,
+    "secondary_topics_use": "context and practice relevance, not BKT evidence",
+    "order": "first eligible diagnostic submission timestamp ascending, then exam question order, then question_id; freeze first responses",
+    "family_deduplication": "Reserve each family at first submitted diagnostic attempt even if unanswered; only its first submitted valid unassisted response can contribute evidence; no later reattempt can add diagnostic evidence. Exclude any prior guided/solution exposure.",
+    "exclude": [
+      "unanswered",
+      "guided",
+      "familiar",
+      "same-family duplicate",
+      "reattempt"
+    ],
+    "transition_policy": {
+      "enabled_in_pilot": false,
+      "future_rule": "Apply once per competency after a distinct verified feedback-based learning activity (not an assessment observation) if independent evidence verifies its completion; log event_id, do not double count the activity as an observation. No transition for reading, opening, or marking complete."
+    },
+    "correct_posterior": "p*(1-s)/(p*(1-s)+(1-p)*g)",
+    "incorrect_posterior": "p*s/(p*s+(1-p)*(1-g))",
+    "post_learning": "p_post+(1-p_post)*T only on eligible separate learning event",
+    "minimum_independent_observations_note": "If n<3, show count and provisional estimate labeled insufficient evidence; do not declare mastery or weakness from BKT alone."
+  },
+  "diagnosis": {
+    "minimum_attempted_per_core_exam": 8,
+    "minimum_attempted_jee": 8,
+    "foundation_advanced_min_marks": 8,
+    "application_advanced_min_marks": 7,
+    "foundation_conceptual_max_marks": 5,
+    "weak_group_min_evidence": 3,
+    "weak_group_max_accuracy": 0.5,
+    "weak_group_max_bkt": 0.4,
+    "recurring_pattern_min_distinct_families": 2,
+    "conceptual_categories": [
+      "conceptual_misunderstanding",
+      "incorrect_formula_selection",
+      "language_misinterpretation"
+    ],
+    "classification_order": [
+      "if either core exam not submitted or attempted <8: CONSOLIDATE AND PRACTICE MORE (provisional)",
+      "if foundation marks <=5 AND corroborated_foundational_gap: CONCEPTUAL RELEARNING NEEDED",
+      "if foundation marks >=8 AND application marks >=7 AND NOT corroborated_foundational_gap: MOVE TO ADVANCED PROBLEMS",
+      "else CONSOLIDATE AND PRACTICE MORE"
+    ],
+    "corroborated_foundational_gap": "At least two distinct wrong foundation families in same group with conceptual-category mapped responses AND (recurring same microtopic+category among foundation errors OR foundation-only group attempted>=3 and accuracy<=0.5 OR overall group meets weak_group criteria).",
+    "weak_group": "eligible group evidence count>=3 AND accuracy<=0.5 AND BKT posterior<=0.4",
+    "prerequisite_gap": "An ancestor microtopic with at least 2 independent attempted primary items and accuracy<=0.5, or recurring mapped pattern on that ancestor. Never assume unobserved prerequisite weakness.",
+    "jee_readiness": {
+      "not_enough": "not submitted or attempted<8",
+      "ready_min_marks": 7,
+      "developing_min_marks": 4,
+      "below_developing": "ADVANCED PRACTICE NEEDED",
+      "ready": "READY FOR ADVANCED PRACTICE",
+      "developing": "DEVELOPING JEE READINESS"
+    },
+    "error_pattern_key": [
+      "microtopic_id",
+      "category"
+    ],
+    "error_pattern_policy": "Two distinct first-attempt diagnostic families with same key => recurring error category in microtopic, not proven identical misconception; exact wrong option explanation stays question-specific. Broader group recurrence is corroboration, not exact misconception.",
+    "unmapped_wrong": "undiagnosed; offer solution review; do not infer misconception",
+    "correct_extended": "optional fluency practice only; no forced conceptual relearning",
+    "incorrect_short": "possible premature response; not a proven cause",
+    "incorrect_extended": "extended effort with incorrect answer; use academic response evidence",
+    "foundational_gap_evidence_scope": "Use only first-attempt independent eligible foundation responses for the two wrong-family test and foundation-only accuracy; group BKT and accuracy from all eligible independent diagnostics."
+  },
+  "improvement_plan": {
+    "seed": "mapped wrong answers => intervention IDs from intervention_map; unmapped incorrect => solution review; weak groups => review observed weak microtopics only; evidenced prerequisite gaps => prerequisite note and recall card; slow correct => optional fluency only",
+    "priority_order": [
+      "Use topological ordering within relevant activity microtopics, edges prerequisite → dependent; select prerequisites with evidence only, do not infer unassessed gaps.",
+      "recurring before isolated within same dependency layer",
+      "foundation before application before JEE within equal priority",
+      "stable microtopic_id, then intervention_id"
+    ],
+    "activity_order": [
+      "concept note if conceptual or prerequisite gap",
+      "recall where relevant",
+      "guided existing example",
+      "targeted existing familiar practice",
+      "fresh independent reassessment only if eligible items exist"
+    ],
+    "deduplicate": "by content ID within plan; retain evidence links to all motivating questions",
+    "completion": "self-reported study completion is not mastery; practice completion records answer and assistance separately",
+    "unmapped_feedback": "existing solution review without assigning a category; arithmetic fallback only if observed calculation mistake independently established",
+    "references": "use existing source_references and guided_example_question_ids from intervention_map/learning_library; no new references"
+  },
+  "practice_selection": {
+    "limit": 10,
+    "preferred_minimum_if_relevant": 5,
+    "no_unrelated_fill": true,
+    "candidate_pool": "only questions in already submitted diagnostics; never expose unsubmitted diagnostic items; all candidates familiar/reserved, even if previously unanswered",
+    "base_weights": {
+      "exact_primary_weak_microtopic": 8,
+      "secondary_weak_microtopic": 3,
+      "shared_intervention_id_with_observed_error": 6,
+      "evidenced_prerequisite_primary": 5,
+      "previous_incorrect": 2,
+      "difficulty_fit": 2
+    },
+    "score_rule": "each boolean weight applied once (not per matching weakness); require at least one of the first four relevance flags; difficulty target easy for evidenced foundational gaps, medium for application gaps, hard for advanced gaps; if multiple targets use easiest; award difficulty_fit if equal target (not merely adjacent) For shared_intervention match, candidate has at least one existing mapped misconception linking to an active intervention_id. Secondary match derives taxonomy competency_id → microtopic_id.",
+    "coverage_bonus_new_primary_target": 4,
+    "family_constraint": "distinct families per practice set; if no relevant unique family remains, stop rather than relax",
+    "tie_break": [
+      "higher total score incl coverage bonus",
+      "easier difficulty",
+      "lexicographic question_id"
+    ],
+    "ordering": "prerequisite first (topological rank), then easy/medium/hard, then question_id after selection",
+    "fresh_reassessment": "future items only: unused, unguided, not reserved in any diagnostic and from families with no prior exposure; if none return unavailable; no familiar substitution",
+    "coverage_bonus_new_primary_target_definition": "Award 4 points when candidate primary microtopic belongs to diagnosed weakness or evidenced prerequisite sets and has not yet been covered as a primary topic in this selected practice set; recompute after each pick."
+  },
+  "validation_profiles": [
+    {
+      "profile": "High performing",
+      "marks": {
+        "FOUNDATION": 10,
+        "APPLICATION": 9,
+        "JEE": 9
+      },
+      "classification": "MOVE TO ADVANCED PROBLEMS",
+      "jee_readiness": "READY FOR ADVANCED PRACTICE",
+      "group_results": {
+        "G-EVENT": {
+          "attempted": 10,
+          "correct": 9,
+          "mastery": 0.999926,
+          "insufficient_evidence": false
+        },
+        "G-COUNT": {
+          "attempted": 8,
+          "correct": 8,
+          "mastery": 0.999993,
+          "insufficient_evidence": false
+        },
+        "G-COND": {
+          "attempted": 4,
+          "correct": 4,
+          "mastery": 0.994081,
+          "insufficient_evidence": false
+        },
+        "G-SEQ": {
+          "attempted": 6,
+          "correct": 5,
+          "mastery": 0.987748,
+          "insufficient_evidence": false
+        },
+        "G-DIST": {
+          "attempted": 2,
+          "correct": 2,
+          "mastery": 0.928367,
+          "insufficient_evidence": true
+        }
+      },
+      "corroborated_foundational_gap": false,
+      "recurring_patterns": [],
+      "evidenced_prerequisite_gaps": [],
+      "intervention_ids": [
+        "INT-MT-COMP-language_misinterpretation",
+        "INT-MT-RECUR-incorrect_formula_selection"
+      ],
+      "practice_ids": [
+        "PROB-E-Ex4",
+        "PROB-T-14-2-12",
+        "PROB-J-6",
+        "PROB-J-9"
+      ],
+      "incorrect_responses": [
+        {
+          "question_id": "PROB-E-Ex4",
+          "exam_id": "APPLICATION",
+          "response": "D",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-9",
+          "exam_id": "JEE",
+          "response": "D",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "profile": "Foundational misconceptions",
+      "marks": {
+        "FOUNDATION": 4,
+        "APPLICATION": 4,
+        "JEE": 3
+      },
+      "classification": "CONCEPTUAL RELEARNING NEEDED",
+      "jee_readiness": "ADVANCED PRACTICE NEEDED",
+      "group_results": {
+        "G-EVENT": {
+          "attempted": 10,
+          "correct": 2,
+          "mastery": 1e-06,
+          "insufficient_evidence": false
+        },
+        "G-COUNT": {
+          "attempted": 8,
+          "correct": 3,
+          "mastery": 0.00155,
+          "insufficient_evidence": false
+        },
+        "G-COND": {
+          "attempted": 4,
+          "correct": 0,
+          "mastery": 0.000316,
+          "insufficient_evidence": false
+        },
+        "G-SEQ": {
+          "attempted": 6,
+          "correct": 4,
+          "mastery": 0.749121,
+          "insufficient_evidence": false
+        },
+        "G-DIST": {
+          "attempted": 2,
+          "correct": 2,
+          "mastery": 0.928367,
+          "insufficient_evidence": true
+        }
+      },
+      "corroborated_foundational_gap": true,
+      "recurring_patterns": [
+        {
+          "microtopic_id": "MT-COMB",
+          "category": "language_misinterpretation",
+          "families": 2
+        }
+      ],
+      "evidenced_prerequisite_gaps": [
+        "MT-ADD",
+        "MT-AXIOM",
+        "MT-COND",
+        "MT-MULT"
+      ],
+      "intervention_ids": [
+        "INT-MT-ADD-incorrect_formula_selection",
+        "INT-MT-AXIOM-conceptual_misunderstanding",
+        "INT-MT-BAYES-conceptual_misunderstanding",
+        "INT-MT-BOUND-conceptual_misunderstanding",
+        "INT-MT-COMB-counting_error",
+        "INT-MT-COMB-language_misinterpretation",
+        "INT-MT-COMP-language_misinterpretation",
+        "INT-MT-COND-conceptual_misunderstanding",
+        "INT-MT-COND-incorrect_formula_selection",
+        "INT-MT-COUNT-language_misinterpretation",
+        "INT-MT-DIGIT-language_misinterpretation",
+        "INT-MT-INDEP-language_misinterpretation",
+        "INT-MT-MULT-procedural_mistake",
+        "INT-MT-ODDS-conceptual_misunderstanding",
+        "INT-MT-PART-conceptual_misunderstanding",
+        "INT-MT-SET-incorrect_formula_selection",
+        "INT-MT-THREE-counting_error",
+        "INT-MT-TOTAL-procedural_mistake"
+      ],
+      "practice_ids": [
+        "PROB-T-Ex4:5",
+        "PROB-T-14-2-4:b",
+        "PROB-T-Ex7:1",
+        "PROB-J-1",
+        "PROB-J-3",
+        "PROB-P-Ill10",
+        "PROB-T-14-2-12",
+        "PROB-J-5",
+        "PROB-J-2",
+        "PROB-J-4"
+      ],
+      "incorrect_responses": [
+        {
+          "question_id": "PROB-T-Ex1:3",
+          "exam_id": "FOUNDATION",
+          "response": "D",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-T-Ex3",
+          "exam_id": "FOUNDATION",
+          "response": "A",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-T-Ex4:5",
+          "exam_id": "FOUNDATION",
+          "response": "D",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-T-14-2-4:b",
+          "exam_id": "FOUNDATION",
+          "response": "A",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-T-Ex7:1",
+          "exam_id": "FOUNDATION",
+          "response": "C",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-T-14-2-12",
+          "exam_id": "FOUNDATION",
+          "response": "B",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-P-Ill10",
+          "exam_id": "APPLICATION",
+          "response": "D",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-T-Ex10:2",
+          "exam_id": "APPLICATION",
+          "response": "B",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-E-Ex4",
+          "exam_id": "APPLICATION",
+          "response": "D",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-E-16-3-22",
+          "exam_id": "APPLICATION",
+          "response": "D",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-P-Ill4",
+          "exam_id": "APPLICATION",
+          "response": "D",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-P-Ill26",
+          "exam_id": "APPLICATION",
+          "response": "A",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-1",
+          "exam_id": "JEE",
+          "response": "D",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-2",
+          "exam_id": "JEE",
+          "response": "A",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-3",
+          "exam_id": "JEE",
+          "response": "C",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-4",
+          "exam_id": "JEE",
+          "response": "A",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-5",
+          "exam_id": "JEE",
+          "response": "B",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-6",
+          "exam_id": "JEE",
+          "response": "A",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-7",
+          "exam_id": "JEE",
+          "response": "309",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "profile": "Strong foundations, weak JEE",
+      "marks": {
+        "FOUNDATION": 9,
+        "APPLICATION": 8,
+        "JEE": 3
+      },
+      "classification": "MOVE TO ADVANCED PROBLEMS",
+      "jee_readiness": "ADVANCED PRACTICE NEEDED",
+      "group_results": {
+        "G-EVENT": {
+          "attempted": 10,
+          "correct": 9,
+          "mastery": 0.999926,
+          "insufficient_evidence": false
+        },
+        "G-COUNT": {
+          "attempted": 8,
+          "correct": 4,
+          "mastery": 0.040223,
+          "insufficient_evidence": false
+        },
+        "G-COND": {
+          "attempted": 4,
+          "correct": 2,
+          "mastery": 0.187256,
+          "insufficient_evidence": false
+        },
+        "G-SEQ": {
+          "attempted": 6,
+          "correct": 3,
+          "mastery": 0.099579,
+          "insufficient_evidence": false
+        },
+        "G-DIST": {
+          "attempted": 2,
+          "correct": 2,
+          "mastery": 0.928367,
+          "insufficient_evidence": true
+        }
+      },
+      "corroborated_foundational_gap": false,
+      "recurring_patterns": [],
+      "evidenced_prerequisite_gaps": [
+        "MT-COND",
+        "MT-MULT"
+      ],
+      "intervention_ids": [
+        "INT-MT-COMB-counting_error",
+        "INT-MT-COMB-language_misinterpretation",
+        "INT-MT-COND-incorrect_formula_selection",
+        "INT-MT-GEOM-language_misinterpretation",
+        "INT-MT-INDEP-language_misinterpretation",
+        "INT-MT-MULT-procedural_mistake",
+        "INT-MT-PERM-language_misinterpretation",
+        "INT-MT-THREE-counting_error",
+        "INT-MT-TOTAL-procedural_mistake",
+        "INT-MT-TREE-incorrect_formula_selection"
+      ],
+      "practice_ids": [
+        "PROB-J-1",
+        "PROB-J-3",
+        "PROB-T-Ex9:5",
+        "PROB-J-6",
+        "PROB-P-Ill31",
+        "PROB-J-5",
+        "PROB-J-10",
+        "PROB-J-2",
+        "PROB-J-4",
+        "PROB-P-Ill28:3"
+      ],
+      "incorrect_responses": [
+        {
+          "question_id": "PROB-T-Ex9:5",
+          "exam_id": "FOUNDATION",
+          "response": "B",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-P-Ill28:3",
+          "exam_id": "APPLICATION",
+          "response": "A",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-P-Ill31",
+          "exam_id": "APPLICATION",
+          "response": "D",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-1",
+          "exam_id": "JEE",
+          "response": "D",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-2",
+          "exam_id": "JEE",
+          "response": "A",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-3",
+          "exam_id": "JEE",
+          "response": "C",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-4",
+          "exam_id": "JEE",
+          "response": "A",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-5",
+          "exam_id": "JEE",
+          "response": "B",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-6",
+          "exam_id": "JEE",
+          "response": "A",
+          "correct": false
+        },
+        {
+          "question_id": "PROB-J-7",
+          "exam_id": "JEE",
+          "response": "309",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "validation_scope": "Python reference calculations used actual source correct/incorrect responses and full 30-item simulations. Structural checks covered input IDs and mappings; browser timing and persistence require runtime implementation tests. No empirical calibration."
+}
