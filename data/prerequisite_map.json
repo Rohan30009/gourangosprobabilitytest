@@ -1,0 +1,70 @@
+{
+  "description": "Directed acyclic graph (DAG) of prerequisite competencies for NCERT Class XI Probability.",
+  "nodes": [
+    "PROB-11-C01",
+    "PROB-11-C02",
+    "PROB-11-C03",
+    "PROB-11-C04",
+    "PROB-11-C05",
+    "PROB-11-C06",
+    "PROB-11-C07",
+    "PROB-11-C08"
+  ],
+  "edges": [
+    {
+      "from": "PROB-11-C01",
+      "to": "PROB-11-C02",
+      "relationship": "foundational_for"
+    },
+    {
+      "from": "PROB-11-C02",
+      "to": "PROB-11-C03",
+      "relationship": "foundational_for"
+    },
+    {
+      "from": "PROB-11-C03",
+      "to": "PROB-11-C04",
+      "relationship": "foundational_for"
+    },
+    {
+      "from": "PROB-11-C02",
+      "to": "PROB-11-C05",
+      "relationship": "foundational_for"
+    },
+    {
+      "from": "PROB-11-C04",
+      "to": "PROB-11-C05",
+      "relationship": "foundational_for"
+    },
+    {
+      "from": "PROB-11-C01",
+      "to": "PROB-11-C06",
+      "relationship": "foundational_for"
+    },
+    {
+      "from": "PROB-11-C05",
+      "to": "PROB-11-C06",
+      "relationship": "foundational_for"
+    },
+    {
+      "from": "PROB-11-C03",
+      "to": "PROB-11-C07",
+      "relationship": "foundational_for"
+    },
+    {
+      "from": "PROB-11-C04",
+      "to": "PROB-11-C07",
+      "relationship": "foundational_for"
+    },
+    {
+      "from": "PROB-11-C05",
+      "to": "PROB-11-C07",
+      "relationship": "foundational_for"
+    },
+    {
+      "from": "PROB-11-C06",
+      "to": "PROB-11-C08",
+      "relationship": "foundational_for"
+    }
+  ]
+}
