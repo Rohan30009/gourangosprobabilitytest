@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "seed": 20261222,
+  "source_question_bank": "question_bank.json",
+  "total_diagnostic_questions": 30,
+  "tests": [
+    {
+      "test_id": "TEST-1",
+      "title": "Diagnostic Test 1 \u2014 Foundational",
+      "short_title": "Foundational",
+      "level": "foundational",
+      "description": "Evaluates basic conceptual understanding, prerequisite competencies, and direct probability calculations.",
+      "question_ids": [
+        "PROB-11-14-E1-Q04",
+        "PROB-11-16-E3-Q34",
+        "PROB-11-14-E1-Q01",
+        "PROB-11-16-E3-Q36",
+        "PROB-11-14-EX06-A",
+        "PROB-11-14-E2-Q18",
+        "PROB-11-16-E3-Q21",
+        "PROB-11-14-EX01-B",
+        "PROB-11-16-E3-Q38",
+        "PROB-11-16-E3-Q18"
+      ]
+    },
+    {
+      "test_id": "TEST-2",
+      "title": "Diagnostic Test 2 \u2014 Application",
+      "short_title": "Application",
+      "level": "intermediate",
+      "description": "Evaluates application of probability rules, intermediate numerical problems, and combinatorics.",
+      "question_ids": [
+        "PROB-11-16-E3-Q43",
+        "PROB-11-16-E3-Q05",
+        "PROB-11-14-E2-Q07",
+        "PROB-11-16-E3-Q33",
+        "PROB-11-16-E3-Q20",
+        "PROB-11-14-EX07-A",
+        "PROB-11-14-E2-Q11",
+        "PROB-11-14-E1-Q06",
+        "PROB-11-16-EX14",
+        "PROB-11-16-EX09"
+      ]
+    },
+    {
+      "test_id": "TEST-3",
+      "title": "Diagnostic Test 3 \u2014 Analytical",
+      "short_title": "Analytical",
+      "level": "analytical",
+      "description": "Evaluates multi-step problems, integration of concepts, and higher-order reasoning.",
+      "question_ids": [
+        "PROB-11-14-E2-Q20",
+        "PROB-11-14-EX02-A",
+        "PROB-11-14-E2-Q21",
+        "PROB-11-16-EX10",
+        "PROB-11-14-MEX10",
+        "PROB-11-16-EX15",
+        "PROB-11-14-ME-Q09",
+        "PROB-11-16-EX04",
+        "PROB-11-16-EX11",
+        "PROB-11-14-ME-Q05"
+      ]
+    }
+  ]
+}

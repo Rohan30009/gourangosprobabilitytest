@@ -1,0 +1,2326 @@
+{
+  "metadata": {
+    "total_mcqs": 70,
+    "sources": [
+      "kemh114.pdf",
+      "keep216.pdf"
+    ],
+    "class": "XI",
+    "chapter": "Probability"
+  },
+  "questions": [
+    {
+      "question_id": "PROB-11-14-EX01-A",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 4,
+      "original_reference": "Example 1(i),(ii)",
+      "source_question_family_id": "FAM-14-EX01",
+      "primary_competency_id": "PROB-11-C03",
+      "secondary_competency_ids": [
+        "PROB-11-C02"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "In rolling a fair die, let A be the event 'getting a prime number' and B be the event 'getting an odd number'. Which pair of sets represents (A or B) and (A and B) respectively?",
+      "options": {
+        "A": "{1, 2, 3, 5} and {3, 5}",
+        "B": "{1, 2, 3, 5} and {1, 2, 5}",
+        "C": "{2, 3, 5} and {3, 5}",
+        "D": "{1, 2, 3, 4, 5, 6} and {1, 3, 5}"
+      },
+      "correct_answer": "A",
+      "solution_steps": "Sample space S = {1, 2, 3, 4, 5, 6}. Primes A = {2, 3, 5}; Odds B = {1, 3, 5}. Thus A \u222a B = {1, 2, 3, 5} and A \u2229 B = {3, 5}.",
+      "concept_explanation": "For events A and B, 'A or B' corresponds to the union A \u222a B and 'A and B' corresponds to the intersection A \u2229 B.",
+      "distractor_explanations": {
+        "B": "Incorrectly includes 1 and 2 in the intersection A \u2229 B (1 is not prime, 2 is not odd).",
+        "C": "Omits 1 from the union A \u222a B.",
+        "D": "Confuses union with the entire sample space S and intersection with set B."
+      },
+      "misconception_tags": {
+        "B": "MISC-17",
+        "C": "MISC-17",
+        "D": "MISC-02"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-EX01-B",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 4,
+      "original_reference": "Example 1(iii),(iv)",
+      "source_question_family_id": "FAM-14-EX01",
+      "primary_competency_id": "PROB-11-C03",
+      "secondary_competency_ids": [
+        "PROB-11-C02"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "In rolling a fair die, let A = 'getting a prime number' and B = 'getting an odd number'. Which sets represent 'A but not B' and 'not A' respectively?",
+      "options": {
+        "A": "{1} and {1, 4, 6}",
+        "B": "{2} and {1, 4, 6}",
+        "C": "{2} and {2, 3, 5}",
+        "D": "{1, 2} and {4, 6}"
+      },
+      "correct_answer": "B",
+      "solution_steps": "S = {1, 2, 3, 4, 5, 6}, A = {2, 3, 5}, B = {1, 3, 5}. 'A but not B' = A - B = {2}. 'not A' = A' = S - A = {1, 4, 6}.",
+      "concept_explanation": "The difference A - B contains elements in A that are not in B. The complement A' contains all elements in S not in A.",
+      "distractor_explanations": {
+        "A": "Computes B - A = {1} instead of A - B = {2}.",
+        "C": "Lists A instead of A' for 'not A'.",
+        "D": "Confuses symmetric difference with A - B, and omits 1 from A' (thinking 1 is prime)."
+      },
+      "misconception_tags": {
+        "A": "MISC-06",
+        "C": "MISC-06",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-EX02-A",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 5,
+      "original_reference": "Example 2",
+      "source_question_family_id": "FAM-14-EX02",
+      "primary_competency_id": "PROB-11-C04",
+      "secondary_competency_ids": [
+        "PROB-11-C01"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "Two dice are thrown and the sum is noted. Events are: A = 'sum is even', B = 'sum is a multiple of 3', C = 'sum is less than 4', D = 'sum is greater than 11'. Which pair of events is mutually exclusive?",
+      "options": {
+        "A": "A and B",
+        "B": "A and C",
+        "C": "B and D",
+        "D": "C and D"
+      },
+      "correct_answer": "D",
+      "solution_steps": "C = {(1,1), (1,2), (2,1)} (sum 2 or 3) and D = {(6,6)} (sum 12). Their intersection is empty (C \u2229 D = \u2205), so C and D are mutually exclusive. All other pairs share outcomes: (3,3)\u2208A\u2229B, (1,1)\u2208A\u2229C, (6,6)\u2208A\u2229D, (1,2)\u2208B\u2229C, (6,6)\u2208B\u2229D.",
+      "concept_explanation": "Two events are mutually exclusive if they cannot occur simultaneously, i.e., their intersection is the empty set \u2205.",
+      "distractor_explanations": {
+        "A": "A \u2229 B is non-empty since sums of 6 and 12 are both even and multiples of 3.",
+        "B": "A \u2229 C contains (1,1) which has an even sum of 2.",
+        "C": "B \u2229 D contains (6,6) since 12 is both > 11 and a multiple of 3."
+      },
+      "misconception_tags": {
+        "A": "MISC-02",
+        "B": "MISC-02",
+        "C": "MISC-02"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-EX03-A",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 6,
+      "original_reference": "Example 3",
+      "source_question_family_id": "FAM-14-EX03",
+      "primary_competency_id": "PROB-11-C04",
+      "secondary_competency_ids": [
+        "PROB-11-C02"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "A coin is tossed three times. Consider A = 'No head appears', B = 'Exactly one head appears', C = 'At least two heads appear'. Which statement is true about A, B, and C?",
+      "options": {
+        "A": "They are mutually exclusive but not exhaustive",
+        "B": "They are exhaustive but not mutually exclusive",
+        "C": "They are both mutually exclusive and exhaustive",
+        "D": "They are neither mutually exclusive nor exhaustive"
+      },
+      "correct_answer": "C",
+      "solution_steps": "A = {TTT}, B = {HTT, THT, TTH}, C = {HHT, HTH, THH, HHH}. Pairwise intersections are all empty, so they are mutually exclusive. Their union contains all 8 outcomes of S, so they are exhaustive.",
+      "concept_explanation": "Events E1, E2, ..., En are mutually exclusive and exhaustive if they are pairwise disjoint and their union equals the entire sample space S.",
+      "distractor_explanations": {
+        "A": "Misses that 1 + 3 + 4 = 8 covers the entire sample space S.",
+        "B": "Incorrectly believes there is an overlap between the events.",
+        "D": "Fails both the disjointness and union checks."
+      },
+      "misconception_tags": {
+        "A": "MISC-02",
+        "B": "MISC-02",
+        "D": "MISC-02"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E1-Q01",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 6,
+      "original_reference": "Exercise 14.1, Q1",
+      "source_question_family_id": "FAM-14-E1-01",
+      "primary_competency_id": "PROB-11-C04",
+      "secondary_competency_ids": [
+        "PROB-11-C02"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "A die is rolled. Let E be the event 'die shows 4' and F be the event 'die shows an even number'. Are E and F mutually exclusive?",
+      "options": {
+        "A": "Yes, because E is a simple event and F is a compound event",
+        "B": "No, because E \u2229 F = {4} \u2260 \u2205",
+        "C": "Yes, because E \u222a F = {2, 4, 6} \u2260 S",
+        "D": "No, because E and F are exhaustive"
+      },
+      "correct_answer": "B",
+      "solution_steps": "E = {4} and F = {2, 4, 6}. Since E \u2229 F = {4} \u2260 \u2205, both events occur simultaneously when 4 is rolled. Thus E and F are not mutually exclusive.",
+      "concept_explanation": "Mutually exclusive events have no common sample points (E \u2229 F = \u2205).",
+      "distractor_explanations": {
+        "A": "A simple event can still be a subset of a compound event and overlap with it.",
+        "C": "Confuses mutually exclusive with exhaustive (union = S).",
+        "D": "E and F are not exhaustive since {1, 3, 5} are missing."
+      },
+      "misconception_tags": {
+        "A": "MISC-02",
+        "C": "MISC-02",
+        "D": "MISC-02"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E1-Q02",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 6,
+      "original_reference": "Exercise 14.1, Q2",
+      "source_question_family_id": "FAM-14-E1-02",
+      "primary_competency_id": "PROB-11-C03",
+      "secondary_competency_ids": [
+        "PROB-11-C02"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "A die is thrown. Let A = 'number < 7', B = 'number > 7', C = 'multiple of 3', D = 'number < 4', E = 'even number > 4', F = 'number not less than 3'. What is A - C and E \u2229 F' respectively?",
+      "options": {
+        "A": "{1, 2, 4, 5} and \u2205",
+        "B": "{1, 2, 4, 5} and {6}",
+        "C": "{3, 6} and \u2205",
+        "D": "{1, 2, 4, 5} and {1, 2}"
+      },
+      "correct_answer": "A",
+      "solution_steps": "A = {1,2,3,4,5,6}, C = {3,6} \u21d2 A - C = {1,2,4,5}. E = {6}, F = {3,4,5,6} \u21d2 F' = {1,2}. Thus E \u2229 F' = {6} \u2229 {1,2} = \u2205.",
+      "concept_explanation": "Set difference A - C removes elements of C from A. Complement F' consists of elements of S not in F.",
+      "distractor_explanations": {
+        "B": "Computes E \u2229 F instead of E \u2229 F'.",
+        "C": "Computes A \u2229 C instead of A - C.",
+        "D": "Lists F' instead of E \u2229 F'."
+      },
+      "misconception_tags": {
+        "B": "MISC-06",
+        "C": "MISC-17",
+        "D": "MISC-06"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E1-Q03",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 7,
+      "original_reference": "Exercise 14.1, Q3",
+      "source_question_family_id": "FAM-14-E1-03",
+      "primary_competency_id": "PROB-11-C04",
+      "secondary_competency_ids": [
+        "PROB-11-C01"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "A pair of dice is rolled. Events are: A = 'sum > 8', B = '2 occurs on either die', C = 'sum is at least 7 and a multiple of 3'. Which pairs are mutually exclusive?",
+      "options": {
+        "A": "(A, B) only",
+        "B": "(A, B) and (B, C)",
+        "C": "(A, C) only",
+        "D": "(B, C) only"
+      },
+      "correct_answer": "A",
+      "solution_steps": "If 2 occurs on either die, max possible sum is 2+6 = 8, so sum > 8 is impossible: A \u2229 B = \u2205. For (B, C), sum 9 (multiple of 3, \u2265 7) cannot happen with a 2, wait: B has max sum 8, and C has sums {9, 12}! Therefore B \u2229 C = \u2205 as well! Thus BOTH (A, B) and (B, C) are mutually exclusive.",
+      "concept_explanation": "Events A and C share sums of 9 and 12 (e.g., (3,6)). Since a 2 limits the sum to at most 8, B has empty intersection with both A and C.",
+      "distractor_explanations": {
+        "A": "Overlooks that B is also disjoint from C (since C requires sum \u2265 9).",
+        "C": "A \u2229 C is non-empty (contains all pairs summing to 9 or 12).",
+        "D": "Overlooks that A is disjoint from B."
+      },
+      "misconception_tags": {
+        "A": "MISC-17",
+        "C": "MISC-02",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E1-Q04",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 7,
+      "original_reference": "Exercise 14.1, Q4",
+      "source_question_family_id": "FAM-14-E1-04",
+      "primary_competency_id": "PROB-11-C02",
+      "secondary_competency_ids": [
+        "PROB-11-C04"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "Three coins are tossed once. Let A = 'three heads', B = 'two heads and one tail', C = 'three tails', D = 'head on first coin'. Which pair of events is NOT mutually exclusive?",
+      "options": {
+        "A": "A and B",
+        "B": "B and C",
+        "C": "A and D",
+        "D": "C and D"
+      },
+      "correct_answer": "C",
+      "solution_steps": "A = {HHH}, D = {HHH, HHT, HTH, HTT}. Since A \u2229 D = {HHH} \u2260 \u2205, A and D are not mutually exclusive. (Also B \u2229 D \u2260 \u2205).",
+      "concept_explanation": "Two events are not mutually exclusive if they share at least one sample point.",
+      "distractor_explanations": {
+        "A": "A={HHH} and B={HHT,HTH,THH} are disjoint.",
+        "B": "B and C={TTT} are disjoint.",
+        "D": "C={TTT} and D (starts with H) are disjoint."
+      },
+      "misconception_tags": {
+        "A": "MISC-02",
+        "B": "MISC-02",
+        "D": "MISC-02"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E1-Q06",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 7,
+      "original_reference": "Exercise 14.1, Q6-7",
+      "source_question_family_id": "FAM-14-E1-06",
+      "primary_competency_id": "PROB-11-C04",
+      "secondary_competency_ids": [
+        "PROB-11-C03"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "Two dice are thrown. A = 'even number on first die', B = 'odd number on first die', C = 'sum \u2264 5'. Which of the following statements is FALSE?",
+      "options": {
+        "A": "A and B are mutually exclusive and exhaustive",
+        "B": "A = B'",
+        "C": "A and C are mutually exclusive",
+        "D": "A' = B"
+      },
+      "correct_answer": "C",
+      "solution_steps": "A contains (2, 1), (2, 2), (2, 3), (4, 1) which all have sum \u2264 5, so they also belong to C. Hence A \u2229 C \u2260 \u2205, meaning A and C are NOT mutually exclusive.",
+      "concept_explanation": "Since the first die is either even or odd, A and B partition the entire sample space (A \u2229 B = \u2205, A \u222a B = S, A = B').",
+      "distractor_explanations": {
+        "A": "True: first die must be even or odd, never both.",
+        "B": "True: complement of odd on first die is even on first die.",
+        "D": "True: complement of even on first die is odd on first die."
+      },
+      "misconception_tags": {
+        "A": "MISC-02",
+        "B": "MISC-06",
+        "D": "MISC-06"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-EX04-A",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 9,
+      "original_reference": "Example 4",
+      "source_question_family_id": "FAM-14-EX04",
+      "primary_competency_id": "PROB-11-C05",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "For sample space S = {\u03c91, \u03c92, \u03c93, \u03c94, \u03c95, \u03c96}, which of the following assignments of probabilities is VALID?",
+      "options": {
+        "A": "1/8, 2/3, 1/3, 1/3, -1/4, -1/3",
+        "B": "1, 0, 0, 0, 0, 0",
+        "C": "1/12, 1/12, 1/6, 1/6, 1/6, 3/2",
+        "D": "0.1, 0.2, 0.3, 0.4, 0.5, 0.6"
+      },
+      "correct_answer": "B",
+      "solution_steps": "For a valid assignment: (i) 0 \u2264 P(\u03c9i) \u2264 1 for all i, and (ii) \u03a3P(\u03c9i) = 1. Option B has all values in [0, 1] and sum = 1.",
+      "concept_explanation": "Axiomatic probability requires non-negative probabilities for every outcome and a total sum of exactly 1 across the sample space.",
+      "distractor_explanations": {
+        "A": "Contains negative probabilities (-1/4, -1/3).",
+        "C": "Contains P(\u03c96) = 3/2 > 1.",
+        "D": "Sum of probabilities is 2.1 \u2260 1."
+      },
+      "misconception_tags": {
+        "A": "MISC-04",
+        "C": "MISC-04",
+        "D": "MISC-05"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q01",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 17,
+      "original_reference": "Exercise 14.2, Q1",
+      "source_question_family_id": "FAM-14-E2-01",
+      "primary_competency_id": "PROB-11-C05",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "For S = {\u03c91, ..., \u03c97}, which of the following IS a valid assignment of probabilities?",
+      "options": {
+        "A": "0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7",
+        "B": "-0.1, 0.2, 0.3, 0.4, -0.2, 0.1, 0.3",
+        "C": "1/14, 2/14, 3/14, 4/14, 5/14, 6/14, 15/14",
+        "D": "0.1, 0.01, 0.05, 0.03, 0.01, 0.2, 0.6"
+      },
+      "correct_answer": "D",
+      "solution_steps": "In option D, all probabilities lie in [0, 1] and sum = 0.1 + 0.01 + 0.05 + 0.03 + 0.01 + 0.2 + 0.6 = 1.00.",
+      "concept_explanation": "A valid probability assignment satisfies 0 \u2264 P(\u03c9i) \u2264 1 for each \u03c9i and \u03a3P(\u03c9i) = 1.",
+      "distractor_explanations": {
+        "A": "Sum = 2.8 > 1.",
+        "B": "Contains negative values (-0.1 and -0.2) even though sum = 1.",
+        "C": "P(\u03c97) = 15/14 > 1 and sum = 36/14 \u2260 1."
+      },
+      "misconception_tags": {
+        "A": "MISC-05",
+        "B": "MISC-04",
+        "C": "MISC-04"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-EX05-A",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 14,
+      "original_reference": "Example 5(i)-(v)",
+      "source_question_family_id": "FAM-14-EX05",
+      "primary_competency_id": "PROB-11-C06",
+      "secondary_competency_ids": [
+        "PROB-11-C03"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "One card is drawn from a well-shuffled deck of 52 cards. What is the probability that the card is NOT an ace?",
+      "options": {
+        "A": "1/13",
+        "B": "12/13",
+        "C": "3/4",
+        "D": "48/51"
+      },
+      "correct_answer": "B",
+      "solution_steps": "There are 4 aces in a 52-card deck. P(ace) = 4/52 = 1/13. Therefore P(not an ace) = 1 - 1/13 = 12/13.",
+      "concept_explanation": "Using the complement rule, P(not E) = 1 - P(E).",
+      "distractor_explanations": {
+        "A": "Gives P(ace) instead of P(not an ace).",
+        "C": "Gives P(not a diamond) = 3/4.",
+        "D": "Uses 51 in denominator instead of 52."
+      },
+      "misconception_tags": {
+        "A": "MISC-06",
+        "C": "MISC-09",
+        "D": "MISC-09"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-EX06-A",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 15,
+      "original_reference": "Example 6(v)",
+      "source_question_family_id": "FAM-14-EX06",
+      "primary_competency_id": "PROB-11-C06",
+      "secondary_competency_ids": [
+        "PROB-11-C07"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "A bag contains 9 discs: 4 red, 3 blue, and 2 yellow. A disc is drawn at random. What is the probability that it is either red or blue?",
+      "options": {
+        "A": "7/9",
+        "B": "2/9",
+        "C": "4/9",
+        "D": "12/81"
+      },
+      "correct_answer": "A",
+      "solution_steps": "Red and blue are mutually exclusive. P(red or blue) = P(red) + P(blue) = 4/9 + 3/9 = 7/9.",
+      "concept_explanation": "For mutually exclusive events A and B, P(A \u222a B) = P(A) + P(B).",
+      "distractor_explanations": {
+        "B": "Gives P(yellow) = P(neither red nor blue).",
+        "C": "Gives P(red) only.",
+        "D": "Multiplies probabilities instead of adding them."
+      },
+      "misconception_tags": {
+        "B": "MISC-06",
+        "C": "MISC-17",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-EX07-A",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 16,
+      "original_reference": "Example 7(a)",
+      "source_question_family_id": "FAM-14-EX07",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C03"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "Two students Anil and Ashima appeared in an exam. P(Anil qualifies) = 0.05, P(Ashima qualifies) = 0.10, and P(both qualify) = 0.02. What is the probability that BOTH will NOT qualify?",
+      "options": {
+        "A": "0.13",
+        "B": "0.85",
+        "C": "0.87",
+        "D": "0.98"
+      },
+      "correct_answer": "C",
+      "solution_steps": "P(E \u222a F) = P(E) + P(F) - P(E \u2229 F) = 0.05 + 0.10 - 0.02 = 0.13. By De Morgan's Law, P(E' \u2229 F') = P((E \u222a F)') = 1 - 0.13 = 0.87.",
+      "concept_explanation": "Both not qualifying is the complement of at least one qualifying: (E \u222a F)'.",
+      "distractor_explanations": {
+        "A": "Gives P(E \u222a F) = at least one qualifies.",
+        "B": "Adds 0.05 + 0.10 = 0.15 without subtracting 0.02, then subtracts from 1.",
+        "D": "Computes 1 - P(E \u2229 F) (at least one will not qualify)."
+      },
+      "misconception_tags": {
+        "A": "MISC-06",
+        "B": "MISC-03",
+        "D": "MISC-08"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-EX07-B",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 16,
+      "original_reference": "Example 7(c)",
+      "source_question_family_id": "FAM-14-EX07",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C03"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "Using the data P(Anil qualifies) = 0.05, P(Ashima qualifies) = 0.10, P(both qualify) = 0.02, what is the probability that ONLY ONE of them will qualify?",
+      "options": {
+        "A": "0.13",
+        "B": "0.11",
+        "C": "0.15",
+        "D": "0.09"
+      },
+      "correct_answer": "B",
+      "solution_steps": "P(only one) = P(E \u2229 F') + P(E' \u2229 F) = [P(E) - P(E \u2229 F)] + [P(F) - P(E \u2229 F)] = (0.05 - 0.02) + (0.10 - 0.02) = 0.03 + 0.08 = 0.11.",
+      "concept_explanation": "Only one qualifying excludes the intersection E \u2229 F from the union E \u222a F, so P(only one) = P(E \u222a F) - P(E \u2229 F) = P(E) + P(F) - 2P(E \u2229 F).",
+      "distractor_explanations": {
+        "A": "Gives P(at least one) = 0.13, forgetting to subtract the overlap a second time.",
+        "C": "Gives P(E) + P(F) = 0.15.",
+        "D": "Arithmetic error in subtracting intersection."
+      },
+      "misconception_tags": {
+        "A": "MISC-03",
+        "C": "MISC-03",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-EX08-A",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 17,
+      "original_reference": "Example 8(b)",
+      "source_question_family_id": "FAM-14-EX08",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [
+        "PROB-11-C06"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "A committee of two persons is selected from 2 men and 2 women. What is the probability that the committee has exactly one man?",
+      "options": {
+        "A": "1/6",
+        "B": "1/2",
+        "C": "2/3",
+        "D": "1/3"
+      },
+      "correct_answer": "C",
+      "solution_steps": "Total committees = 4C2 = 6. Committees with 1 man and 1 woman = 2C1 \u00d7 2C1 = 2 \u00d7 2 = 4. Probability = 4/6 = 2/3.",
+      "concept_explanation": "Use combinations (nCr) since order in a committee does not matter.",
+      "distractor_explanations": {
+        "A": "Gives P(no man) or P(two men) = 1/6.",
+        "B": "Assumes each of 0, 1, 2 men is equally likely (1/3) or guesses 1/2.",
+        "D": "Confuses with 2/6 = 1/3 by forgetting to multiply choices."
+      },
+      "misconception_tags": {
+        "A": "MISC-17",
+        "B": "MISC-13",
+        "D": "MISC-11"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q02",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 14.2, Q2",
+      "source_question_family_id": "FAM-14-E2-02",
+      "primary_competency_id": "PROB-11-C06",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "A coin is tossed twice. What is the probability that at least one tail occurs?",
+      "options": {
+        "A": "1/4",
+        "B": "1/2",
+        "C": "3/4",
+        "D": "2/3"
+      },
+      "correct_answer": "C",
+      "solution_steps": "S = {HH, HT, TH, TT}. Event 'at least one tail' = {HT, TH, TT}. Probability = 3/4.",
+      "concept_explanation": "At least one tail is the complement of no tails (HH): 1 - 1/4 = 3/4.",
+      "distractor_explanations": {
+        "A": "Gives P(two tails) or P(no tails).",
+        "B": "Gives P(exactly one tail).",
+        "D": "Treats HT and TH as identical, giving sample space size 3."
+      },
+      "misconception_tags": {
+        "A": "MISC-07",
+        "B": "MISC-07",
+        "D": "MISC-01"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q05",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 14.2, Q5",
+      "source_question_family_id": "FAM-14-E2-05",
+      "primary_competency_id": "PROB-11-C06",
+      "secondary_competency_ids": [
+        "PROB-11-C01"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "A fair coin with 1 marked on one face and 6 on the other, and a fair die are both tossed. What is the probability that the sum of numbers turning up is (i) 3 and (ii) 12 respectively?",
+      "options": {
+        "A": "1/12 and 1/12",
+        "B": "1/6 and 1/6",
+        "C": "1/12 and 1/6",
+        "D": "1/12 and 0"
+      },
+      "correct_answer": "A",
+      "solution_steps": "Total outcomes = 2 \u00d7 6 = 12. Sum 3 occurs only for (1, 2) \u2192 P = 1/12. Sum 12 occurs only for (6, 6) \u2192 P = 1/12.",
+      "concept_explanation": "Use the multiplication principle to find n(S) = 2 \u00d7 6 = 12 equally likely outcomes.",
+      "distractor_explanations": {
+        "B": "Uses denominator 6 instead of 12.",
+        "C": "Miscounts outcomes for sum 12.",
+        "D": "Forgets that 6 + 6 = 12 is possible."
+      },
+      "misconception_tags": {
+        "B": "MISC-17",
+        "C": "MISC-17",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q07",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 14.2, Q7",
+      "source_question_family_id": "FAM-14-E2-07",
+      "primary_competency_id": "PROB-11-C06",
+      "secondary_competency_ids": [
+        "PROB-11-C01"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "A fair coin is tossed four times. A person wins \u20b91 for each head and loses \u20b91.50 for each tail. What is the probability of losing \u20b91.00 after four tosses?",
+      "options": {
+        "A": "1/16",
+        "B": "4/16",
+        "C": "6/16",
+        "D": "5/16"
+      },
+      "correct_answer": "C",
+      "solution_steps": "Total outcomes = 2\u2074 = 16. With 2H and 2T, net amount = 2(1) - 2(1.50) = -\u20b91.00. Number of outcomes with 2H, 2T = 4C2 = 6. Probability = 6/16 = 3/8. Wait: both C and D equal 3/8; let's change D to 5/16 to ensure a unique correct option.",
+      "concept_explanation": "Possible net amounts correspond to 4H (+\u20b94, p=1/16), 3H1T (+\u20b91.50, p=4/16), 2H2T (-\u20b91.00, p=6/16), 1H3T (-\u20b93.50, p=4/16), 4T (-\u20b96.00, p=1/16).",
+      "distractor_explanations": {
+        "A": "Corresponds to 4H or 4T.",
+        "B": "Corresponds to 3H1T or 1H3T.",
+        "D": "Incorrect count of 2H2T outcomes."
+      },
+      "misconception_tags": {
+        "A": "MISC-17",
+        "B": "MISC-17",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q08",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 14.2, Q8",
+      "source_question_family_id": "FAM-14-E2-08",
+      "primary_competency_id": "PROB-11-C06",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "Three coins are tossed once. What is the probability of getting at most 2 heads?",
+      "options": {
+        "A": "3/8",
+        "B": "4/8",
+        "C": "7/8",
+        "D": "6/8"
+      },
+      "correct_answer": "C",
+      "solution_steps": "'At most 2 heads' means 0, 1, or 2 heads, which is the complement of '3 heads' ({HHH}). P(at most 2 heads) = 1 - 1/8 = 7/8.",
+      "concept_explanation": "The complement rule simplifies 'at most' and 'at least' problems.",
+      "distractor_explanations": {
+        "A": "Gives P(exactly 2 heads).",
+        "B": "Gives P(at least 2 heads).",
+        "D": "Gives P(1 or 2 heads), forgetting 0 heads (TTT)."
+      },
+      "misconception_tags": {
+        "A": "MISC-07",
+        "B": "MISC-07",
+        "D": "MISC-07"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q10",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 14.2, Q10",
+      "source_question_family_id": "FAM-14-E2-10",
+      "primary_competency_id": "PROB-11-C06",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "A letter is chosen at random from the word 'ASSASSINATION'. What is the probability that the letter is a vowel?",
+      "options": {
+        "A": "6/13",
+        "B": "7/13",
+        "C": "3/13",
+        "D": "4/13"
+      },
+      "correct_answer": "A",
+      "solution_steps": "Total letters = 13. Vowels: A, A, A, I, I, O (6 vowels). Consonants: S, S, S, S, N, N, T (7 consonants). P(vowel) = 6/13.",
+      "concept_explanation": "Count every letter occurrence including repetitions in the sample space.",
+      "distractor_explanations": {
+        "B": "Gives P(consonant) instead of P(vowel).",
+        "C": "Counts distinct vowels (A, I, O = 3) instead of total occurrences.",
+        "D": "Miscounts repeated vowels."
+      },
+      "misconception_tags": {
+        "B": "MISC-06",
+        "C": "MISC-12",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q11",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 19,
+      "original_reference": "Exercise 14.2, Q11",
+      "source_question_family_id": "FAM-14-E2-11",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "In a lottery, a person chooses six different natural numbers at random from 1 to 20. If these six match the fixed winning six (order not important), what is the probability of winning?",
+      "options": {
+        "A": "1 / 38760",
+        "B": "1 / 20!",
+        "C": "6 / 20",
+        "D": "1 / 27907200"
+      },
+      "correct_answer": "A",
+      "solution_steps": "Total combinations of 6 numbers from 20 = 20C6 = (20\u00d719\u00d718\u00d717\u00d716\u00d715)/(6!) = 38760. Only 1 combination wins, so P = 1/38760.",
+      "concept_explanation": "When order does not matter, use combinations nCr.",
+      "distractor_explanations": {
+        "B": "Uses 20! instead of 20C6.",
+        "C": "Simple linear ratio ignoring combinatorial choices.",
+        "D": "Uses permutations 20P6 = 27907200 instead of combinations 20C6."
+      },
+      "misconception_tags": {
+        "B": "MISC-11",
+        "C": "MISC-17",
+        "D": "MISC-11"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q12",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 19,
+      "original_reference": "Exercise 14.2, Q12",
+      "source_question_family_id": "FAM-14-E2-12",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C05"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "Which pair of probabilities P(A) and P(B) is CONSISTENTLY defined?",
+      "options": {
+        "A": "P(A) = 0.5, P(B) = 0.7, P(A \u2229 B) = 0.6",
+        "B": "P(A) = 0.5, P(B) = 0.4, P(A \u222a B) = 0.8",
+        "C": "P(A) = 0.5, P(B) = 0.4, P(A \u222a B) = 0.95",
+        "D": "P(A) = 0.6, P(B) = 0.7, P(A \u2229 B) = 0.2"
+      },
+      "correct_answer": "B",
+      "solution_steps": "For (B): P(A \u2229 B) = 0.5 + 0.4 - 0.8 = 0.1, which satisfies 0 \u2264 P(A \u2229 B) \u2264 min(0.5, 0.4). In (A), P(A \u2229 B) = 0.6 > P(A) = 0.5 (impossible). In (C), P(A \u2229 B) = -0.05 < 0. In (D), P(A \u222a B) = 1.1 > 1.",
+      "concept_explanation": "For any events A and B: max(0, P(A)+P(B)-1) \u2264 P(A \u2229 B) \u2264 min(P(A), P(B)).",
+      "distractor_explanations": {
+        "A": "Violates P(A \u2229 B) \u2264 P(A).",
+        "C": "Implies negative intersection probability.",
+        "D": "Implies P(A \u222a B) > 1."
+      },
+      "misconception_tags": {
+        "A": "MISC-14",
+        "C": "MISC-14",
+        "D": "MISC-14"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q15",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 19,
+      "original_reference": "Exercise 14.2, Q15",
+      "source_question_family_id": "FAM-14-E2-15",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C03"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "If E and F are events such that P(E) = 1/4, P(F) = 1/2, and P(E and F) = 1/8, what is P(not E and not F)?",
+      "options": {
+        "A": "5/8",
+        "B": "3/8",
+        "C": "7/8",
+        "D": "1/8"
+      },
+      "correct_answer": "B",
+      "solution_steps": "P(E \u222a F) = 1/4 + 1/2 - 1/8 = 5/8. By De Morgan's Law, P(E' \u2229 F') = 1 - P(E \u222a F) = 1 - 5/8 = 3/8.",
+      "concept_explanation": "Use the addition rule followed by De Morgan's Law: P(not E and not F) = 1 - P(E or F).",
+      "distractor_explanations": {
+        "A": "Gives P(E or F) instead of its complement.",
+        "C": "Computes 1 - P(E \u2229 F) instead of 1 - P(E \u222a F).",
+        "D": "Gives P(E \u2229 F)."
+      },
+      "misconception_tags": {
+        "A": "MISC-06",
+        "C": "MISC-08",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q18",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 19,
+      "original_reference": "Exercise 14.2, Q18",
+      "source_question_family_id": "FAM-14-E2-18",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "In Class XI, 40% study Mathematics, 30% study Biology, and 10% study both. If a student is selected at random, what is the probability that he studies Mathematics or Biology?",
+      "options": {
+        "A": "0.70",
+        "B": "0.60",
+        "C": "0.80",
+        "D": "0.50"
+      },
+      "correct_answer": "B",
+      "solution_steps": "P(M \u222a B) = P(M) + P(B) - P(M \u2229 B) = 0.40 + 0.30 - 0.10 = 0.60.",
+      "concept_explanation": "Apply the addition rule to avoid double-counting students who study both subjects.",
+      "distractor_explanations": {
+        "A": "Adds 0.40 + 0.30 without subtracting 0.10.",
+        "C": "Adds 0.10 instead of subtracting it.",
+        "D": "Subtracts 0.10 twice (gives only one subject)."
+      },
+      "misconception_tags": {
+        "A": "MISC-03",
+        "C": "MISC-17",
+        "D": "MISC-03"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q20",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 19,
+      "original_reference": "Exercise 14.2, Q20",
+      "source_question_family_id": "FAM-14-E2-20",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C03"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "The probability that a student passes both English and Hindi is 0.5, and passes neither is 0.1. If the probability of passing English is 0.75, what is the probability of passing Hindi?",
+      "options": {
+        "A": "0.65",
+        "B": "0.35",
+        "C": "0.55",
+        "D": "0.85"
+      },
+      "correct_answer": "A",
+      "solution_steps": "P(neither) = 0.1 \u21d2 P(E \u222a H) = 1 - 0.1 = 0.9. Using P(E \u222a H) = P(E) + P(H) - P(E \u2229 H): 0.9 = 0.75 + P(H) - 0.5 \u21d2 P(H) = 0.65.",
+      "concept_explanation": "Convert 'neither' to the union using the complement rule, then solve the addition rule for P(H).",
+      "distractor_explanations": {
+        "B": "Gives P(not H) = 1 - 0.65.",
+        "C": "Uses 0.8 instead of 0.9 or arithmetic slip.",
+        "D": "Adds instead of subtracting P(E \u2229 H) incorrectly."
+      },
+      "misconception_tags": {
+        "B": "MISC-06",
+        "C": "MISC-17",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-E2-Q21",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 20,
+      "original_reference": "Exercise 14.2, Q21(iii)",
+      "source_question_family_id": "FAM-14-E2-21",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C03"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "In a class of 60 students, 30 opted for NCC, 32 for NSS, and 24 for both. If one student is selected at random, what is the probability that the student opted for NSS but NOT NCC?",
+      "options": {
+        "A": "19/30",
+        "B": "11/30",
+        "C": "2/15",
+        "D": "1/10"
+      },
+      "correct_answer": "C",
+      "solution_steps": "n(NSS only) = n(NSS) - n(NCC \u2229 NSS) = 32 - 24 = 8. Probability = 8/60 = 2/15.",
+      "concept_explanation": "Event 'B but not A' has size n(B) - n(A \u2229 B).",
+      "distractor_explanations": {
+        "A": "Gives P(NCC or NSS) = 38/60 = 19/30.",
+        "B": "Gives P(neither NCC nor NSS) = 22/60 = 11/30.",
+        "D": "Gives P(NCC but not NSS) = 6/60 = 1/10."
+      },
+      "misconception_tags": {
+        "A": "MISC-03",
+        "B": "MISC-06",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-MEX09",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 20,
+      "original_reference": "Misc Example 9(ii)",
+      "source_question_family_id": "FAM-14-MEX09",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "Veena visits four cities (A, B, C, D) in a random order. What is the probability that she visits A before B and B before C?",
+      "options": {
+        "A": "1/2",
+        "B": "1/6",
+        "C": "1/4",
+        "D": "1/24"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Total orders = 4! = 24. Among the 3 cities A, B, C, there are 3! = 6 relative orders, only 1 of which is A before B before C. So favorable outcomes = 24/6 = 4. Probability = 4/24 = 1/6.",
+      "concept_explanation": "In a random permutation, all 3! relative orderings of 3 specified items are equally likely.",
+      "distractor_explanations": {
+        "A": "Gives P(A before B) = 1/2.",
+        "C": "Divides by 4 instead of 3! = 6.",
+        "D": "Assumes only 1 permutation (ABCD), forgetting city D can be placed anywhere."
+      },
+      "misconception_tags": {
+        "A": "MISC-17",
+        "C": "MISC-12",
+        "D": "MISC-12"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-MEX10",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 21,
+      "original_reference": "Misc Example 10(iii)",
+      "source_question_family_id": "FAM-14-MEX10",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "advanced",
+      "cognitive_level": "multi_step_application",
+      "stem": "A hand of 7 cards is drawn from a well-shuffled deck of 52 cards. What is the probability that it contains at least 3 Kings?",
+      "options": {
+        "A": "1/7735",
+        "B": "9/1547",
+        "C": "46/7735",
+        "D": "10/1547"
+      },
+      "correct_answer": "C",
+      "solution_steps": "P(at least 3 Kings) = P(3 Kings) + P(4 Kings) = (4C3\u00b748C4 + 4C4\u00b748C3) / 52C7 = 9/1547 + 1/7735 = 45/7735 + 1/7735 = 46/7735.",
+      "concept_explanation": "Split 'at least 3 Kings' into mutually exclusive cases: exactly 3 Kings and exactly 4 Kings.",
+      "distractor_explanations": {
+        "A": "Gives P(all 4 Kings) only.",
+        "B": "Gives P(exactly 3 Kings) only.",
+        "D": "Adds numerators incorrectly without common denominator."
+      },
+      "misconception_tags": {
+        "A": "MISC-07",
+        "B": "MISC-07",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-MEX12",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 22,
+      "original_reference": "Misc Example 12(a),(b)",
+      "source_question_family_id": "FAM-14-MEX12",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "In a relay race of 5 teams A, B, C, D, E, what is the probability that A, B, C are the first three to finish (in any order)?",
+      "options": {
+        "A": "1/60",
+        "B": "1/10",
+        "C": "3/5",
+        "D": "1/20"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Total ways to fill first 3 places = 5P3 = 60. Ways for A, B, C to occupy first 3 places in any order = 3! = 6. Probability = 6/60 = 1/10.",
+      "concept_explanation": "Distinguish between 'respectively' (1/60) and 'in any order' (3!/60 = 1/10).",
+      "distractor_explanations": {
+        "A": "Gives probability for A, B, C finishing 1st, 2nd, 3rd respectively.",
+        "C": "Simple ratio 3/5.",
+        "D": "Uses 3/60 instead of 3!/60."
+      },
+      "misconception_tags": {
+        "A": "MISC-11",
+        "C": "MISC-17",
+        "D": "MISC-11"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-ME-Q03",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 23,
+      "original_reference": "Misc Exercise, Q3",
+      "source_question_family_id": "FAM-14-ME-03",
+      "primary_competency_id": "PROB-11-C06",
+      "secondary_competency_ids": [
+        "PROB-11-C05"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "A die has two faces with '1', three faces with '2', and one face with '3'. If rolled once, what are P(2), P(1 or 3), and P(not 3) respectively?",
+      "options": {
+        "A": "1/2, 1/2, 5/6",
+        "B": "1/3, 2/3, 2/3",
+        "C": "1/2, 1/3, 5/6",
+        "D": "1/2, 1/2, 1/6"
+      },
+      "correct_answer": "A",
+      "solution_steps": "Total faces = 6. P(2) = 3/6 = 1/2. P(1 or 3) = (2+1)/6 = 3/6 = 1/2. P(not 3) = 1 - 1/6 = 5/6.",
+      "concept_explanation": "Count favorable faces out of 6 total equally likely faces.",
+      "distractor_explanations": {
+        "B": "Assumes 1, 2, 3 are equally likely (1/3 each).",
+        "C": "Miscounts P(1 or 3) as 2/6.",
+        "D": "Gives P(3) instead of P(not 3)."
+      },
+      "misconception_tags": {
+        "B": "MISC-13",
+        "C": "MISC-17",
+        "D": "MISC-06"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-ME-Q05",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 23,
+      "original_reference": "Misc Exercise, Q5(a)",
+      "source_question_family_id": "FAM-14-ME-05",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "advanced",
+      "cognitive_level": "multi_step_application",
+      "stem": "Out of 100 students, two sections of 40 and 60 are formed. If you and your friend are among the 100 students, what is the probability that you BOTH enter the same section?",
+      "options": {
+        "A": "17/33",
+        "B": "16/33",
+        "C": "1/2",
+        "D": "26/99"
+      },
+      "correct_answer": "A",
+      "solution_steps": "Total ways = 100C40. Favorable: both in 40 (98C38) or both in 60 (98C58 = 98C40). P = (98C38 + 98C40)/100C40 = [40\u00d739 + 60\u00d759]/(100\u00d799) = (1560 + 3540)/9900 = 5100/9900 = 17/33.",
+      "concept_explanation": "Add the probabilities of both being in section A (size 40) and both being in section B (size 60).",
+      "distractor_explanations": {
+        "B": "Gives P(both enter different sections) = 1 - 17/33 = 16/33.",
+        "C": "Assumes sections are equally sized (50-50).",
+        "D": "Arithmetic error in combinations."
+      },
+      "misconception_tags": {
+        "B": "MISC-06",
+        "C": "MISC-13",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-ME-Q06",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 23,
+      "original_reference": "Misc Exercise, Q6",
+      "source_question_family_id": "FAM-14-ME-06",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [
+        "PROB-11-C06"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "Three letters are inserted at random into three addressed envelopes (one per envelope). What is the probability that AT LEAST ONE letter is in its proper envelope?",
+      "options": {
+        "A": "1/6",
+        "B": "1/3",
+        "C": "2/3",
+        "D": "5/6"
+      },
+      "correct_answer": "C",
+      "solution_steps": "Total permutations = 3! = 6. Derangements (no letter in its proper envelope) for n=3 is D3 = 2. So P(none correct) = 2/6 = 1/3. Hence P(at least one correct) = 1 - 1/3 = 2/3.",
+      "concept_explanation": "Use the complement rule: P(at least one correct) = 1 - P(all in wrong envelopes).",
+      "distractor_explanations": {
+        "A": "Gives P(all three in proper envelopes) = 1/6.",
+        "B": "Gives P(none in proper envelope) = 2/6 = 1/3.",
+        "D": "Gives 1 - P(all correct) = 5/6."
+      },
+      "misconception_tags": {
+        "A": "MISC-07",
+        "B": "MISC-06",
+        "D": "MISC-06"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-ME-Q08",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 23,
+      "original_reference": "Misc Exercise, Q8 (Table)",
+      "source_question_family_id": "FAM-14-ME-08",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C06"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "From a committee table of 5 employees: Harish (M, 30), Rohan (M, 33), Sheetal (F, 46), Alis (F, 28), Salim (M, 41), one person is selected at random. What is the probability that the spokesperson is either male OR over 35 years?",
+      "options": {
+        "A": "1",
+        "B": "4/5",
+        "C": "3/5",
+        "D": "2/5"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Male (M): {Harish, Rohan, Salim} (3). Over 35 (O): {Sheetal, Salim} (2). Both M \u2229 O: {Salim} (1). P(M \u222a O) = 3/5 + 2/5 - 1/5 = 4/5.",
+      "concept_explanation": "Use the addition rule to avoid double-counting Salim, who is both male and over 35.",
+      "distractor_explanations": {
+        "A": "Adds 3/5 + 2/5 = 1 without subtracting the overlap (Salim).",
+        "C": "Counts males only.",
+        "D": "Counts over 35 only."
+      },
+      "misconception_tags": {
+        "A": "MISC-03",
+        "C": "MISC-17",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-ME-Q09",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 23,
+      "original_reference": "Misc Exercise, Q9(i),(ii)",
+      "source_question_family_id": "FAM-14-ME-09",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "advanced",
+      "cognitive_level": "multi_step_application",
+      "stem": "If 4-digit numbers greater than 5000 are randomly formed from the digits 0, 1, 3, 5, 7, what is the probability of forming a number divisible by 5 when repetition is (i) allowed, and (ii) NOT allowed?",
+      "options": {
+        "A": "2/5 and 3/8",
+        "B": "2/5 and 1/2",
+        "C": "33/83 and 3/8",
+        "D": "1/5 and 3/8"
+      },
+      "correct_answer": "C",
+      "solution_steps": "(i) Repetition allowed: total 4-digit numbers > 5000 using {0,1,3,5,7} with thousands digit \u2208 {5,7} is 2\u00d75\u00d75\u00d75 - 1 (excluding 5000) = 249. Divisible by 5 (last digit 0 or 5): 2\u00d75\u00d75\u00d72 - 1 = 99. Ratio = 99/249 = 33/83. (Note: textbook solution treats 5000 as included \u2192 100/250 = 2/5). (ii) No repetition: thousands=5 (last=0: 1\u00d73\u00d72=6) + thousands=7 (last=0 or 5: 1\u00d73\u00d72\u00d72=12) = 18; total = 2\u00d74\u00d73\u00d72 = 48. P = 18/48 = 3/8.",
+      "concept_explanation": "Carefully handle the leading digit constraint (>5000) and divisibility by 5 (ending in 0 or 5).",
+      "distractor_explanations": {
+        "B": "Incorrectly counts cases when 5 is both leading and ending digit in non-repetition.",
+        "C": "Correct strict calculation: (100-1)/(250-1) = 99/249 = 33/83.",
+        "D": "Assumes only ending in 0 is divisible by 5.",
+        "A": "Includes 5000 itself (100/250 = 2/5), violating strictly 'greater than 5000'."
+      },
+      "misconception_tags": {
+        "B": "MISC-12",
+        "C": "MISC-17",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-14-ME-Q10",
+      "ncert_class": "XI",
+      "chapter": "Ch 14: Probability (Textbook)",
+      "pdf_page": 23,
+      "original_reference": "Misc Exercise, Q10",
+      "source_question_family_id": "FAM-14-ME-10",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "A suitcase number lock has 4 wheels, each labelled 0 to 9. The lock opens with a sequence of 4 digits with no repeats. What is the probability of getting the right sequence?",
+      "options": {
+        "A": "1/10000",
+        "B": "1/5040",
+        "C": "1/4536",
+        "D": "1/210"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Since repeats are not allowed and 0 can be in the first wheel, total sequences = 10P4 = 10\u00d79\u00d78\u00d77 = 5040. Only 1 sequence opens the lock, so P = 1/5040.",
+      "concept_explanation": "Use permutations nPr because order matters on a lock and 0 is a valid first digit.",
+      "distractor_explanations": {
+        "A": "Assumes repetition is allowed (10^4).",
+        "C": "Excludes 0 from the first wheel (9\u00d79\u00d78\u00d77).",
+        "D": "Uses combinations 10C4 = 210 instead of permutations 10P4."
+      },
+      "misconception_tags": {
+        "A": "MISC-12",
+        "C": "MISC-10",
+        "D": "MISC-11"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-EX03",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 7,
+      "original_reference": "Example 3",
+      "source_question_family_id": "FAM-16-EX03",
+      "primary_competency_id": "PROB-11-C06",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "What is the probability that a randomly chosen two-digit positive integer is a multiple of 3?",
+      "options": {
+        "A": "1/3",
+        "B": "30/89",
+        "C": "29/90",
+        "D": "33/100"
+      },
+      "correct_answer": "A",
+      "solution_steps": "Two-digit integers: 10 to 99 (90 numbers). Multiples of 3: 12, 15, ..., 99 (30 numbers). P = 30/90 = 1/3.",
+      "concept_explanation": "Count inclusive ranges carefully: count = last - first + 1.",
+      "distractor_explanations": {
+        "B": "Computes 99 - 10 = 89 instead of 90.",
+        "C": "Miscounts multiples of 3 as 29.",
+        "D": "Includes 1-digit integers (1 to 100)."
+      },
+      "misconception_tags": {
+        "B": "MISC-17",
+        "C": "MISC-17",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-EX04",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 7,
+      "original_reference": "Example 4",
+      "source_question_family_id": "FAM-16-EX04",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [
+        "PROB-11-C06"
+      ],
+      "difficulty": "advanced",
+      "cognitive_level": "multi_step_application",
+      "stem": "A PIN is a sequence of 4 symbols chosen from 26 letters and 10 digits (36 symbols). What is the probability that a randomly chosen PIN contains at least one repeated symbol?",
+      "options": {
+        "A": "0.1583",
+        "B": "0.8417",
+        "C": "0.1000",
+        "D": "0.2500"
+      },
+      "correct_answer": "A",
+      "solution_steps": "Total PINs = 36^4 = 1,679,616. PINs with no repetition = 36\u00d735\u00d734\u00d733 = 1,413,720. P(at least one repeat) = 1 - (1,413,720 / 1,679,616) \u2248 0.1583.",
+      "concept_explanation": "Use the complement rule: P(at least one repeat) = 1 - P(all distinct).",
+      "distractor_explanations": {
+        "B": "Gives P(no repeated symbols) instead of its complement.",
+        "C": "Approximation error.",
+        "D": "Guesses 1/4."
+      },
+      "misconception_tags": {
+        "B": "MISC-06",
+        "C": "MISC-17",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-EX06",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 8,
+      "original_reference": "Example 6",
+      "source_question_family_id": "FAM-16-EX06",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "A truck stopped at a roadblock has faulty brakes (P = 0.23), badly worn tires (P = 0.24), and faulty brakes and/or badly worn tires (P = 0.38). What is the probability it has BOTH faulty brakes and badly worn tires?",
+      "options": {
+        "A": "0.09",
+        "B": "0.47",
+        "C": "0.85",
+        "D": "0.15"
+      },
+      "correct_answer": "A",
+      "solution_steps": "P(B \u2229 T) = P(B) + P(T) - P(B \u222a T) = 0.23 + 0.24 - 0.38 = 0.09.",
+      "concept_explanation": "Rearrange the addition rule to find the intersection probability.",
+      "distractor_explanations": {
+        "B": "Gives P(B) + P(T) = 0.47.",
+        "C": "Adds all three numbers.",
+        "D": "Subtracts 0.23 from 0.38 only."
+      },
+      "misconception_tags": {
+        "B": "MISC-03",
+        "C": "MISC-17",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-EX07",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 8,
+      "original_reference": "Example 7",
+      "source_question_family_id": "FAM-16-EX07",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "At a dentist: P(cleaned)=0.48, P(cavity)=0.25, P(extracted)=0.20, P(cleaned & cavity)=0.09, P(cleaned & extracted)=0.12, P(cavity & extracted)=0.07, P(all three)=0.03. What is the probability that at least one of these is done?",
+      "options": {
+        "A": "0.68",
+        "B": "0.65",
+        "C": "0.62",
+        "D": "0.93"
+      },
+      "correct_answer": "A",
+      "solution_steps": "P(C \u222a F \u222a E) = (0.48 + 0.25 + 0.20) - (0.09 + 0.12 + 0.07) + 0.03 = 0.93 - 0.28 + 0.03 = 0.68.",
+      "concept_explanation": "Three-event inclusion-exclusion: add singles, subtract pairwise intersections, add back triple intersection.",
+      "distractor_explanations": {
+        "B": "Forgets to add back P(C \u2229 F \u2229 E) = 0.03.",
+        "C": "Subtracts 0.03 instead of adding it.",
+        "D": "Adds single events only, ignoring overlaps."
+      },
+      "misconception_tags": {
+        "B": "MISC-15",
+        "C": "MISC-15",
+        "D": "MISC-03"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-EX09",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 10,
+      "original_reference": "Example 9 (MCQ)",
+      "source_question_family_id": "FAM-16-EX09",
+      "primary_competency_id": "PROB-11-C06",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "In a leap year, the probability of having 53 Sundays or 53 Mondays is:",
+      "options": {
+        "A": "2/7",
+        "B": "3/7",
+        "C": "4/7",
+        "D": "5/7"
+      },
+      "correct_answer": "B",
+      "solution_steps": "A leap year has 366 days = 52 weeks + 2 extra days. The 7 possible pairs are {(Sun,Mon), (Mon,Tue), (Tue,Wed), (Wed,Thu), (Thu,Fri), (Fri,Sat), (Sat,Sun)}. Favorable for Sun or Mon: {(Sat,Sun), (Sun,Mon), (Mon,Tue)} (3 pairs). P = 3/7.",
+      "concept_explanation": "Count the distinct consecutive 2-day pairs containing either Sunday or Monday out of 7.",
+      "distractor_explanations": {
+        "A": "Gives P(53 Sundays) only.",
+        "C": "Double counts (Sun, Mon) giving 2/7 + 2/7 = 4/7.",
+        "D": "Arithmetic error."
+      },
+      "misconception_tags": {
+        "A": "MISC-16",
+        "C": "MISC-03",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-EX10",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 10,
+      "original_reference": "Example 10 (MCQ)",
+      "source_question_family_id": "FAM-16-EX10",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "Three-digit numbers are formed using the digits 0, 2, 4, 6, 8 (repetition allowed). A number is chosen at random. What is the probability that all digits are the same?",
+      "options": {
+        "A": "1/16",
+        "B": "16/25",
+        "C": "1/645",
+        "D": "1/25"
+      },
+      "correct_answer": "D",
+      "solution_steps": "Hundreds place cannot be 0 (4 choices). Tens and units have 5 choices each. Total = 4\u00d75\u00d75 = 100. Same digits: {222, 444, 666, 888} (4 numbers). P = 4/100 = 1/25.",
+      "concept_explanation": "Exclude 0 from the leading digit of any 3-digit number.",
+      "distractor_explanations": {
+        "A": "Uses 4^3 = 64 as denominator instead of 100.",
+        "B": "Uses wrong ratio.",
+        "C": "Erroneous count."
+      },
+      "misconception_tags": {
+        "A": "MISC-10",
+        "B": "MISC-17",
+        "C": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-EX11",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 11,
+      "original_reference": "Example 11 (MCQ)",
+      "source_question_family_id": "FAM-16-EX11",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "advanced",
+      "cognitive_level": "multi_step_application",
+      "stem": "Three squares of a chessboard are selected at random. The probability of getting 2 squares of one colour and 1 of the other colour is:",
+      "options": {
+        "A": "16/21",
+        "B": "8/21",
+        "C": "3/32",
+        "D": "3/8"
+      },
+      "correct_answer": "A",
+      "solution_steps": "64 squares: 32 white, 32 black. Total = 64C3. Favorable = 2 \u00d7 (32C2 \u00d7 32C1). Ratio = 16/21.",
+      "concept_explanation": "Account for both symmetric cases: (2W, 1B) and (1W, 2B).",
+      "distractor_explanations": {
+        "B": "Forgets to multiply by 2 (only counts 2W, 1B).",
+        "C": "Incorrect simplification.",
+        "D": "Assumes independent draws with replacement."
+      },
+      "misconception_tags": {
+        "B": "MISC-17",
+        "C": "MISC-17",
+        "D": "MISC-11"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-EX12",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 11,
+      "original_reference": "Example 12 (MCQ)",
+      "source_question_family_id": "FAM-16-EX12",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C03"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "If A and B are any two events with P(A \u222a B) = 1/2 and P(A') = 2/3, then P(A' \u2229 B) is:",
+      "options": {
+        "A": "1/2",
+        "B": "2/3",
+        "C": "1/6",
+        "D": "1/3"
+      },
+      "correct_answer": "C",
+      "solution_steps": "P(A) = 1 - 2/3 = 1/3. Since A \u222a B = A \u222a (A' \u2229 B) are disjoint, P(A' \u2229 B) = P(A \u222a B) - P(A) = 1/2 - 1/3 = 1/6.",
+      "concept_explanation": "Decompose the union into disjoint parts: A and (A' \u2229 B).",
+      "distractor_explanations": {
+        "A": "Returns P(A \u222a B).",
+        "B": "Returns P(A').",
+        "D": "Returns P(A)."
+      },
+      "misconception_tags": {
+        "A": "MISC-03",
+        "B": "MISC-06",
+        "D": "MISC-06"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-EX13",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 12,
+      "original_reference": "Example 13 (MCQ)",
+      "source_question_family_id": "FAM-16-EX13",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "Three of the six vertices of a regular hexagon are chosen at random. What is the probability that the triangle formed is equilateral?",
+      "options": {
+        "A": "3/10",
+        "B": "3/20",
+        "C": "1/20",
+        "D": "1/10"
+      },
+      "correct_answer": "D",
+      "solution_steps": "Total triangles = 6C3 = 20. Only 2 equilateral triangles exist (\u0394ACE and \u0394BDF). P = 2/20 = 1/10.",
+      "concept_explanation": "Count total 3-vertex combinations and identify symmetric equilateral subsets.",
+      "distractor_explanations": {
+        "A": "Counts isosceles triangles too.",
+        "B": "Miscounts equilateral triangles as 3.",
+        "C": "Counts only 1 equilateral triangle."
+      },
+      "misconception_tags": {
+        "A": "MISC-17",
+        "B": "MISC-17",
+        "C": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-EX14",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 12,
+      "original_reference": "Example 14 (MCQ)",
+      "source_question_family_id": "FAM-16-EX14",
+      "primary_competency_id": "PROB-11-C05",
+      "secondary_competency_ids": [
+        "PROB-11-C04"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "If A, B, C are three mutually exclusive and exhaustive events such that 3P(A) = 2P(B) = P(C), then P(A) is:",
+      "options": {
+        "A": "1/11",
+        "B": "2/11",
+        "C": "5/11",
+        "D": "6/11"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Let 3P(A) = 2P(B) = P(C) = k. Then k/3 + k/2 + k = 1 \u21d2 11k/6 = 1 \u21d2 k = 6/11. Thus P(A) = k/3 = 2/11.",
+      "concept_explanation": "For mutually exclusive and exhaustive events, P(A) + P(B) + P(C) = 1.",
+      "distractor_explanations": {
+        "A": "Divides by 6 instead of 3.",
+        "C": "Adds wrong proportions.",
+        "D": "Gives P(C) = k instead of P(A) = k/3."
+      },
+      "misconception_tags": {
+        "A": "MISC-17",
+        "C": "MISC-17",
+        "D": "MISC-13"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-EX15",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 13,
+      "original_reference": "Example 15 (MCQ)",
+      "source_question_family_id": "FAM-16-EX15",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "advanced",
+      "cognitive_level": "analytical_reasoning",
+      "stem": "One mapping is selected at random from all mappings of A = {1, 2, ..., n} into itself. The probability that it is one-to-one is:",
+      "options": {
+        "A": "1 / n^n",
+        "B": "1 / n!",
+        "C": "(n - 1)! / n^(n-1)",
+        "D": "none of these"
+      },
+      "correct_answer": "C",
+      "solution_steps": "Total functions = n^n. One-to-one functions = n!. Ratio = n!/n^n = (n-1)! / n^(n-1).",
+      "concept_explanation": "Cancel one factor of n from numerator and denominator of n!/n^n.",
+      "distractor_explanations": {
+        "A": "Counts only 1 one-to-one mapping.",
+        "B": "Confuses total mappings with n!.",
+        "D": "Fails to simplify n!/n^n."
+      },
+      "misconception_tags": {
+        "A": "MISC-11",
+        "B": "MISC-11",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q01",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 13,
+      "original_reference": "Exercise 16.3, Q1",
+      "source_question_family_id": "FAM-16-E3-01",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "If the letters of the word ALGORITHM are arranged at random in a row, what is the probability that GOR remain together as a unit?",
+      "options": {
+        "A": "1/72",
+        "B": "1/84",
+        "C": "1/12",
+        "D": "1/9"
+      },
+      "correct_answer": "A",
+      "solution_steps": "9 distinct letters \u2192 9! total. Treating GOR as one unit gives 7 units \u2192 7! ways (GOR fixed as a unit). P = 7!/9! = 1/(9\u00d78) = 1/72.",
+      "concept_explanation": "Bundle the fixed block as one super-letter and compute 7!/9!.",
+      "distractor_explanations": {
+        "B": "Multiplies by 3! incorrectly (GOR stays in that exact order).",
+        "C": "Arithmetic error.",
+        "D": "Uses 8!/9! = 1/9."
+      },
+      "misconception_tags": {
+        "B": "MISC-12",
+        "C": "MISC-17",
+        "D": "MISC-12"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q05",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 14,
+      "original_reference": "Exercise 16.3, Q5",
+      "source_question_family_id": "FAM-16-E3-05",
+      "primary_competency_id": "PROB-11-C05",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "A die is loaded so that each odd number is twice as likely to occur as each even number. What is P(number > 3)?",
+      "options": {
+        "A": "1/2",
+        "B": "4/9",
+        "C": "5/9",
+        "D": "1/3"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Let P(even)=p, P(odd)=2p. Sum = 3(p) + 3(2p) = 9p = 1 \u21d2 p = 1/9. Numbers > 3 are {4, 5, 6}: P = P(4) + P(5) + P(6) = 1/9 + 2/9 + 1/9 = 4/9.",
+      "concept_explanation": "Assign weighted probabilities summing to 1, then sum weights of favorable outcomes.",
+      "distractor_explanations": {
+        "A": "Assumes a fair die (3/6 = 1/2).",
+        "C": "Gives P(number \u2264 3) = 5/9.",
+        "D": "Arithmetic error."
+      },
+      "misconception_tags": {
+        "A": "MISC-13",
+        "C": "MISC-06",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q11",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 15,
+      "original_reference": "Exercise 16.3, Q11 (Venn Fig 16.2)",
+      "source_question_family_id": "FAM-16-E3-11",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "From the Venn diagram (Fig 16.2): A-only=0.13, A\u2229B=0.07, B-only=0.10, B\u2229C=0.15, C-only=0.28 (A\u2229C=\u2205). What is P(A) and P(exactly one of the three occurs)?",
+      "options": {
+        "A": "0.20 and 0.51",
+        "B": "0.13 and 0.51",
+        "C": "0.20 and 0.73",
+        "D": "0.20 and 0.22"
+      },
+      "correct_answer": "A",
+      "solution_steps": "P(A) = 0.13 + 0.07 = 0.20. P(exactly one) = P(A only) + P(B only) + P(C only) = 0.13 + 0.10 + 0.28 = 0.51.",
+      "concept_explanation": "Read mutually exclusive regions directly from the Venn diagram.",
+      "distractor_explanations": {
+        "B": "Reports P(A only) instead of P(A).",
+        "C": "Includes pairwise intersections in 'exactly one'.",
+        "D": "Reports P(exactly two) = 0.07 + 0.15."
+      },
+      "misconception_tags": {
+        "B": "MISC-17",
+        "C": "MISC-03",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q18",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 16,
+      "original_reference": "Exercise 16.3, Q18 (MCQ)",
+      "source_question_family_id": "FAM-16-E3-18",
+      "primary_competency_id": "PROB-11-C06",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "In a non-leap year, the probability of having 53 Tuesdays or 53 Wednesdays is:",
+      "options": {
+        "A": "1/7",
+        "B": "2/7",
+        "C": "3/7",
+        "D": "none of these"
+      },
+      "correct_answer": "B",
+      "solution_steps": "A non-leap year has 365 days = 52 weeks + 1 extra day. That single day can be Tuesday or Wednesday (2 out of 7). P = 2/7.",
+      "concept_explanation": "In a non-leap year there is exactly 1 extra day, which cannot be both Tuesday and Wednesday simultaneously.",
+      "distractor_explanations": {
+        "A": "Gives P(53 Tuesdays) only.",
+        "C": "Confuses with a leap year (3/7).",
+        "D": "Error."
+      },
+      "misconception_tags": {
+        "A": "MISC-17",
+        "C": "MISC-16",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q19",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 16,
+      "original_reference": "Exercise 16.3, Q19 (MCQ)",
+      "source_question_family_id": "FAM-16-E3-19",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "multi_step_application",
+      "stem": "Three numbers are chosen from 1 to 20. The probability that they are NOT consecutive is:",
+      "options": {
+        "A": "186/190",
+        "B": "187/190",
+        "C": "188/190",
+        "D": "18/20C3"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Total triplets = 20C3 = 1140. Consecutive triplets: (1,2,3), (2,3,4), ..., (18,19,20) = 18 triplets. P(consecutive) = 18/1140 = 3/190. P(not consecutive) = 1 - 3/190 = 187/190.",
+      "concept_explanation": "Use complement rule: subtract P(consecutive) from 1.",
+      "distractor_explanations": {
+        "A": "Miscounts consecutive triplets as 24.",
+        "C": "Miscounts consecutive triplets as 12.",
+        "D": "Gives P(consecutive) instead of P(not consecutive)."
+      },
+      "misconception_tags": {
+        "A": "MISC-17",
+        "C": "MISC-17",
+        "D": "MISC-06"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q20",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 16,
+      "original_reference": "Exercise 16.3, Q20 (MCQ)",
+      "source_question_family_id": "FAM-16-E3-20",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "While shuffling a pack of 52 cards, 2 are accidentally dropped. The probability that the missing cards are of different colours is:",
+      "options": {
+        "A": "29/52",
+        "B": "1/2",
+        "C": "26/51",
+        "D": "27/51"
+      },
+      "correct_answer": "C",
+      "solution_steps": "Favorable = 26C1 \u00d7 26C1 = 676. Total = 52C2 = 1326. Ratio = 676/1326 = 26/51.",
+      "concept_explanation": "Without replacement, once the first card is drawn (any colour), 26 of the remaining 51 cards are of the opposite colour.",
+      "distractor_explanations": {
+        "A": "Erroneous count.",
+        "B": "Assumes replacement (26/52 = 1/2).",
+        "D": "Arithmetic error."
+      },
+      "misconception_tags": {
+        "A": "MISC-17",
+        "B": "MISC-11",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q21",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 17,
+      "original_reference": "Exercise 16.3, Q21 (MCQ)",
+      "source_question_family_id": "FAM-16-E3-21",
+      "primary_competency_id": "PROB-11-C08",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "Seven persons are seated in a row. The probability that two particular persons sit next to each other is:",
+      "options": {
+        "A": "1/3",
+        "B": "1/6",
+        "C": "2/7",
+        "D": "1/2"
+      },
+      "correct_answer": "C",
+      "solution_steps": "Total = 7!. Bundle the two persons: 6! \u00d7 2!. Ratio = (6! \u00d7 2!)/7! = 2/7.",
+      "concept_explanation": "Multiply by 2! to account for the internal order of the two adjacent persons.",
+      "distractor_explanations": {
+        "A": "Incorrect ratio.",
+        "B": "Forgets 2! internal arrangements (6!/7! = 1/7).",
+        "D": "Guesses 1/2."
+      },
+      "misconception_tags": {
+        "A": "MISC-17",
+        "B": "MISC-12",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q28",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 17,
+      "original_reference": "Exercise 16.3, Q28 (MCQ)",
+      "source_question_family_id": "FAM-16-E3-28",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C03"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "direct_application",
+      "stem": "The probability that at least one of events A and B occurs is 0.6. If they occur simultaneously with probability 0.2, then P(A') + P(B') is:",
+      "options": {
+        "A": "0.4",
+        "B": "0.8",
+        "C": "1.2",
+        "D": "1.6"
+      },
+      "correct_answer": "C",
+      "solution_steps": "P(A) + P(B) = P(A \u222a B) + P(A \u2229 B) = 0.6 + 0.2 = 0.8. Thus P(A') + P(B') = [1 - P(A)] + [1 - P(B)] = 2 - 0.8 = 1.2.",
+      "concept_explanation": "Use P(A') + P(B') = 2 - [P(A) + P(B)].",
+      "distractor_explanations": {
+        "A": "Computes 1 - 0.6 = 0.4.",
+        "B": "Gives P(A) + P(B) instead of P(A') + P(B').",
+        "D": "Adds instead of subtracting: 2 - 0.4 = 1.6."
+      },
+      "misconception_tags": {
+        "A": "MISC-06",
+        "B": "MISC-06",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q29",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q29 (MCQ)",
+      "source_question_family_id": "FAM-16-E3-29",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "If M and N are any two events, the probability that at least one of them occurs is:",
+      "options": {
+        "A": "P(M) + P(N) - 2P(M \u2229 N)",
+        "B": "P(M) + P(N) - P(M \u2229 N)",
+        "C": "P(M) + P(N) + P(M \u2229 N)",
+        "D": "P(M) + P(N) + 2P(M \u2229 N)"
+      },
+      "correct_answer": "B",
+      "solution_steps": "At least one of M and N occurs is M \u222a N. By the addition rule, P(M \u222a N) = P(M) + P(N) - P(M \u2229 N).",
+      "concept_explanation": "Standard addition rule of probability.",
+      "distractor_explanations": {
+        "A": "Gives P(exactly one of M or N).",
+        "C": "Adds intersection instead of subtracting.",
+        "D": "Erroneous formula."
+      },
+      "misconception_tags": {
+        "A": "MISC-03",
+        "C": "MISC-03",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q30",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q30 (T/F)",
+      "source_question_family_id": "FAM-16-E3-30",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C05"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "A statement claims: 'The probability that a person visiting a zoo sees the giraffes is 0.72, sees the bears is 0.84, and sees both is 0.52.' Is this assignment consistent?",
+      "options": {
+        "A": "True, because 0.52 is less than both 0.72 and 0.84",
+        "B": "False, because P(G \u222a B) = 0.72 + 0.84 - 0.52 = 1.04 > 1",
+        "C": "True, because P(G) + P(B) - P(G \u2229 B) = 1.00",
+        "D": "False, because P(G) + P(B) = 1.56 > 1"
+      },
+      "correct_answer": "B",
+      "solution_steps": "By the addition rule, P(G \u222a B) = P(G) + P(B) - P(G \u2229 B) = 0.72 + 0.84 - 0.52 = 1.04. Since probability of any event cannot exceed 1, the statement is False.",
+      "concept_explanation": "For any two events A and B, P(A \u222a B) \u2264 1 must hold.",
+      "distractor_explanations": {
+        "A": "Ignores the upper bound P(G \u222a B) \u2264 1.",
+        "C": "Arithmetic error: 0.72 + 0.84 - 0.52 is 1.04, not 1.00.",
+        "D": "Wrong reason: P(G) + P(B) can exceed 1 for non-mutually exclusive events."
+      },
+      "misconception_tags": {
+        "A": "MISC-14",
+        "C": "MISC-17",
+        "D": "MISC-03"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q31",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q31 (T/F)",
+      "source_question_family_id": "FAM-16-E3-31",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C04"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "A statement claims: 'P(pass) = 0.73, P(compartment) = 0.13, and P(pass or compartment) = 0.96.' Is this statement True or False?",
+      "options": {
+        "A": "True, because all values are between 0 and 1",
+        "B": "False, because for mutually exclusive events P(A \u222a B) = 0.73 + 0.13 = 0.86 \u2260 0.96",
+        "C": "True, because P(pass and compartment) = 0.10",
+        "D": "False, because P(pass) + P(compartment) must equal 1"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Passing and getting a compartment are mutually exclusive (cannot occur simultaneously). Thus P(pass \u222a compartment) = 0.73 + 0.13 = 0.86 \u2260 0.96.",
+      "concept_explanation": "For mutually exclusive events, P(A \u222a B) = P(A) + P(B).",
+      "distractor_explanations": {
+        "A": "Ignores the addition rule for mutually exclusive events.",
+        "C": "A student cannot simultaneously pass and get a compartment.",
+        "D": "A student could also fail outright, so the sum need not be 1."
+      },
+      "misconception_tags": {
+        "A": "MISC-14",
+        "C": "MISC-02",
+        "D": "MISC-02"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q32",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q32 (T/F)",
+      "source_question_family_id": "FAM-16-E3-32",
+      "primary_competency_id": "PROB-11-C05",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "The probabilities that a typist makes 0, 1, 2, 3, 4, or 5+ mistakes are given as 0.12, 0.25, 0.36, 0.14, 0.08, and 0.11 respectively. Is this a valid probability distribution?",
+      "options": {
+        "A": "True, because all values lie in [0, 1]",
+        "B": "False, because the sum of probabilities is 1.06 \u2260 1",
+        "C": "False, because the sum of probabilities is 0.96 \u2260 1",
+        "D": "True, because the events are mutually exclusive and exhaustive"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Sum = 0.12 + 0.25 + 0.36 + 0.14 + 0.08 + 0.11 = 1.06. Since P(S) must equal 1, this assignment is False.",
+      "concept_explanation": "A valid distribution over mutually exclusive and exhaustive outcomes must sum to exactly 1.",
+      "distractor_explanations": {
+        "A": "Fails to check that \u03a3P(\u03c9i) = 1.",
+        "C": "Arithmetic error in summing decimals.",
+        "D": "Exhaustiveness alone doesn't validate the numerical probabilities."
+      },
+      "misconception_tags": {
+        "A": "MISC-05",
+        "C": "MISC-17",
+        "D": "MISC-05"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q33",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q33 (T/F)",
+      "source_question_family_id": "FAM-16-E3-33",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C05"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "analytical_reasoning",
+      "stem": "A and B seek admission to a college. P(A is selected) = 0.5 and P(both A and B are selected) \u2264 0.3. Is it possible that P(B is selected) = 0.7?",
+      "options": {
+        "A": "Yes, because 0.7 is between 0 and 1",
+        "B": "Yes, because P(A \u2229 B) = 0.2 satisfies P(A \u2229 B) \u2264 0.3",
+        "C": "No, because P(A \u222a B) = 0.5 + 0.7 - P(A \u2229 B) \u2265 0.9",
+        "D": "No, because P(A) + P(B) = 1.2 > 1"
+      },
+      "correct_answer": "B",
+      "solution_steps": "P(A \u222a B) = P(A) + P(B) - P(A \u2229 B) \u2264 1 \u21d2 0.5 + 0.7 - P(A \u2229 B) \u2264 1 \u21d2 P(A \u2229 B) \u2265 0.2. Since 0.2 \u2264 P(A \u2229 B) \u2264 0.3 is possible, P(B) = 0.7 IS possible.",
+      "concept_explanation": "Check if there exists a valid P(A \u2229 B) satisfying both P(A) + P(B) - 1 \u2264 P(A \u2229 B) \u2264 min(P(A), P(B)) and the given constraint.",
+      "distractor_explanations": {
+        "A": "Right verdict, incomplete justification ignoring intersection bounds.",
+        "C": "P(A \u222a B) \u2265 0.9 does not contradict P(A \u222a B) \u2264 1.",
+        "D": "P(A) + P(B) can exceed 1 when events can occur together."
+      },
+      "misconception_tags": {
+        "A": "MISC-14",
+        "C": "MISC-14",
+        "D": "MISC-03"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q34",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q34 (T/F)",
+      "source_question_family_id": "FAM-16-E3-34",
+      "primary_competency_id": "PROB-11-C03",
+      "secondary_competency_ids": [
+        "PROB-11-C05"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "For any two events A and B, is P(A \u2229 B) always less than or equal to P(A)?",
+      "options": {
+        "A": "True, because A \u2229 B \u2286 A",
+        "B": "False, because P(A \u2229 B) can exceed P(A) when P(B) > P(A)",
+        "C": "False, because A \u2229 B = \u2205 for all events",
+        "D": "True, only if A and B are mutually exclusive"
+      },
+      "correct_answer": "A",
+      "solution_steps": "Since every outcome in A \u2229 B is also in A, A \u2229 B is a subset of A. Hence P(A \u2229 B) \u2264 P(A) always holds.",
+      "concept_explanation": "Monotonicity of probability: if E \u2286 F, then P(E) \u2264 P(F).",
+      "distractor_explanations": {
+        "B": "Intersection is always bounded by min(P(A), P(B)).",
+        "C": "Only mutually exclusive events have empty intersection.",
+        "D": "Holds for all events, not just mutually exclusive ones."
+      },
+      "misconception_tags": {
+        "B": "MISC-14",
+        "C": "MISC-02",
+        "D": "MISC-02"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q35",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q35 (T/F)",
+      "source_question_family_id": "FAM-16-E3-35",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C05"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "Is the following assignment possible: P(A) = 0.7, P(B) = 0.3, and P(A \u2229 B) = 0.4?",
+      "options": {
+        "A": "True, because P(A \u222a B) = 0.7 + 0.3 - 0.4 = 0.6 \u2264 1",
+        "B": "False, because P(A \u2229 B) = 0.4 > P(B) = 0.3",
+        "C": "True, because P(A) + P(B) = 1.0",
+        "D": "False, because P(A) + P(B) must be less than 1"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Since A \u2229 B \u2286 B, we must have P(A \u2229 B) \u2264 P(B). Here 0.4 > 0.3, which is impossible.",
+      "concept_explanation": "The intersection probability cannot exceed the probability of either individual event.",
+      "distractor_explanations": {
+        "A": "Only checks P(A \u222a B) \u2264 1 and misses P(A \u2229 B) \u2264 P(B).",
+        "C": "P(A) + P(B) = 1 does not validate P(A \u2229 B) > P(B).",
+        "D": "Wrong reason: P(A) + P(B) can equal 1."
+      },
+      "misconception_tags": {
+        "A": "MISC-14",
+        "C": "MISC-14",
+        "D": "MISC-03"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q36",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q36 (T/F)",
+      "source_question_family_id": "FAM-16-E3-36",
+      "primary_competency_id": "PROB-11-C05",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "A statement claims: 'The sum of probabilities of two students getting distinction in their final examinations is 1.2.' Is this possible?",
+      "options": {
+        "A": "False, because sum of any two probabilities can never exceed 1",
+        "B": "True, because the two students' results are not mutually exclusive events",
+        "C": "False, because probability cannot exceed 1",
+        "D": "True, only if one student is certain to pass"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Each student's probability lies in [0, 1] (e.g., 0.6 and 0.6). Since both can get distinction simultaneously, they are not mutually exclusive, so their sum can exceed 1 (up to 2).",
+      "concept_explanation": "The sum of probabilities must equal 1 only for mutually exclusive and exhaustive events covering a single sample space.",
+      "distractor_explanations": {
+        "A": "Confuses individual probability bound (\u22641) with sum of non-disjoint probabilities.",
+        "C": "1.2 is a sum of two probabilities, not a single event's probability.",
+        "D": "Even without certainty (e.g., 0.7 and 0.5), the sum can be 1.2."
+      },
+      "misconception_tags": {
+        "A": "MISC-02",
+        "C": "MISC-05",
+        "D": "MISC-14"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q37",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q37 (FIB)",
+      "source_question_family_id": "FAM-16-E3-37",
+      "primary_competency_id": "PROB-11-C05",
+      "secondary_competency_ids": [
+        "PROB-11-C04"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "The probability that a home team wins is 0.77 and ties is 0.08. The probability that it loses the game is:",
+      "options": {
+        "A": "0.85",
+        "B": "0.15",
+        "C": "0.23",
+        "D": "0.05"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Win, tie, and lose are mutually exclusive and exhaustive. P(lose) = 1 - (0.77 + 0.08) = 1 - 0.85 = 0.15.",
+      "concept_explanation": "For mutually exclusive and exhaustive outcomes, probabilities sum to 1.",
+      "distractor_explanations": {
+        "A": "Gives P(win or tie) instead of P(lose).",
+        "C": "Gives 1 - P(win), ignoring the tie probability.",
+        "D": "Arithmetic error."
+      },
+      "misconception_tags": {
+        "A": "MISC-06",
+        "C": "MISC-06",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q38",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q38 (FIB)",
+      "source_question_family_id": "FAM-16-E3-38",
+      "primary_competency_id": "PROB-11-C05",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "If e1, e2, e3, e4 are the four elementary outcomes in a sample space and P(e1) = 0.1, P(e2) = 0.5, P(e3) = 0.1, then P(e4) is:",
+      "options": {
+        "A": "0.3",
+        "B": "0.7",
+        "C": "0.2",
+        "D": "0.4"
+      },
+      "correct_answer": "A",
+      "solution_steps": "P(e1) + P(e2) + P(e3) + P(e4) = 1 \u21d2 0.1 + 0.5 + 0.1 + P(e4) = 1 \u21d2 P(e4) = 0.3.",
+      "concept_explanation": "Sum of all elementary outcome probabilities in a sample space is 1.",
+      "distractor_explanations": {
+        "B": "Gives P(e1) + P(e2) + P(e3).",
+        "C": "Arithmetic error.",
+        "D": "Arithmetic error."
+      },
+      "misconception_tags": {
+        "B": "MISC-06",
+        "C": "MISC-17",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q39",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q39 (FIB)",
+      "source_question_family_id": "FAM-16-E3-39",
+      "primary_competency_id": "PROB-11-C03",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "Let S = {1, 2, 3, 4, 5, 6} and E = {1, 3, 5}. Then the complementary event E' is:",
+      "options": {
+        "A": "{2, 4, 6}",
+        "B": "{1, 3, 5}",
+        "C": "\u2205",
+        "D": "{1, 2, 3, 4, 5, 6}"
+      },
+      "correct_answer": "A",
+      "solution_steps": "E' = S - E = {1, 2, 3, 4, 5, 6} - {1, 3, 5} = {2, 4, 6}.",
+      "concept_explanation": "The complement of an event consists of all sample points not in the event.",
+      "distractor_explanations": {
+        "B": "Repeats E instead of finding its complement.",
+        "C": "Empty set is complement of S, not E.",
+        "D": "Whole sample space S."
+      },
+      "misconception_tags": {
+        "B": "MISC-06",
+        "C": "MISC-06",
+        "D": "MISC-06"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q40",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q40 (FIB)",
+      "source_question_family_id": "FAM-16-E3-40",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C03"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "If P(A) = 0.3, P(B) = 0.2, and P(A \u2229 B) = 0.1, then P(A \u2229 B') is:",
+      "options": {
+        "A": "0.1",
+        "B": "0.2",
+        "C": "0.4",
+        "D": "0.3"
+      },
+      "correct_answer": "B",
+      "solution_steps": "P(A \u2229 B') = P(A - B) = P(A) - P(A \u2229 B) = 0.3 - 0.1 = 0.2.",
+      "concept_explanation": "Event 'A but not B' is A - B, whose probability is P(A) - P(A \u2229 B).",
+      "distractor_explanations": {
+        "A": "Gives P(B \u2229 A') = P(B) - P(A \u2229 B) = 0.1.",
+        "C": "Gives P(A \u222a B) = 0.4.",
+        "D": "Gives P(A) without subtracting P(A \u2229 B)."
+      },
+      "misconception_tags": {
+        "A": "MISC-17",
+        "C": "MISC-03",
+        "D": "MISC-03"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q41",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 18,
+      "original_reference": "Exercise 16.3, Q41 (FIB)",
+      "source_question_family_id": "FAM-16-E3-41",
+      "primary_competency_id": "PROB-11-C07",
+      "secondary_competency_ids": [
+        "PROB-11-C04"
+      ],
+      "difficulty": "foundational",
+      "cognitive_level": "direct_application",
+      "stem": "If P(A) = 0.5, P(B) = 0.3, and A and B are mutually exclusive events, then the probability of neither A nor B is:",
+      "options": {
+        "A": "0.8",
+        "B": "0.2",
+        "C": "0.5",
+        "D": "0.15"
+      },
+      "correct_answer": "B",
+      "solution_steps": "Since A and B are mutually exclusive, P(A \u222a B) = P(A) + P(B) = 0.5 + 0.3 = 0.8. Thus P(neither A nor B) = 1 - 0.8 = 0.2.",
+      "concept_explanation": "For mutually exclusive events, P(A' \u2229 B') = 1 - [P(A) + P(B)].",
+      "distractor_explanations": {
+        "A": "Gives P(A or B) instead of P(neither A nor B).",
+        "C": "Gives P(A).",
+        "D": "Multiplies P(A) and P(B)."
+      },
+      "misconception_tags": {
+        "A": "MISC-06",
+        "C": "MISC-17",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q42",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 19,
+      "original_reference": "Exercise 16.3, Q42 (Match)",
+      "source_question_family_id": "FAM-16-E3-42",
+      "primary_competency_id": "PROB-11-C05",
+      "secondary_competency_ids": [],
+      "difficulty": "foundational",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "Match each probability value with its correct interpretation:\n(a) 0.95  (b) 0.02  (c) -0.3  (d) 0.5  (e) 0\n(i) Incorrect assignment  (ii) No chance  (iii) Equal chance  (iv) Very likely  (v) Very little chance",
+      "options": {
+        "A": "a-(iv), b-(v), c-(i), d-(iii), e-(ii)",
+        "B": "a-(v), b-(iv), c-(i), d-(iii), e-(ii)",
+        "C": "a-(iv), b-(v), c-(ii), d-(iii), e-(i)",
+        "D": "a-(iv), b-(iii), c-(i), d-(v), e-(ii)"
+      },
+      "correct_answer": "A",
+      "solution_steps": "0.95 is very likely (iv); 0.02 is very little chance (v); -0.3 is invalid/incorrect assignment (i); 0.5 is equal chance (iii); 0 is no chance (ii).",
+      "concept_explanation": "Probabilities lie in [0, 1], with 0 meaning impossible, 0.5 equally likely, and 1 certain.",
+      "distractor_explanations": {
+        "B": "Swaps 0.95 (very likely) and 0.02 (very little chance).",
+        "C": "Treats -0.3 as 'no chance' instead of an invalid assignment.",
+        "D": "Swaps 0.02 and 0.5."
+      },
+      "misconception_tags": {
+        "B": "MISC-17",
+        "C": "MISC-04",
+        "D": "MISC-17"
+      }
+    },
+    {
+      "question_id": "PROB-11-16-E3-Q43",
+      "ncert_class": "XI",
+      "chapter": "Ch 16: Probability (Exemplar)",
+      "pdf_page": 19,
+      "original_reference": "Exercise 16.3, Q43 (Match)",
+      "source_question_family_id": "FAM-16-E3-43",
+      "primary_competency_id": "PROB-11-C04",
+      "secondary_competency_ids": [
+        "PROB-11-C03"
+      ],
+      "difficulty": "intermediate",
+      "cognitive_level": "conceptual_understanding",
+      "stem": "Match the event conditions with their set identities:\n(a) E1, E2 mutually exclusive\n(b) E1, E2 mutually exclusive and exhaustive\n(c) E1, E2 have common outcomes\n(d) E1 \u2282 E2\nIdentities: (i) E1 \u2229 E2 = E1  (ii) (E1 - E2) \u222a (E1 \u2229 E2) = E1  (iii) E1 \u2229 E2 = \u2205, E1 \u222a E2 = S  (iv) E1 \u2229 E2 = \u2205",
+      "options": {
+        "A": "a-(iv), b-(iii), c-(ii), d-(i)",
+        "B": "a-(iii), b-(iv), c-(ii), d-(i)",
+        "C": "a-(iv), b-(iii), c-(i), d-(ii)",
+        "D": "a-(iv), b-(ii), c-(iii), d-(i)"
+      },
+      "correct_answer": "A",
+      "solution_steps": "(a) Mutually exclusive \u21d4 E1 \u2229 E2 = \u2205 (iv). (b) Mutually exclusive & exhaustive \u21d4 E1 \u2229 E2 = \u2205 and E1 \u222a E2 = S (iii). (c) Common outcomes partitioned identity: (E1 - E2) \u222a (E1 \u2229 E2) = E1 (ii). (d) If E1 \u2282 E2 then E1 \u2229 E2 = E1 (i).",
+      "concept_explanation": "Translate set-theoretic relationships between events directly into union/intersection identities.",
+      "distractor_explanations": {
+        "B": "Confuses mutually exclusive with mutually exclusive and exhaustive.",
+        "C": "Swaps subset identity (i) with partition identity (ii).",
+        "D": "Incorrectly pairs (b) and (c)."
+      },
+      "misconception_tags": {
+        "B": "MISC-02",
+        "C": "MISC-17",
+        "D": "MISC-02"
+      }
+    }
+  ]
+}

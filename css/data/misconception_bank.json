@@ -1,0 +1,146 @@
+{
+  "misconceptions": [
+    {
+      "tag": "MISC-01",
+      "name": "Forgetting Order Matters",
+      "description": "Treating ordered outcomes like (H, T) and (T, H) as a single outcome in sample space.",
+      "related_competencies": [
+        "PROB-11-C01",
+        "PROB-11-C06"
+      ]
+    },
+    {
+      "tag": "MISC-02",
+      "name": "Confusing Mutually Exclusive and Exhaustive",
+      "description": "Assuming disjoint events must cover S, or exhaustive events must be disjoint.",
+      "related_competencies": [
+        "PROB-11-C04"
+      ]
+    },
+    {
+      "tag": "MISC-03",
+      "name": "Double Counting Intersection",
+      "description": "Computing P(A \u222a B) as P(A) + P(B) without subtracting P(A \u2229 B).",
+      "related_competencies": [
+        "PROB-11-C07"
+      ]
+    },
+    {
+      "tag": "MISC-04",
+      "name": "Negative or >1 Probability Allowed",
+      "description": "Accepting a probability assignment if the sum is 1 even when an individual outcome has P < 0 or P > 1.",
+      "related_competencies": [
+        "PROB-11-C05"
+      ]
+    },
+    {
+      "tag": "MISC-05",
+      "name": "Sum \u2260 1 Ignored",
+      "description": "Accepting a probability assignment when all values are in [0,1] but their sum is not 1.",
+      "related_competencies": [
+        "PROB-11-C05"
+      ]
+    },
+    {
+      "tag": "MISC-06",
+      "name": "Complement Error",
+      "description": "Confusing P(A) with 1 - P(A), or failing to apply the complement rule for 'at least one' / 'not' events.",
+      "related_competencies": [
+        "PROB-11-C03",
+        "PROB-11-C06"
+      ]
+    },
+    {
+      "tag": "MISC-07",
+      "name": "At Least vs At Most / Exactly",
+      "description": "Misinterpreting inequality keywords ('at least 2' vs 'at most 2' vs 'exactly 2').",
+      "related_competencies": [
+        "PROB-11-C06"
+      ]
+    },
+    {
+      "tag": "MISC-08",
+      "name": "De Morgan's Law Error",
+      "description": "Thinking P(not A and not B) = 1 - P(A \u2229 B) instead of 1 - P(A \u222a B).",
+      "related_competencies": [
+        "PROB-11-C03",
+        "PROB-11-C07"
+      ]
+    },
+    {
+      "tag": "MISC-09",
+      "name": "Card Deck Miscount",
+      "description": "Miscounting suits, face cards (12), aces (4), red/black cards (26), or overlapping events (e.g., king and heart).",
+      "related_competencies": [
+        "PROB-11-C06",
+        "PROB-11-C07"
+      ]
+    },
+    {
+      "tag": "MISC-10",
+      "name": "Leading Zero Error",
+      "description": "Including 0 in the highest place value when counting n-digit numbers.",
+      "related_competencies": [
+        "PROB-11-C08"
+      ]
+    },
+    {
+      "tag": "MISC-11",
+      "name": "Permutation vs Combination Confusion",
+      "description": "Using nPr when order is irrelevant or nCr when order matters.",
+      "related_competencies": [
+        "PROB-11-C08"
+      ]
+    },
+    {
+      "tag": "MISC-12",
+      "name": "Repeated Elements Error",
+      "description": "Forgetting to divide by factorials of identical objects or failing to bundle adjacent objects properly.",
+      "related_competencies": [
+        "PROB-11-C08"
+      ]
+    },
+    {
+      "tag": "MISC-13",
+      "name": "Weighted Outcome Assumption",
+      "description": "Assuming all elementary outcomes are equally likely even when relative likelihoods (e.g., twice as likely) are specified.",
+      "related_competencies": [
+        "PROB-11-C05"
+      ]
+    },
+    {
+      "tag": "MISC-14",
+      "name": "Probability Consistency Violation",
+      "description": "Accepting P(A \u2229 B) > min(P(A), P(B)) or P(A \u222a B) > 1 or P(A \u222a B) < max(P(A), P(B)).",
+      "related_competencies": [
+        "PROB-11-C07"
+      ]
+    },
+    {
+      "tag": "MISC-15",
+      "name": "Three-Event Inclusion-Exclusion Error",
+      "description": "Forgetting to add back P(A \u2229 B \u2229 C) or subtracting pairwise intersections twice.",
+      "related_competencies": [
+        "PROB-11-C07"
+      ]
+    },
+    {
+      "tag": "MISC-16",
+      "name": "Leap/Non-Leap Year Day Error",
+      "description": "Thinking a leap year has 1 extra day or a non-leap year has 2 extra days beyond 52 weeks.",
+      "related_competencies": [
+        "PROB-11-C06"
+      ]
+    },
+    {
+      "tag": "MISC-17",
+      "name": "Arithmetic / Calculation Slip",
+      "description": "Minor fraction reduction, decimal subtraction, or counting off-by-one error.",
+      "related_competencies": [
+        "PROB-11-C06",
+        "PROB-11-C07",
+        "PROB-11-C08"
+      ]
+    }
+  ]
+}

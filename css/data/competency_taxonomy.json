@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "subject": "Mathematics",
+    "class": "XI",
+    "topic": "Probability",
+    "sources": [
+      "kemh114.pdf (NCERT Textbook Chapter 14: Probability, Reprint 2026-27)",
+      "keep216.pdf (NCERT Exemplar Chapter 16: Probability, 2025-26)"
+    ],
+    "version": "1.0.0"
+  },
+  "competencies": [
+    {
+      "concept_id": "PROB-11-C01",
+      "concept_name": "Random Experiments, Outcomes, and Sample Spaces",
+      "level": "foundational",
+      "microtopics": [
+        "Random experiment definition",
+        "Outcomes and sample points",
+        "Constructing finite sample spaces (coins, dice, cards, digits)",
+        "Power set and sample space size n(S)"
+      ],
+      "prerequisite_competencies": [],
+      "ncert_references": [
+        {
+          "source": "kemh114.pdf",
+          "pages": "1-2",
+          "sections": "14.1"
+        },
+        {
+          "source": "keep216.pdf",
+          "pages": "1-2",
+          "sections": "16.1.1"
+        }
+      ],
+      "common_misconceptions": [
+        "Confusing an individual outcome with a compound event",
+        "Forgetting order matters in sequential coin tosses or dice rolls (e.g., treating HT and TH as identical)"
+      ],
+      "relevant_solved_examples": [
+        "kemh114:Ex1",
+        "keep216:Ex1",
+        "keep216:Ex2"
+      ]
+    },
+    {
+      "concept_id": "PROB-11-C02",
+      "concept_name": "Events and Types of Events",
+      "level": "foundational",
+      "microtopics": [
+        "Event as a subset of sample space",
+        "Occurrence of an event",
+        "Impossible event (empty set) and Sure event (S)",
+        "Simple (elementary) vs. Compound events"
+      ],
+      "prerequisite_competencies": [
+        "PROB-11-C01"
+      ],
+      "ncert_references": [
+        {
+          "source": "kemh114.pdf",
+          "pages": "1-3",
+          "sections": "14.1.1, 14.1.2"
+        },
+        {
+          "source": "keep216.pdf",
+          "pages": "1-2",
+          "sections": "16.1.2, 16.1.3"
+        }
+      ],
+      "common_misconceptions": [
+        "Treating the sample space S as not being an event",
+        "Confusing impossible event (P=0) with rare events"
+      ],
+      "relevant_solved_examples": [
+        "kemh114:Ex1",
+        "keep216:Ex1"
+      ]
+    },
+    {
+      "concept_id": "PROB-11-C03",
+      "concept_name": "Algebra of Events",
+      "level": "foundational",
+      "microtopics": [
+        "Complementary event (not A, A' = S - A)",
+        "Event 'A or B' (Union)",
+        "Event 'A and B' (Intersection)",
+        "Event 'A but not B' (Difference A - B = A \u2229 B')",
+        "De Morgan's laws applied to events"
+      ],
+      "prerequisite_competencies": [
+        "PROB-11-C02"
+      ],
+      "ncert_references": [
+        {
+          "source": "kemh114.pdf",
+          "pages": "3-4",
+          "sections": "14.1.3"
+        },
+        {
+          "source": "keep216.pdf",
+          "pages": "2",
+          "sections": "16.1.3(iv), 16.1.4-16.1.6"
+        }
+      ],
+      "common_misconceptions": [
+        "Confusing 'A or B' with 'either A or B but not both'",
+        "Applying De Morgan's Law incorrectly: thinking (A \u222a B)' = A' \u222a B'"
+      ],
+      "relevant_solved_examples": [
+        "kemh114:Ex1",
+        "kemh114:Ex7",
+        "keep216:Ex12"
+      ]
+    },
+    {
+      "concept_id": "PROB-11-C04",
+      "concept_name": "Mutually Exclusive and Exhaustive Events",
+      "level": "intermediate",
+      "microtopics": [
+        "Mutually exclusive events (disjoint sets, A \u2229 B = \u2205)",
+        "Exhaustive events (\u222a Ei = S)",
+        "Mutually exclusive and exhaustive systems",
+        "Pairwise disjointness for three or more events"
+      ],
+      "prerequisite_competencies": [
+        "PROB-11-C03"
+      ],
+      "ncert_references": [
+        {
+          "source": "kemh114.pdf",
+          "pages": "4-6",
+          "sections": "14.1.4, 14.1.5"
+        },
+        {
+          "source": "keep216.pdf",
+          "pages": "2-3",
+          "sections": "16.1.7-16.1.9"
+        }
+      ],
+      "common_misconceptions": [
+        "Confusing mutually exclusive events with complementary events",
+        "Assuming exhaustive events must also be mutually exclusive"
+      ],
+      "relevant_solved_examples": [
+        "kemh114:Ex2",
+        "kemh114:Ex3",
+        "keep216:Ex14"
+      ]
+    },
+    {
+      "concept_id": "PROB-11-C05",
+      "concept_name": "Axiomatic Approach and Valid Probability Assignments",
+      "level": "intermediate",
+      "microtopics": [
+        "Kolmogorov axioms: P(E) \u2265 0, P(S) = 1, P(E \u222a F) = P(E) + P(F) for disjoint E, F",
+        "Probability bounds: 0 \u2264 P(\u03c9i) \u2264 1",
+        "Sum of elementary probabilities equals 1",
+        "Non-uniform / weighted probability models (loaded dice, biased coins)"
+      ],
+      "prerequisite_competencies": [
+        "PROB-11-C02",
+        "PROB-11-C04"
+      ],
+      "ncert_references": [
+        {
+          "source": "kemh114.pdf",
+          "pages": "7-11",
+          "sections": "14.2, 14.2.1"
+        },
+        {
+          "source": "keep216.pdf",
+          "pages": "4-5",
+          "sections": "16.1.11"
+        }
+      ],
+      "common_misconceptions": [
+        "Allowing negative probabilities if the total sum equals 1",
+        "Assuming all outcomes in a sample space must be equally likely"
+      ],
+      "relevant_solved_examples": [
+        "kemh114:Ex4",
+        "keep216:Ex5"
+      ]
+    },
+    {
+      "concept_id": "PROB-11-C06",
+      "concept_name": "Classical Probability of Equally Likely Outcomes",
+      "level": "foundational",
+      "microtopics": [
+        "P(E) = n(E) / n(S)",
+        "Coins, dice, playing cards, balls/discs, calendars (leap/non-leap years)",
+        "Complementary probability rule: P(not A) = 1 - P(A)"
+      ],
+      "prerequisite_competencies": [
+        "PROB-11-C01",
+        "PROB-11-C05"
+      ],
+      "ncert_references": [
+        {
+          "source": "kemh114.pdf",
+          "pages": "11, 13-16",
+          "sections": "14.2.2, 14.2.4"
+        },
+        {
+          "source": "keep216.pdf",
+          "pages": "3-5",
+          "sections": "16.1.10, 16.1.12"
+        }
+      ],
+      "common_misconceptions": [
+        "Confusing 'at least' with 'at most' or 'exactly'",
+        "Miscounting deck of cards (e.g., face cards vs. honor cards, red vs. black suits)",
+        "Assuming a leap year has 1 extra day instead of 2"
+      ],
+      "relevant_solved_examples": [
+        "kemh114:Ex5",
+        "kemh114:Ex6",
+        "keep216:Ex2",
+        "keep216:Ex9"
+      ]
+    },
+    {
+      "concept_id": "PROB-11-C07",
+      "concept_name": "Addition Rule of Probability (Two and Three Events)",
+      "level": "intermediate",
+      "microtopics": [
+        "P(A \u222a B) = P(A) + P(B) - P(A \u2229 B)",
+        "P(A \u222a B) = P(A) + P(B) for mutually exclusive events",
+        "Three-event inclusion-exclusion principle",
+        "Venn diagram probability calculations",
+        "Consistency checks for given probabilities"
+      ],
+      "prerequisite_competencies": [
+        "PROB-11-C03",
+        "PROB-11-C04",
+        "PROB-11-C05"
+      ],
+      "ncert_references": [
+        {
+          "source": "kemh114.pdf",
+          "pages": "11-13, 16-17, 21-22",
+          "sections": "14.2.3, Misc Ex 11"
+        },
+        {
+          "source": "keep216.pdf",
+          "pages": "5-6, 8-9",
+          "sections": "16.1.13, 16.1.14"
+        }
+      ],
+      "common_misconceptions": [
+        "Adding P(A) and P(B) directly without subtracting P(A \u2229 B)",
+        "Forgetting P(A \u2229 B) cannot exceed min(P(A), P(B))",
+        "Forgetting to add back P(A \u2229 B \u2229 C) in the 3-event addition rule"
+      ],
+      "relevant_solved_examples": [
+        "kemh114:Ex7",
+        "kemh114:Ex11",
+        "keep216:Ex6",
+        "keep216:Ex7",
+        "keep216:Ex12"
+      ]
+    },
+    {
+      "concept_id": "PROB-11-C08",
+      "concept_name": "Combinatorial Probability (Permutations & Combinations)",
+      "level": "advanced",
+      "microtopics": [
+        "Using nCr for selection without replacement (committees, cards, marbles, lottery, geometry)",
+        "Using nPr and factorials for arrangements (words with repeated letters, seating, relays)",
+        "Digit-formation problems with/without repetition and zero constraints",
+        "Complement rule in counting ('at least one', 'not together', 'no two adjacent')",
+        "Mappings/functions and derangement concepts"
+      ],
+      "prerequisite_competencies": [
+        "PROB-11-C06"
+      ],
+      "ncert_references": [
+        {
+          "source": "kemh114.pdf",
+          "pages": "17, 20-23",
+          "sections": "Misc Examples 9, 10, 12"
+        },
+        {
+          "source": "keep216.pdf",
+          "pages": "7-8, 10-12",
+          "sections": "Ex 3, 4, 10, 11, 13, 15"
+        }
+      ],
+      "common_misconceptions": [
+        "Using permutations when order does not matter (or vice versa)",
+        "Allowing 0 in the leading position of an n-digit number",
+        "Forgetting to divide by factorials of repeated letters (e.g., in ASSASSINATION)",
+        "Using gap method incorrectly for 'no two together' or bundle method for 'together'"
+      ],
+      "relevant_solved_examples": [
+        "kemh114:Ex8",
+        "kemh114:Ex9",
+        "kemh114:Ex10",
+        "kemh114:Ex12",
+        "keep216:Ex4",
+        "keep216:Ex10",
+        "keep216:Ex11",
+        "keep216:Ex13",
+        "keep216:Ex15"
+      ]
+    }
+  ]
+}
